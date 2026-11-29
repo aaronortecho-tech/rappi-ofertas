@@ -41,6 +41,7 @@
   "514f0c40d5c8026f": 1793340345,
   "5398cc8ca504e1d9": 1793426473,
   "5883ae5c641a59b6": 1792220799,
+  "59f9fea3a368db63": 1795985189,
   "5a36ae2b0b2c3cfe": 1792497321,
   "5d04ea137f9d2b83": 1793227566,
   "5e8617f205782b1e": 1792048385,
@@ -112,13 +113,13 @@
   "fed3be03a3964ffa": 1795289628
  },
  "failures": {
-  "Nexo Inmobiliario/proyectos": 47
+  "Nexo Inmobiliario/proyectos": 48
  },
- "last_failure_notice": 1795853390,
+ "last_failure_notice": 1795985189,
  "store_list": {},
  "price_history": {},
  "value_notices": {},
- "saved_at": 1795938430,
+ "saved_at": 1795985189,
  "history": {},
  "cursors": {},
  "flight_alerts": {},
@@ -34826,7 +34827,7 @@
      "etapa": "en construcción",
      "modelos": {
       "Modelo A7": [
-       38.37,
+       38.51,
        1,
        "PEN",
        368400.0
@@ -34835,7 +34836,7 @@
        38.85,
        1,
        "PEN",
-       335400.0
+       339800.0
       ],
       "Modelo A2": [
        51.03,
@@ -34868,7 +34869,7 @@
        673300.0
       ],
       "Modelo A8": [
-       40.97,
+       40.8,
        1,
        "PEN",
        374900.0
@@ -34927,7 +34928,7 @@
        20718
       ]
      },
-     "r": 20753,
+     "r": 20786,
      "x": 20786
     },
     "3668": {
@@ -34955,7 +34956,7 @@
        20718
       ]
      },
-     "r": 20753,
+     "r": 20786,
      "x": 20786
     },
     "3672": {
@@ -34967,7 +34968,7 @@
      "marca": "CANTABRIA",
      "lat": -12.12756,
      "lng": -77.02722,
-     "etapa": "en planos",
+     "etapa": "en construcción",
      "modelos": {
       "Modelo 1": [
        97.25,
@@ -35016,7 +35017,7 @@
        20718
       ]
      },
-     "r": 20753,
+     "r": 20786,
      "x": 20786
     },
     "3677": {
@@ -35030,12 +35031,6 @@
      "lng": -77.03976,
      "etapa": "en construcción",
      "modelos": {
-      "Modelo DPTO 101": [
-       66.27,
-       2,
-       "PEN",
-       512000.0
-      ],
       "Modelo DPTO 102": [
        87.35,
        2,
@@ -35086,11 +35081,6 @@
       ]
      },
      "primero": {
-      "Modelo DPTO 101": [
-       "PEN",
-       512000.0,
-       20718
-      ],
       "Modelo DPTO 102": [
        "PEN",
        647000.0,
@@ -35132,7 +35122,7 @@
        20718
       ]
      },
-     "r": 20753,
+     "r": 20786,
      "x": 20786
     },
     "3678": {
@@ -159628,7 +159618,7 @@
       ]
      ],
      "f": 20756,
-     "r": 20784,
+     "r": 20786,
      "dist": "miraflores"
     },
     "194472874": {
@@ -159662,7 +159652,7 @@
      "op": "venta",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 179802.0,
+     "usd": 179411.0,
      "area": 75.0,
      "lat": -12.12766,
      "lng": -77.00753,
@@ -159676,10 +159666,6 @@
      "u": "https://www.infocasas.com.pe/venta-de-departamento-en-miraflores-entrega-inmediata/194483120",
      "flags": [],
      "p": [
-      [
-       20768,
-       182844.0
-      ],
       [
        20771,
        183102.0
@@ -159707,10 +159693,14 @@
       [
        20784,
        179802.0
+      ],
+      [
+       20786,
+       179411.0
       ]
      ],
      "f": 20756,
-     "r": 20784,
+     "r": 20786,
      "dist": "miraflores"
     },
     "194485100": {
@@ -159723,7 +159713,7 @@
      "lng": -77.03135,
      "mon": "USD",
      "monto": 1700.0,
-     "mant": 268.32,
+     "mant": 267.63,
      "anio": "",
      "dorm": "2",
      "zona": "Miraflores",
@@ -159737,7 +159727,7 @@
       ]
      ],
      "f": 20756,
-     "r": 20784,
+     "r": 20786,
      "dist": "miraflores"
     },
     "194482049": {
@@ -159791,7 +159781,7 @@
       ]
      ],
      "f": 20757,
-     "r": 20784,
+     "r": 20786,
      "dist": "puente-piedra"
     },
     "194482048": {
@@ -159818,7 +159808,7 @@
       ]
      ],
      "f": 20757,
-     "r": 20784,
+     "r": 20786,
      "dist": "punta-hermosa"
     },
     "194485533": {
@@ -160799,7 +160789,7 @@
      "lng": -77.00686,
      "mon": "USD",
      "monto": 240000.0,
-     "mant": 230.82,
+     "mant": 230.31,
      "anio": "",
      "dorm": "2",
      "zona": "Miraflores",
@@ -160813,7 +160803,7 @@
       ]
      ],
      "f": 20758,
-     "r": 20784,
+     "r": 20786,
      "dist": "miraflores"
     },
     "194486764": {
@@ -161429,13 +161419,13 @@
      "op": "venta",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 222161.0,
+     "usd": 221678.0,
      "area": 93.0,
      "lat": -12.09866,
      "lng": -77.06075,
      "mon": "PEN",
      "monto": 770000.0,
-     "mant": 100.98,
+     "mant": 100.76,
      "anio": "",
      "dorm": "3",
      "zona": "Magdalena Del Mar",
@@ -161445,10 +161435,6 @@
       "independización"
      ],
      "p": [
-      [
-       20768,
-       225920.0
-      ],
       [
        20771,
        226239.0
@@ -161476,10 +161462,14 @@
       [
        20784,
        222161.0
+      ],
+      [
+       20786,
+       221678.0
       ]
      ],
      "f": 20760,
-     "r": 20784,
+     "r": 20786,
      "dist": "magdalena-del-mar"
     },
     "194494657": {
@@ -161506,7 +161496,7 @@
       ]
      ],
      "f": 20760,
-     "r": 20784,
+     "r": 20786,
      "dist": "miraflores"
     },
     "194494661": {
@@ -161646,14 +161636,14 @@
       ]
      ],
      "f": 20760,
-     "r": 20784,
+     "r": 20786,
      "dist": "miraflores"
     },
     "194496696": {
      "op": "alquiler",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 909.0,
+     "usd": 907.0,
      "area": 50.0,
      "lat": -12.11489,
      "lng": -77.0488,
@@ -161667,10 +161657,6 @@
      "u": "https://www.infocasas.com.pe/departamento-en-alquiler-en-miraflores/194496696",
      "flags": [],
      "p": [
-      [
-       20765,
-       913.0
-      ],
       [
        20768,
        924.0
@@ -161698,10 +161684,14 @@
       [
        20784,
        909.0
+      ],
+      [
+       20786,
+       907.0
       ]
      ],
      "f": 20760,
-     "r": 20784,
+     "r": 20786,
      "dist": "miraflores"
     },
     "194494652": {
@@ -161728,7 +161718,7 @@
       ]
      ],
      "f": 20760,
-     "r": 20784,
+     "r": 20786,
      "dist": "miraflores"
     },
     "194494653": {
@@ -161755,7 +161745,7 @@
       ]
      ],
      "f": 20761,
-     "r": 20784,
+     "r": 20786,
      "dist": "pueblo-libre"
     },
     "194496388": {
@@ -162480,7 +162470,7 @@
       ]
      ],
      "f": 20763,
-     "r": 20784,
+     "r": 20786,
      "dist": "miraflores"
     },
     "194500901": {
@@ -162493,7 +162483,7 @@
      "lng": -77.03142,
      "mon": "USD",
      "monto": 168000.0,
-     "mant": 101.85,
+     "mant": 101.63,
      "anio": "",
      "dorm": "4",
      "zona": "Miraflores",
@@ -162507,7 +162497,7 @@
       ]
      ],
      "f": 20763,
-     "r": 20784,
+     "r": 20786,
      "dist": "miraflores"
     },
     "194500891": {
@@ -162520,7 +162510,7 @@
      "lng": -77.03142,
      "mon": "USD",
      "monto": 168000.0,
-     "mant": 101.85,
+     "mant": 101.63,
      "anio": "",
      "dorm": "3",
      "zona": "Miraflores",
@@ -162534,7 +162524,7 @@
       ]
      ],
      "f": 20763,
-     "r": 20784,
+     "r": 20786,
      "dist": "miraflores"
     },
     "194506980": {
@@ -162561,7 +162551,7 @@
       ]
      ],
      "f": 20763,
-     "r": 20784,
+     "r": 20786,
      "dist": "miraflores"
     },
     "194500434": {
@@ -162588,7 +162578,7 @@
       ]
      ],
      "f": 20763,
-     "r": 20784,
+     "r": 20786,
      "dist": "miraflores"
     },
     "194500451": {
@@ -162615,7 +162605,7 @@
       ]
      ],
      "f": 20763,
-     "r": 20784,
+     "r": 20786,
      "dist": "miraflores"
     },
     "194500454": {
@@ -162642,7 +162632,7 @@
       ]
      ],
      "f": 20763,
-     "r": 20784,
+     "r": 20786,
      "dist": "miraflores"
     },
     "194506981": {
@@ -162669,7 +162659,7 @@
       ]
      ],
      "f": 20763,
-     "r": 20784,
+     "r": 20786,
      "dist": "miraflores"
     },
     "194500450": {
@@ -162696,7 +162686,7 @@
       ]
      ],
      "f": 20763,
-     "r": 20784,
+     "r": 20786,
      "dist": "miraflores"
     },
     "194500461": {
@@ -162723,7 +162713,7 @@
       ]
      ],
      "f": 20763,
-     "r": 20784,
+     "r": 20786,
      "dist": "miraflores"
     },
     "194500443": {
@@ -162754,7 +162744,7 @@
       ]
      ],
      "f": 20763,
-     "r": 20782,
+     "r": 20786,
      "dist": "miraflores"
     },
     "194500452": {
@@ -162835,20 +162825,20 @@
       ]
      ],
      "f": 20763,
-     "r": 20784,
+     "r": 20786,
      "dist": "miraflores"
     },
     "194510066": {
      "op": "venta",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 70399.0,
+     "usd": 70246.0,
      "area": 38.0,
      "lat": -12.06978,
      "lng": -77.06303,
      "mon": "PEN",
      "monto": 244000.0,
-     "mant": 28.85,
+     "mant": 28.79,
      "anio": "",
      "dorm": "1",
      "zona": "Pueblo Libre",
@@ -162856,10 +162846,6 @@
      "u": "https://www.infocasas.com.pe/de-estreno-venta-1-dormitorio/194510066",
      "flags": [],
      "p": [
-      [
-       20771,
-       71691.0
-      ],
       [
        20773,
        71517.0
@@ -162887,10 +162873,14 @@
       [
        20784,
        70399.0
+      ],
+      [
+       20786,
+       70246.0
       ]
      ],
      "f": 20763,
-     "r": 20784,
+     "r": 20786,
      "dist": "pueblo-libre"
     },
     "194500462": {
@@ -162917,7 +162907,7 @@
       ]
      ],
      "f": 20763,
-     "r": 20784,
+     "r": 20786,
      "dist": "pueblo-libre"
     },
     "194500445": {
@@ -163523,7 +163513,7 @@
       ]
      ],
      "f": 20764,
-     "r": 20784,
+     "r": 20786,
      "dist": "miraflores"
     },
     "194517849": {
@@ -163550,7 +163540,7 @@
       ]
      ],
      "f": 20764,
-     "r": 20784,
+     "r": 20786,
      "dist": "miraflores"
     },
     "194517851": {
@@ -163581,7 +163571,7 @@
       ]
      ],
      "f": 20764,
-     "r": 20784,
+     "r": 20786,
      "dist": "miraflores"
     },
     "194517834": {
@@ -163616,7 +163606,7 @@
       ]
      ],
      "f": 20764,
-     "r": 20784,
+     "r": 20786,
      "dist": "miraflores"
     },
     "194517848": {
@@ -163643,7 +163633,7 @@
       ]
      ],
      "f": 20764,
-     "r": 20784,
+     "r": 20786,
      "dist": "miraflores"
     },
     "194517844": {
@@ -163674,7 +163664,7 @@
       ]
      ],
      "f": 20765,
-     "r": 20784,
+     "r": 20786,
      "dist": "miraflores"
     },
     "194520059": {
@@ -163709,19 +163699,19 @@
       ]
      ],
      "f": 20765,
-     "r": 20784,
+     "r": 20786,
      "dist": "miraflores"
     },
     "194517852": {
      "op": "venta",
      "tipo": "casas",
      "ciudad": "lima",
-     "usd": 237900.0,
+     "usd": 319950.0,
      "area": 324.0,
      "lat": -12.01149,
      "lng": -76.85419,
      "mon": "USD",
-     "monto": 237900.0,
+     "monto": 319950.0,
      "mant": 0.0,
      "anio": "",
      "dorm": "3",
@@ -163733,22 +163723,26 @@
       [
        20765,
        237900.0
+      ],
+      [
+       20786,
+       319950.0
       ]
      ],
      "f": 20765,
-     "r": 20784,
+     "r": 20786,
      "dist": "pachacamac"
     },
     "194517850": {
      "op": "venta",
      "tipo": "casas",
      "ciudad": "lima",
-     "usd": 237900.0,
+     "usd": 319950.0,
      "area": 324.0,
      "lat": -12.01149,
      "lng": -76.85419,
      "mon": "USD",
-     "monto": 237900.0,
+     "monto": 319950.0,
      "mant": 0.0,
      "anio": "",
      "dorm": "3",
@@ -163760,10 +163754,14 @@
       [
        20765,
        237900.0
+      ],
+      [
+       20786,
+       319950.0
       ]
      ],
      "f": 20765,
-     "r": 20784,
+     "r": 20786,
      "dist": "pachacamac"
     },
     "194517853": {
@@ -163794,7 +163792,7 @@
       ]
      ],
      "f": 20765,
-     "r": 20784,
+     "r": 20786,
      "dist": "pueblo-libre"
     },
     "194517846": {
@@ -163821,7 +163819,7 @@
       ]
      ],
      "f": 20765,
-     "r": 20784,
+     "r": 20786,
      "dist": "pueblo-libre"
     },
     "194517842": {
@@ -164114,7 +164112,7 @@
      "lng": -77.03262,
      "mon": "USD",
      "monto": 185000.0,
-     "mant": 115.41,
+     "mant": 115.16,
      "anio": "",
      "dorm": "2",
      "zona": "Miraflores",
@@ -164128,7 +164126,7 @@
       ]
      ],
      "f": 20766,
-     "r": 20784,
+     "r": 20786,
      "dist": "miraflores"
     },
     "194526106": {
@@ -164141,7 +164139,7 @@
      "lng": -77.03682,
      "mon": "USD",
      "monto": 1500.0,
-     "mant": 144.26,
+     "mant": 143.89,
      "anio": "",
      "dorm": "3",
      "zona": "Miraflores",
@@ -164155,7 +164153,7 @@
       ]
      ],
      "f": 20766,
-     "r": 20784,
+     "r": 20786,
      "dist": "miraflores"
     },
     "194532266": {
@@ -164383,7 +164381,7 @@
       ]
      ],
      "f": 20768,
-     "r": 20784,
+     "r": 20786,
      "dist": "miraflores"
     },
     "194543241": {
@@ -164396,7 +164394,7 @@
      "lng": -77.05081,
      "mon": "USD",
      "monto": 1700.0,
-     "mant": 268.32,
+     "mant": 267.63,
      "anio": "",
      "dorm": "2",
      "zona": "Miraflores",
@@ -164410,7 +164408,7 @@
       ]
      ],
      "f": 20768,
-     "r": 20784,
+     "r": 20786,
      "dist": "miraflores"
     },
     "194545843": {
@@ -164437,7 +164435,7 @@
       ]
      ],
      "f": 20769,
-     "r": 20784,
+     "r": 20786,
      "dist": "miraflores"
     },
     "194529003": {
@@ -164491,7 +164489,7 @@
       ]
      ],
      "f": 20769,
-     "r": 20784,
+     "r": 20786,
      "dist": "pueblo-libre"
     },
     "194536624": {
@@ -164518,7 +164516,7 @@
       ]
      ],
      "f": 20769,
-     "r": 20784,
+     "r": 20786,
      "dist": "pueblo-libre"
     },
     "194536621": {
@@ -164545,7 +164543,7 @@
       ]
      ],
      "f": 20769,
-     "r": 20784,
+     "r": 20786,
      "dist": "pueblo-libre"
     },
     "194536623": {
@@ -164572,7 +164570,7 @@
       ]
      ],
      "f": 20769,
-     "r": 20784,
+     "r": 20786,
      "dist": "pueblo-libre"
     },
     "194536625": {
@@ -164599,7 +164597,7 @@
       ]
      ],
      "f": 20769,
-     "r": 20784,
+     "r": 20786,
      "dist": "pueblo-libre"
     },
     "194536629": {
@@ -164626,7 +164624,7 @@
       ]
      ],
      "f": 20769,
-     "r": 20784,
+     "r": 20786,
      "dist": "punta-hermosa"
     },
     "194528997": {
@@ -165334,13 +165332,13 @@
      "op": "alquiler",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 664.0,
+     "usd": 662.0,
      "area": 47.0,
      "lat": -12.09116,
      "lng": -77.05656,
      "mon": "PEN",
      "monto": 2300.0,
-     "mant": 57.71,
+     "mant": 57.6,
      "anio": "",
      "dorm": "1",
      "zona": "Magdalena Del Mar",
@@ -165371,10 +165369,14 @@
       [
        20784,
        664.0
+      ],
+      [
+       20786,
+       662.0
       ]
      ],
      "f": 20771,
-     "r": 20784,
+     "r": 20786,
      "dist": "magdalena-del-mar"
     },
     "194553009": {
@@ -165449,7 +165451,7 @@
      "lng": -77.03545,
      "mon": "USD",
      "monto": 3100.0,
-     "mant": 237.21,
+     "mant": 236.68,
      "anio": "",
      "dorm": "3",
      "zona": "Miraflores",
@@ -165463,14 +165465,14 @@
       ]
      ],
      "f": 20771,
-     "r": 20784,
+     "r": 20786,
      "dist": "miraflores"
     },
     "194551471": {
      "op": "alquiler",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 462.0,
+     "usd": 461.0,
      "area": 132.0,
      "lat": -11.85534,
      "lng": -77.07961,
@@ -165503,17 +165505,21 @@
       [
        20784,
        462.0
+      ],
+      [
+       20786,
+       461.0
       ]
      ],
      "f": 20771,
-     "r": 20784,
+     "r": 20786,
      "dist": "puente-piedra"
     },
     "194551159": {
      "op": "alquiler",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 231.0,
+     "usd": 230.0,
      "area": 66.0,
      "lat": -11.85591,
      "lng": -77.07903,
@@ -165542,17 +165548,21 @@
       [
        20782,
        231.0
+      ],
+      [
+       20786,
+       230.0
       ]
      ],
      "f": 20771,
-     "r": 20784,
+     "r": 20786,
      "dist": "puente-piedra"
     },
     "194551188": {
      "op": "alquiler",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 260.0,
+     "usd": 259.0,
      "area": 66.0,
      "lat": -11.85332,
      "lng": -77.07881,
@@ -165585,10 +165595,14 @@
       [
        20782,
        260.0
+      ],
+      [
+       20786,
+       259.0
       ]
      ],
      "f": 20771,
-     "r": 20784,
+     "r": 20786,
      "dist": "puente-piedra"
     },
     "194552829": {
@@ -166492,7 +166506,7 @@
      "op": "venta",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 210909.0,
+     "usd": 210451.0,
      "area": 90.0,
      "lat": -12.09717,
      "lng": -77.05674,
@@ -166533,10 +166547,14 @@
       [
        20784,
        210909.0
+      ],
+      [
+       20786,
+       210451.0
       ]
      ],
      "f": 20772,
-     "r": 20784,
+     "r": 20786,
      "dist": "magdalena-del-mar"
     },
     "194560625": {
@@ -166549,7 +166567,7 @@
      "lng": -77.07099,
      "mon": "USD",
      "monto": 130000.0,
-     "mant": 57.7,
+     "mant": 57.58,
      "anio": "",
      "dorm": "3",
      "zona": "Magdalena Del Mar",
@@ -166563,7 +166581,7 @@
       ]
      ],
      "f": 20772,
-     "r": 20784,
+     "r": 20786,
      "dist": "magdalena-del-mar"
     },
     "194562594": {
@@ -166590,7 +166608,7 @@
       ]
      ],
      "f": 20772,
-     "r": 20784,
+     "r": 20786,
      "dist": "magdalena-del-mar"
     },
     "194558701": {
@@ -166617,7 +166635,7 @@
       ]
      ],
      "f": 20772,
-     "r": 20784,
+     "r": 20786,
      "dist": "miraflores"
     },
     "194562589": {
@@ -166644,34 +166662,38 @@
       ]
      ],
      "f": 20772,
-     "r": 20784,
+     "r": 20786,
      "dist": "miraflores"
     },
     "194558692": {
      "op": "venta",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 261955.0,
+     "usd": 307352.0,
      "area": 72.0,
      "lat": -12.12916,
      "lng": -77.02619,
      "mon": "USD",
-     "monto": 261955.0,
+     "monto": 307352.0,
      "mant": 0.0,
      "anio": "",
-     "dorm": "1",
+     "dorm": "2",
      "zona": "Miraflores",
-     "titulo": "Exclusivo departamento de 2 dorm en primer piso",
-     "u": "https://www.infocasas.com.pe/exclusivo-departamento-de-2-dorm-en-primer-piso/194558692",
+     "titulo": "Exclusivo departamento de 2 dormitorios con amplia terraza",
+     "u": "https://www.infocasas.com.pe/exclusivo-departamento-de-2-dormitorios-con-amplia-terraza/194558692",
      "flags": [],
      "p": [
       [
        20772,
        261955.0
+      ],
+      [
+       20786,
+       307352.0
       ]
      ],
      "f": 20772,
-     "r": 20784,
+     "r": 20786,
      "dist": "miraflores"
     },
     "194558695": {
@@ -166702,7 +166724,7 @@
       ]
      ],
      "f": 20772,
-     "r": 20784,
+     "r": 20786,
      "dist": "miraflores"
     },
     "194558694": {
@@ -166710,7 +166732,7 @@
      "tipo": "departamentos",
      "ciudad": "lima",
      "usd": 204745.0,
-     "area": 60.0,
+     "area": 78.0,
      "lat": -12.11374,
      "lng": -77.02995,
      "mon": "USD",
@@ -166719,8 +166741,8 @@
      "anio": "",
      "dorm": "2",
      "zona": "Miraflores",
-     "titulo": "Departamento de estreno 2 dormitorios – Entrega Inmediata",
-     "u": "https://www.infocasas.com.pe/departamento-de-estreno-2-dormitorios-entrega-inmediata/194558694",
+     "titulo": "Departamento de estreno 2 dormitorios 78 m2 – Entrega Inmediata",
+     "u": "https://www.infocasas.com.pe/departamento-de-estreno-2-dormitorios-78-m2-entrega-inmediata/194558694",
      "flags": [],
      "p": [
       [
@@ -166729,7 +166751,7 @@
       ]
      ],
      "f": 20772,
-     "r": 20784,
+     "r": 20786,
      "dist": "miraflores"
     },
     "194562588": {
@@ -166756,7 +166778,7 @@
       ]
      ],
      "f": 20772,
-     "r": 20784,
+     "r": 20786,
      "dist": "miraflores"
     },
     "194558690": {
@@ -166783,20 +166805,20 @@
       ]
      ],
      "f": 20772,
-     "r": 20784,
+     "r": 20786,
      "dist": "miraflores"
     },
     "194560590": {
      "op": "alquiler",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 490.0,
+     "usd": 489.0,
      "area": 25.0,
      "lat": -12.12585,
      "lng": -77.01652,
      "mon": "PEN",
      "monto": 1700.0,
-     "mant": 20.2,
+     "mant": 20.14,
      "anio": "",
      "dorm": "Mono",
      "zona": "Miraflores",
@@ -166823,10 +166845,14 @@
       [
        20784,
        490.0
+      ],
+      [
+       20786,
+       489.0
       ]
      ],
      "f": 20772,
-     "r": 20784,
+     "r": 20786,
      "dist": "miraflores"
     },
     "194558696": {
@@ -166853,7 +166879,7 @@
       ]
      ],
      "f": 20772,
-     "r": 20784,
+     "r": 20786,
      "dist": "miraflores"
     },
     "194562590": {
@@ -166880,7 +166906,7 @@
       ]
      ],
      "f": 20772,
-     "r": 20784,
+     "r": 20786,
      "dist": "miraflores"
     },
     "194562592": {
@@ -166907,7 +166933,7 @@
       ]
      ],
      "f": 20772,
-     "r": 20784,
+     "r": 20786,
      "dist": "miraflores"
     },
     "194560613": {
@@ -167310,7 +167336,7 @@
       ]
      ],
      "f": 20775,
-     "r": 20784,
+     "r": 20786,
      "dist": "magdalena-del-mar"
     },
     "194567265": {
@@ -167337,7 +167363,7 @@
       ]
      ],
      "f": 20775,
-     "r": 20784,
+     "r": 20786,
      "dist": "magdalena-del-mar"
     },
     "194567267": {
@@ -167364,7 +167390,7 @@
       ]
      ],
      "f": 20775,
-     "r": 20784,
+     "r": 20786,
      "dist": "magdalena-del-mar"
     },
     "194572524": {
@@ -167418,7 +167444,7 @@
       ]
      ],
      "f": 20775,
-     "r": 20784,
+     "r": 20786,
      "dist": "magdalena-del-mar"
     },
     "194572753": {
@@ -167445,7 +167471,7 @@
       ]
      ],
      "f": 20775,
-     "r": 20784,
+     "r": 20786,
      "dist": "magdalena-del-mar"
     },
     "194567255": {
@@ -167472,7 +167498,7 @@
       ]
      ],
      "f": 20775,
-     "r": 20784,
+     "r": 20786,
      "dist": "miraflores"
     },
     "194572759": {
@@ -167499,20 +167525,20 @@
       ]
      ],
      "f": 20775,
-     "r": 20784,
+     "r": 20786,
      "dist": "miraflores"
     },
     "194571382": {
      "op": "venta",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 131000.0,
+     "usd": 130000.0,
      "area": 34.0,
      "lat": -12.124,
      "lng": -77.02169,
      "mon": "USD",
-     "monto": 131000.0,
-     "mant": 107.93,
+     "monto": 130000.0,
+     "mant": 107.67,
      "anio": "",
      "dorm": "Mono",
      "zona": "Miraflores",
@@ -167523,10 +167549,14 @@
       [
        20775,
        131000.0
+      ],
+      [
+       20786,
+       130000.0
       ]
      ],
      "f": 20775,
-     "r": 20784,
+     "r": 20786,
      "dist": "miraflores"
     },
     "194567261": {
@@ -167553,7 +167583,7 @@
       ]
      ],
      "f": 20775,
-     "r": 20784,
+     "r": 20786,
      "dist": "miraflores"
     },
     "194565519": {
@@ -167566,7 +167596,7 @@
      "lng": -77.03135,
      "mon": "USD",
      "monto": 1700.0,
-     "mant": 268.32,
+     "mant": 267.78,
      "anio": "",
      "dorm": "2",
      "zona": "Miraflores",
@@ -167580,7 +167610,7 @@
       ]
      ],
      "f": 20775,
-     "r": 20784,
+     "r": 20786,
      "dist": "miraflores"
     },
     "194574100": {
@@ -167593,7 +167623,7 @@
      "lng": -77.02803,
      "mon": "USD",
      "monto": 800.0,
-     "mant": 94.06,
+     "mant": 93.82,
      "anio": "",
      "dorm": "1",
      "zona": "Miraflores",
@@ -167607,14 +167637,14 @@
       ]
      ],
      "f": 20775,
-     "r": 20784,
+     "r": 20786,
      "dist": "miraflores"
     },
     "194571768": {
      "op": "venta",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 118294.0,
+     "usd": 118037.0,
      "area": 56.0,
      "lat": -12.07076,
      "lng": -77.06802,
@@ -167651,23 +167681,27 @@
       [
        20784,
        118294.0
+      ],
+      [
+       20786,
+       118037.0
       ]
      ],
      "f": 20775,
-     "r": 20784,
+     "r": 20786,
      "dist": "pueblo-libre"
     },
     "194568844": {
      "op": "alquiler",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 635.0,
+     "usd": 633.0,
      "area": 55.0,
      "lat": -12.07513,
      "lng": -77.05416,
      "mon": "PEN",
      "monto": 2200.0,
-     "mant": 57.62,
+     "mant": 57.55,
      "anio": "",
      "dorm": "2",
      "zona": "Pueblo Libre",
@@ -167690,10 +167724,14 @@
       [
        20784,
        635.0
+      ],
+      [
+       20786,
+       633.0
       ]
      ],
      "f": 20775,
-     "r": 20784,
+     "r": 20786,
      "dist": "pueblo-libre"
     },
     "194624757": {
@@ -167706,7 +167744,7 @@
      "lng": -77.06227,
      "mon": "PEN",
      "monto": 1600.0,
-     "mant": 8.64,
+     "mant": 8.63,
      "anio": "",
      "dorm": "1",
      "zona": "Pueblo Libre",
@@ -167732,7 +167770,7 @@
       ]
      ],
      "f": 20775,
-     "r": 20784,
+     "r": 20786,
      "dist": "pueblo-libre"
     },
     "194572763": {
@@ -168368,7 +168406,7 @@
      "lng": -77.06132,
      "mon": "USD",
      "monto": 192700.0,
-     "mant": 72.13,
+     "mant": 71.97,
      "anio": "",
      "dorm": "1",
      "zona": "Magdalena Del Mar",
@@ -168382,19 +168420,19 @@
       ]
      ],
      "f": 20777,
-     "r": 20784,
+     "r": 20786,
      "dist": "magdalena-del-mar"
     },
     "194634055": {
      "op": "venta",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 430500.0,
+     "usd": 430000.0,
      "area": 196.0,
      "lat": -12.12399,
      "lng": -77.00902,
      "mon": "USD",
-     "monto": 430500.0,
+     "monto": 430000.0,
      "mant": 0.0,
      "anio": "",
      "dorm": "2",
@@ -168406,10 +168444,14 @@
       [
        20777,
        430500.0
+      ],
+      [
+       20786,
+       430000.0
       ]
      ],
      "f": 20777,
-     "r": 20784,
+     "r": 20786,
      "dist": "miraflores"
     },
     "194634416": {
@@ -168436,7 +168478,7 @@
       ]
      ],
      "f": 20777,
-     "r": 20784,
+     "r": 20786,
      "dist": "miraflores"
     },
     "194625624": {
@@ -169031,7 +169073,7 @@
       ]
      ],
      "f": 20779,
-     "r": 20784,
+     "r": 20786,
      "dist": "lurin"
     },
     "194640173": {
@@ -169058,7 +169100,7 @@
       ]
      ],
      "f": 20779,
-     "r": 20784,
+     "r": 20786,
      "dist": "miraflores"
     },
     "194640169": {
@@ -169085,7 +169127,7 @@
       ]
      ],
      "f": 20779,
-     "r": 20784,
+     "r": 20786,
      "dist": "miraflores"
     },
     "194640175": {
@@ -169112,7 +169154,7 @@
       ]
      ],
      "f": 20779,
-     "r": 20784,
+     "r": 20786,
      "dist": "miraflores"
     },
     "194640174": {
@@ -169139,7 +169181,7 @@
       ]
      ],
      "f": 20779,
-     "r": 20784,
+     "r": 20786,
      "dist": "miraflores"
     },
     "194640172": {
@@ -169166,7 +169208,7 @@
       ]
      ],
      "f": 20779,
-     "r": 20784,
+     "r": 20786,
      "dist": "miraflores"
     },
     "194640170": {
@@ -169193,7 +169235,7 @@
       ]
      ],
      "f": 20779,
-     "r": 20784,
+     "r": 20786,
      "dist": "miraflores"
     },
     "194640171": {
@@ -169220,7 +169262,7 @@
       ]
      ],
      "f": 20779,
-     "r": 20784,
+     "r": 20786,
      "dist": "miraflores"
     },
     "194640155": {
@@ -169247,7 +169289,7 @@
       ]
      ],
      "f": 20779,
-     "r": 20784,
+     "r": 20786,
      "dist": "miraflores"
     },
     "194642806": {
@@ -169260,7 +169302,7 @@
      "lng": -77.03768,
      "mon": "USD",
      "monto": 185000.0,
-     "mant": 75.02,
+     "mant": 74.85,
      "anio": "",
      "dorm": "3",
      "zona": "Miraflores",
@@ -169274,7 +169316,7 @@
       ]
      ],
      "f": 20779,
-     "r": 20784,
+     "r": 20786,
      "dist": "miraflores"
     },
     "194640161": {
@@ -169301,7 +169343,7 @@
       ]
      ],
      "f": 20780,
-     "r": 20784,
+     "r": 20786,
      "dist": "miraflores"
     },
     "194642008": {
@@ -169766,13 +169808,13 @@
      "op": "alquiler",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 721.0,
+     "usd": 720.0,
      "area": 82.0,
      "lat": -12.09715,
      "lng": -77.10536,
      "mon": "PEN",
      "monto": 2500.0,
-     "mant": 101.0,
+     "mant": 100.8,
      "anio": "",
      "dorm": "3",
      "zona": "Magdalena Del Mar",
@@ -169787,23 +169829,27 @@
       [
        20784,
        721.0
+      ],
+      [
+       20786,
+       720.0
       ]
      ],
      "f": 20782,
-     "r": 20784,
+     "r": 20786,
      "dist": "magdalena-del-mar"
     },
     "194647957": {
      "op": "alquiler",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 779.0,
+     "usd": 777.0,
      "area": 60.0,
      "lat": -12.12469,
      "lng": -77.03343,
      "mon": "PEN",
      "monto": 2700.0,
-     "mant": 60.59,
+     "mant": 60.43,
      "anio": "",
      "dorm": "Mono",
      "zona": "Miraflores",
@@ -169818,10 +169864,14 @@
       [
        20784,
        779.0
+      ],
+      [
+       20786,
+       777.0
       ]
      ],
      "f": 20782,
-     "r": 20784,
+     "r": 20786,
      "dist": "miraflores"
     },
     "194656932": {
@@ -169834,7 +169884,7 @@
      "lng": -77.09205,
      "mon": "USD",
      "monto": 1700.0,
-     "mant": 268.32,
+     "mant": 267.63,
      "anio": "",
      "dorm": "2",
      "zona": "Miraflores",
@@ -169848,7 +169898,7 @@
       ]
      ],
      "f": 20782,
-     "r": 20784,
+     "r": 20786,
      "dist": "miraflores"
     },
     "194650029": {
@@ -169875,7 +169925,7 @@
       ]
      ],
      "f": 20782,
-     "r": 20784,
+     "r": 20786,
      "dist": "miraflores"
     },
     "194658246": {
@@ -169902,7 +169952,7 @@
       ]
      ],
      "f": 20782,
-     "r": 20784,
+     "r": 20786,
      "dist": "miraflores"
     },
     "194658252": {
@@ -170446,20 +170496,20 @@
       ]
      ],
      "f": 20784,
-     "r": 20784,
+     "r": 20786,
      "dist": "magdalena-del-mar"
     },
     "194667889": {
      "op": "alquiler",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 707.0,
+     "usd": 705.0,
      "area": 41.0,
      "lat": -12.08938,
      "lng": -77.05887,
      "mon": "PEN",
      "monto": 2450.0,
-     "mant": 46.17,
+     "mant": 46.08,
      "anio": "",
      "dorm": "Mono",
      "zona": "Magdalena Del Mar",
@@ -170470,10 +170520,14 @@
       [
        20784,
        707.0
+      ],
+      [
+       20786,
+       705.0
       ]
      ],
      "f": 20784,
-     "r": 20784,
+     "r": 20786,
      "dist": "magdalena-del-mar"
     },
     "194671798": {
@@ -170500,7 +170554,7 @@
       ]
      ],
      "f": 20784,
-     "r": 20784,
+     "r": 20786,
      "dist": "miraflores"
     },
     "194664270": {
@@ -170527,7 +170581,7 @@
       ]
      ],
      "f": 20784,
-     "r": 20784,
+     "r": 20786,
      "dist": "miraflores"
     },
     "194664268": {
@@ -170554,7 +170608,7 @@
       ]
      ],
      "f": 20784,
-     "r": 20784,
+     "r": 20786,
      "dist": "miraflores"
     },
     "194666583": {
@@ -170581,7 +170635,7 @@
       ]
      ],
      "f": 20784,
-     "r": 20784,
+     "r": 20786,
      "dist": "miraflores"
     },
     "194664269": {
@@ -170608,7 +170662,7 @@
       ]
      ],
      "f": 20784,
-     "r": 20784,
+     "r": 20786,
      "dist": "miraflores"
     },
     "194664271": {
@@ -170635,7 +170689,7 @@
       ]
      ],
      "f": 20784,
-     "r": 20784,
+     "r": 20786,
      "dist": "miraflores"
     },
     "194664267": {
@@ -170662,7 +170716,7 @@
       ]
      ],
      "f": 20784,
-     "r": 20784,
+     "r": 20786,
      "dist": "miraflores"
     },
     "194671797": {
@@ -170689,7 +170743,7 @@
       ]
      ],
      "f": 20784,
-     "r": 20784,
+     "r": 20786,
      "dist": "miraflores"
     },
     "194671796": {
@@ -171528,10 +171582,199 @@
      "f": 20786,
      "r": 20786,
      "dist": "la-victoria"
+    },
+    "194676810": {
+     "op": "venta",
+     "tipo": "departamentos",
+     "ciudad": "lima",
+     "usd": 150215.0,
+     "area": 67.0,
+     "lat": -12.02145,
+     "lng": -77.08982,
+     "mon": "USD",
+     "monto": 150215.0,
+     "mant": 0.0,
+     "anio": "",
+     "dorm": "3",
+     "zona": "Magdalena Del Mar",
+     "titulo": "Departamento de 3 dormitorios en Magdalena",
+     "u": "https://www.infocasas.com.pe/departamento-de-3-dormitorios-en-magdalena/194676810",
+     "flags": [],
+     "p": [
+      [
+       20786,
+       150215.0
+      ]
+     ],
+     "f": 20786,
+     "r": 20786,
+     "dist": "magdalena-del-mar"
+    },
+    "194676809": {
+     "op": "venta",
+     "tipo": "departamentos",
+     "ciudad": "lima",
+     "usd": 113235.0,
+     "area": 51.0,
+     "lat": -12.02145,
+     "lng": -77.08982,
+     "mon": "USD",
+     "monto": 113235.0,
+     "mant": 0.0,
+     "anio": "",
+     "dorm": "2",
+     "zona": "Magdalena Del Mar",
+     "titulo": "Departamento de 2 dormitorios en Magdalena",
+     "u": "https://www.infocasas.com.pe/departamento-de-2-dormitorios-en-magdalena/194676809",
+     "flags": [],
+     "p": [
+      [
+       20786,
+       113235.0
+      ]
+     ],
+     "f": 20786,
+     "r": 20786,
+     "dist": "magdalena-del-mar"
+    },
+    "194676807": {
+     "op": "venta",
+     "tipo": "departamentos",
+     "ciudad": "lima",
+     "usd": 499000.0,
+     "area": 185.0,
+     "lat": -12.11724,
+     "lng": -77.04272,
+     "mon": "USD",
+     "monto": 499000.0,
+     "mant": 0.0,
+     "anio": "",
+     "dorm": "4",
+     "zona": "Miraflores",
+     "titulo": "Venta de Dúplex en Miraflores | Cerca del Malecón de la Marina 3 dorm   Cochera ",
+     "u": "https://www.infocasas.com.pe/venta-de-duplex-en-miraflores-cerca-del-malecon-de-la-marina-3-dorm-cochera-lineal-deposito/194676807",
+     "flags": [],
+     "p": [
+      [
+       20786,
+       499000.0
+      ]
+     ],
+     "f": 20786,
+     "r": 20786,
+     "dist": "miraflores"
+    },
+    "194676803": {
+     "op": "venta",
+     "tipo": "departamentos",
+     "ciudad": "lima",
+     "usd": 180000.0,
+     "area": 92.0,
+     "lat": -12.13246,
+     "lng": -77.02212,
+     "mon": "USD",
+     "monto": 180000.0,
+     "mant": 0.0,
+     "anio": "",
+     "dorm": "2",
+     "zona": "Miraflores",
+     "titulo": "Venta de Departamento en Acacias 884 Piso 7, 92m2, 2 dormitorios, 1 estacionamie",
+     "u": "https://www.infocasas.com.pe/venta-de-departamento-en-acacias-884-piso-7-92m2-2-dormitorios-1-estacionamiento/194676803",
+     "flags": [],
+     "p": [
+      [
+       20786,
+       180000.0
+      ]
+     ],
+     "f": 20786,
+     "r": 20786,
+     "dist": "miraflores"
+    },
+    "194676818": {
+     "op": "alquiler",
+     "tipo": "departamentos",
+     "ciudad": "lima",
+     "usd": 950.0,
+     "area": 80.0,
+     "lat": -12.1347,
+     "lng": -77.02292,
+     "mon": "USD",
+     "monto": 950.0,
+     "mant": 0.0,
+     "anio": "",
+     "dorm": "2",
+     "zona": "Miraflores",
+     "titulo": "ALQUILO DEPARTAMENTO EN AV. TEJADA CON BALCON, 2 DORMITORIOS Y COCHERA",
+     "u": "https://www.infocasas.com.pe/alquilo-departamento-en-av-tejada-con-balcon-2-dormitorios-y-cochera/194676818",
+     "flags": [],
+     "p": [
+      [
+       20786,
+       950.0
+      ]
+     ],
+     "f": 20786,
+     "r": 20786,
+     "dist": "miraflores"
+    },
+    "194676805": {
+     "op": "alquiler",
+     "tipo": "departamentos",
+     "ciudad": "lima",
+     "usd": 1300.0,
+     "area": 120.0,
+     "lat": -12.1257,
+     "lng": -77.035,
+     "mon": "USD",
+     "monto": 1300.0,
+     "mant": 0.0,
+     "anio": "",
+     "dorm": "3",
+     "zona": "Miraflores",
+     "titulo": "En Alquiler Exclusivo departamento cerca a clinica Good Hope | Semi amoblado | 3",
+     "u": "https://www.infocasas.com.pe/en-alquiler-exclusivo-departamento-cerca-a-clinica-good-hope-semi-amoblado-3-dorm-en-miraflores/194676805",
+     "flags": [],
+     "p": [
+      [
+       20786,
+       1300.0
+      ]
+     ],
+     "f": 20786,
+     "r": 20786,
+     "dist": "miraflores"
+    },
+    "194676808": {
+     "op": "venta",
+     "tipo": "casas",
+     "ciudad": "lima",
+     "usd": 319950.0,
+     "area": 324.0,
+     "lat": -12.01149,
+     "lng": -76.85419,
+     "mon": "USD",
+     "monto": 319950.0,
+     "mant": 0.0,
+     "anio": "",
+     "dorm": "3",
+     "zona": "Pachacamac",
+     "titulo": "Casa en CASA BLANCA",
+     "u": "https://www.infocasas.com.pe/casa-en-casa-blanca/194676808",
+     "flags": [],
+     "p": [
+      [
+       20786,
+       319950.0
+      ]
+     ],
+     "f": 20786,
+     "r": 20786,
+     "dist": "pachacamac"
     }
    },
-   "tc": 3.4732272069464543,
-   "turno": 65,
+   "tc": 3.4782608695652173,
+   "turno": 102,
    "pagina": 1,
    "rotacion_ciudades": {
     "arequipa": {
@@ -171558,50 +171801,50 @@
    "ultima_cobertura": {
     "lima": {
      "paginas": 40,
-     "validos": 53,
-     "fuera_ciudad": 0,
-     "momento": 1795938430
+     "validos": 119,
+     "fuera_ciudad": 1,
+     "momento": 1795985189
     },
     "arequipa": {
      "paginas": 4,
      "validos": 3,
      "fuera_ciudad": 0,
-     "momento": 1795938430
+     "momento": 1795985189
     },
     "cusco": {
      "paginas": 4,
      "validos": 0,
      "fuera_ciudad": 0,
-     "momento": 1795938430
+     "momento": 1795985189
     },
     "cajamarca": {
      "paginas": 4,
      "validos": 1,
      "fuera_ciudad": 2,
-     "momento": 1795938430
+     "momento": 1795985189
     },
     "trujillo": {
      "paginas": 4,
      "validos": 0,
      "fuera_ciudad": 0,
-     "momento": 1795938430
+     "momento": 1795985189
     },
     "huaraz": {
      "paginas": 4,
      "validos": 0,
      "fuera_ciudad": 0,
-     "momento": 1795938430
+     "momento": 1795985189
     }
    }
   },
   "cobertura_ciudades": {
    "lima": {
     "ciudad": "Lima",
-    "ventas": 1180,
-    "alquileres": 380,
+    "ventas": 1185,
+    "alquileres": 382,
     "estado": "con datos; comparables por microzona pendientes de cada aviso",
     "proyectos": 824,
-    "momento": 1795938430
+    "momento": 1795985189
    },
    "arequipa": {
     "ciudad": "Arequipa",
@@ -171609,7 +171852,7 @@
     "alquileres": 1,
     "estado": "insuficiente para rentabilidad",
     "proyectos": 7,
-    "momento": 1795938430
+    "momento": 1795985189
    },
    "cusco": {
     "ciudad": "Cusco",
@@ -171617,7 +171860,7 @@
     "alquileres": 0,
     "estado": "insuficiente para rentabilidad",
     "proyectos": 1,
-    "momento": 1795938430
+    "momento": 1795985189
    },
    "cajamarca": {
     "ciudad": "Cajamarca",
@@ -171625,7 +171868,7 @@
     "alquileres": 0,
     "estado": "insuficiente para rentabilidad",
     "proyectos": 0,
-    "momento": 1795938430
+    "momento": 1795985189
    },
    "trujillo": {
     "ciudad": "Trujillo",
@@ -171633,7 +171876,7 @@
     "alquileres": 0,
     "estado": "insuficiente para rentabilidad",
     "proyectos": 0,
-    "momento": 1795938430
+    "momento": 1795985189
    },
    "huaraz": {
     "ciudad": "Huaraz",
@@ -171641,7 +171884,7 @@
     "alquileres": 0,
     "estado": "sin datos",
     "proyectos": 0,
-    "momento": 1795938430
+    "momento": 1795985189
    }
   }
  }
