@@ -55,7 +55,6 @@
   "6dc4f0d02ed4c6bf": 1793366185,
   "71a1f13a4fde7ea9": 1792840870,
   "73ebd11ea4a17888": 1791679889,
-  "7899853533dd9392": 1791226033,
   "7a0a8d084b15ad21": 1791874471,
   "7ae842b10c47498b": 1791874471,
   "7dbaa3f3cf06868d": 1793399610,
@@ -113,13 +112,13 @@
   "fed3be03a3964ffa": 1795289628
  },
  "failures": {
-  "Nexo Inmobiliario/proyectos": 53
+  "Nexo Inmobiliario/proyectos": 54
  },
  "last_failure_notice": 1796371707,
  "store_list": {},
  "price_history": {},
  "value_notices": {},
- "saved_at": 1796371707,
+ "saved_at": 1796418241,
  "history": {},
  "cursors": {},
  "flight_alerts": {},
@@ -36969,12 +36968,6 @@
        "PEN",
        836700.0
       ],
-      "Modelo Tipo 2": [
-       108.0,
-       3,
-       "PEN",
-       863800.0
-      ],
       "Modelo Tipo 3": [
        108.49,
        3,
@@ -36986,12 +36979,6 @@
        2,
        "PEN",
        799000.0
-      ],
-      "Modelo 503": [
-       174.29,
-       3,
-       "PEN",
-       1151520.0
       ],
       "Modelo 404": [
        120.04,
@@ -37021,11 +37008,6 @@
        843100.0,
        20719
       ],
-      "Modelo Tipo 2": [
-       "PEN",
-       863800.0,
-       20719
-      ],
       "Modelo Tipo 3": [
        "PEN",
        846700.0,
@@ -37036,18 +37018,13 @@
        799000.0,
        20719
       ],
-      "Modelo 503": [
-       "PEN",
-       1199500.0,
-       20719
-      ],
       "Modelo 404": [
        "PEN",
        789300.0,
        20719
       ]
      },
-     "r": 20753,
+     "r": 20791,
      "x": 20791
     },
     "3724": {
@@ -37065,109 +37042,109 @@
        68.07,
        2,
        "PEN",
-       390392.0
+       399067.0
       ],
       "Modelo CGC - 104": [
        58.56,
        1,
        "PEN",
-       338241.0
+       345757.0
       ],
       "Modelo CGC - 201 AL 2201": [
        50.69,
        2,
        "PEN",
-       322245.0
+       329406.0
       ],
       "Modelo CGC - 202  AL 2302": [
        34.96,
        1,
        "PEN",
-       231390.0
+       236532.0
       ],
       "Modelo CGC - 203 AL 2303": [
        68.81,
        3,
        "PEN",
-       419441.0
+       428762.0
       ],
       "Modelo CGC - 204 AL 2204": [
        69.1,
        3,
        "PEN",
-       439281.0
+       449043.0
       ],
       "Modelo CGC - 206, 312 AL 2312": [
        35.25,
        1,
        "PEN",
-       231182.0
+       236319.0
       ],
       "Modelo CGC - 305 AL 2305": [
        59.32,
        2,
        "PEN",
-       377108.0
+       385488.0
       ],
       "Modelo CGC - 306 AL 2306": [
        57.35,
        2,
        "PEN",
-       364584.0
+       372686.0
       ],
       "Modelo CGC - 307 AL 2307": [
        41.81,
        1,
        "PEN",
-       266635.0
+       272560.0
       ],
       "Modelo CGC - X8 IMPAR": [
        71.89,
        3,
        "PEN",
-       470034.0
+       480479.0
       ],
       "Modelo CGC - 309 AL 1009": [
        57.9,
        2,
        "PEN",
-       386718.0
+       395311.0
       ],
       "Modelo CGC - 310 AL 710": [
        70.36,
        3,
        "PEN",
-       457199.0
+       467359.0
       ],
       "Modelo CGC - 311 AL 711": [
        53.31,
        2,
        "PEN",
-       341046.0
+       348625.0
       ],
       "Modelo CGC - X8 PAR": [
        71.89,
        3,
        "PEN",
-       470034.0
+       480479.0
       ],
       "Modelo CGC - 810 AL 2310": [
        69.87,
        3,
        "PEN",
-       448393.0
+       458357.0
       ],
       "Modelo CGC - 811 AL 2311": [
        52.78,
        2,
        "PEN",
-       335532.0
+       342988.0
       ],
       "Modelo CGC - 1109 AL 2309": [
        57.9,
        2,
        "PEN",
-       377399.0
+       385786.0
       ]
      },
      "primero": {
@@ -37262,7 +37239,7 @@
        20719
       ]
      },
-     "r": 20753,
+     "r": 20791,
      "x": 20791
     },
     "3729": {
@@ -162492,8 +162469,8 @@
       ]
      ],
      "f": 20761,
-     "r": 20790,
-     "dist": "miraflores"
+     "r": 20791,
+     "dist": "santiago-de-surco"
     },
     "194493858": {
      "op": "venta",
@@ -163573,20 +163550,20 @@
       ]
      ],
      "f": 20763,
-     "r": 20787,
+     "r": 20791,
      "dist": "san-martin-de-porres"
     },
     "194506867": {
      "op": "alquiler",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 720.0,
+     "usd": 717.0,
      "area": 55.0,
      "lat": -12.08683,
      "lng": -77.09081,
      "mon": "PEN",
      "monto": 2500.0,
-     "mant": 35.97,
+     "mant": 35.83,
      "anio": "",
      "dorm": "2",
      "zona": "San Miguel",
@@ -163594,10 +163571,6 @@
      "u": "https://www.infocasas.com.pe/alquilo-departamento-de-estreno-con-vista-al-mar-02-habitaciones-en-san-miguel/194506867",
      "flags": [],
      "p": [
-      [
-       20771,
-       735.0
-      ],
       [
        20773,
        733.0
@@ -163625,10 +163598,14 @@
       [
        20787,
        720.0
+      ],
+      [
+       20791,
+       717.0
       ]
      ],
      "f": 20764,
-     "r": 20787,
+     "r": 20791,
      "dist": "san-miguel"
     },
     "194506749": {
@@ -163655,7 +163632,7 @@
       ]
      ],
      "f": 20764,
-     "r": 20788,
+     "r": 20791,
      "dist": "santa-maria-del-mar"
     },
     "194506983": {
@@ -163682,8 +163659,8 @@
       ]
      ],
      "f": 20764,
-     "r": 20790,
-     "dist": "miraflores"
+     "r": 20791,
+     "dist": "santiago-de-surco"
     },
     "194509611": {
      "op": "venta",
@@ -164372,7 +164349,7 @@
       ]
      ],
      "f": 20765,
-     "r": 20787,
+     "r": 20791,
      "dist": "san-isidro"
     },
     "194517847": {
@@ -164403,7 +164380,7 @@
       ]
      ],
      "f": 20765,
-     "r": 20787,
+     "r": 20791,
      "dist": "san-isidro"
     },
     "194520304": {
@@ -164416,7 +164393,7 @@
      "lng": -76.99618,
      "mon": "USD",
      "monto": 249000.0,
-     "mant": 85.94,
+     "mant": 86.04,
      "anio": "",
      "dorm": "4",
      "zona": "Santiago De Surco",
@@ -164430,8 +164407,8 @@
       ]
      ],
      "f": 20765,
-     "r": 20790,
-     "dist": "miraflores"
+     "r": 20791,
+     "dist": "santiago-de-surco"
     },
     "194520124": {
      "op": "alquiler",
@@ -164484,14 +164461,14 @@
       ]
      ],
      "f": 20765,
-     "r": 20788,
+     "r": 20791,
      "dist": "santiago-de-surco"
     },
     "194517860": {
      "op": "venta",
      "tipo": "casas",
      "ciudad": "lima",
-     "usd": 4894199.0,
+     "usd": 4875503.0,
      "area": 870.0,
      "lat": -12.11516,
      "lng": -76.96485,
@@ -164505,10 +164482,6 @@
      "u": "https://www.infocasas.com.pe/venta-lujosa-mansion-en-casuarinas-609-1071-1-lucy/194517860",
      "flags": [],
      "p": [
-      [
-       20771,
-       4994888.0
-      ],
       [
        20773,
        4982707.0
@@ -164536,10 +164509,14 @@
       [
        20788,
        4894199.0
+      ],
+      [
+       20791,
+       4875503.0
       ]
      ],
      "f": 20765,
-     "r": 20788,
+     "r": 20791,
      "dist": "santiago-de-surco"
     },
     "194521095": {
@@ -164661,7 +164638,7 @@
      "lng": -77.01033,
      "mon": "USD",
      "monto": 105000.0,
-     "mant": 54.43,
+     "mant": 54.49,
      "anio": "",
      "dorm": "3",
      "zona": "Santiago De Surco",
@@ -164675,8 +164652,8 @@
       ]
      ],
      "f": 20767,
-     "r": 20790,
-     "dist": "miraflores"
+     "r": 20791,
+     "dist": "santiago-de-surco"
     },
     "194532011": {
      "op": "venta",
@@ -164688,7 +164665,7 @@
      "lng": -76.9618,
      "mon": "USD",
      "monto": 555000.0,
-     "mant": 205.11,
+     "mant": 205.34,
      "anio": "",
      "dorm": "3",
      "zona": "Santiago De Surco",
@@ -164702,8 +164679,8 @@
       ]
      ],
      "f": 20767,
-     "r": 20790,
-     "dist": "miraflores"
+     "r": 20791,
+     "dist": "santiago-de-surco"
     },
     "194524144": {
      "op": "venta",
@@ -164715,7 +164692,7 @@
      "lng": -77.01342,
      "mon": "USD",
      "monto": 105000.0,
-     "mant": 57.29,
+     "mant": 57.36,
      "anio": "",
      "dorm": "3",
      "zona": "Santiago De Surco",
@@ -164729,8 +164706,8 @@
       ]
      ],
      "f": 20767,
-     "r": 20790,
-     "dist": "miraflores"
+     "r": 20791,
+     "dist": "santiago-de-surco"
     },
     "194528998": {
      "op": "alquiler",
@@ -165254,8 +165231,8 @@
       ]
      ],
      "f": 20769,
-     "r": 20790,
-     "dist": "miraflores"
+     "r": 20791,
+     "dist": "san-isidro"
     },
     "194545826": {
      "op": "venta",
@@ -165308,7 +165285,7 @@
       ]
      ],
      "f": 20769,
-     "r": 20787,
+     "r": 20791,
      "dist": "san-isidro"
     },
     "194547386": {
@@ -165335,14 +165312,14 @@
       ]
      ],
      "f": 20769,
-     "r": 20787,
+     "r": 20791,
      "dist": "san-isidro"
     },
     "194547385": {
      "op": "venta",
      "tipo": "casas",
      "ciudad": "lima",
-     "usd": 1344955.0,
+     "usd": 1339817.0,
      "area": 352.0,
      "lat": -12.10499,
      "lng": -77.0509,
@@ -165356,10 +165333,6 @@
      "u": "https://www.infocasas.com.pe/venta-penthouse-moderno-en-san-isidro-dpt-6-609-1136-2/194547385",
      "flags": [],
      "p": [
-      [
-       20771,
-       1372624.0
-      ],
       [
        20773,
        1369277.0
@@ -165387,17 +165360,21 @@
       [
        20787,
        1344955.0
+      ],
+      [
+       20791,
+       1339817.0
       ]
      ],
      "f": 20769,
-     "r": 20787,
+     "r": 20791,
      "dist": "san-isidro"
     },
     "194536634": {
      "op": "alquiler",
      "tipo": "casas",
      "ciudad": "lima",
-     "usd": 3720.0,
+     "usd": 3705.0,
      "area": 300.0,
      "lat": -12.09528,
      "lng": -77.01383,
@@ -165411,10 +165388,6 @@
      "u": "https://www.infocasas.com.pe/casa-en-corpac/194536634",
      "flags": [],
      "p": [
-      [
-       20771,
-       3796.0
-      ],
       [
        20773,
        3787.0
@@ -165442,10 +165415,14 @@
       [
        20787,
        3720.0
+      ],
+      [
+       20791,
+       3705.0
       ]
      ],
      "f": 20769,
-     "r": 20787,
+     "r": 20791,
      "dist": "san-isidro"
     },
     "194536633": {
@@ -165472,7 +165449,7 @@
       ]
      ],
      "f": 20769,
-     "r": 20787,
+     "r": 20791,
      "dist": "san-isidro"
     },
     "194536632": {
@@ -166396,7 +166373,7 @@
       ]
      ],
      "f": 20771,
-     "r": 20787,
+     "r": 20791,
      "dist": "san-isidro"
     },
     "194547382": {
@@ -166423,8 +166400,8 @@
       ]
      ],
      "f": 20771,
-     "r": 20790,
-     "dist": "miraflores"
+     "r": 20791,
+     "dist": "san-isidro"
     },
     "194559030": {
      "op": "venta",
@@ -166490,7 +166467,7 @@
      "lng": -77.09579,
      "mon": "USD",
      "monto": 350000.0,
-     "mant": 257.82,
+     "mant": 258.11,
      "anio": "",
      "dorm": "3",
      "zona": "Santiago De Surco",
@@ -166504,8 +166481,8 @@
       ]
      ],
      "f": 20771,
-     "r": 20790,
-     "dist": "miraflores"
+     "r": 20791,
+     "dist": "santiago-de-surco"
     },
     "194558698": {
      "op": "venta",
@@ -166562,8 +166539,8 @@
       ]
      ],
      "f": 20771,
-     "r": 20790,
-     "dist": "miraflores"
+     "r": 20791,
+     "dist": "santiago-de-surco"
     },
     "194553486": {
      "op": "alquiler",
@@ -167534,14 +167511,14 @@
       ]
      ],
      "f": 20773,
-     "r": 20790,
-     "dist": "miraflores"
+     "r": 20791,
+     "dist": "san-isidro"
     },
     "194562597": {
      "op": "venta",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 209402.0,
+     "usd": 209647.0,
      "area": 90.0,
      "lat": -12.09717,
      "lng": -77.05674,
@@ -167555,10 +167532,6 @@
      "u": "https://www.infocasas.com.pe/depa-cerca-a-parques-en-san-isidro-dpto-703-609-280-1/194562597",
      "flags": [],
      "p": [
-      [
-       20776,
-       214057.0
-      ],
       [
        20778,
        213101.0
@@ -167586,11 +167559,15 @@
       [
        20790,
        209402.0
+      ],
+      [
+       20791,
+       209647.0
       ]
      ],
      "f": 20773,
-     "r": 20790,
-     "dist": "miraflores"
+     "r": 20791,
+     "dist": "san-isidro"
     },
     "194563816": {
      "op": "venta",
@@ -167616,7 +167593,7 @@
       ]
      ],
      "f": 20773,
-     "r": 20788,
+     "r": 20791,
      "dist": "santiago-de-surco"
     },
     "194563818": {
@@ -168468,7 +168445,7 @@
       ]
      ],
      "f": 20776,
-     "r": 20787,
+     "r": 20791,
      "dist": "san-isidro"
     },
     "194572762": {
@@ -168495,7 +168472,7 @@
       ]
      ],
      "f": 20776,
-     "r": 20787,
+     "r": 20791,
      "dist": "san-isidro"
     },
     "194567264": {
@@ -168549,14 +168526,14 @@
       ]
      ],
      "f": 20776,
-     "r": 20787,
+     "r": 20791,
      "dist": "san-juan-de-lurigancho"
     },
     "194571450": {
      "op": "alquiler",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 633.0,
+     "usd": 631.0,
      "area": 78.0,
      "lat": -12.06496,
      "lng": -77.08037,
@@ -168589,10 +168566,14 @@
       [
        20787,
        633.0
+      ],
+      [
+       20791,
+       631.0
       ]
      ],
      "f": 20776,
-     "r": 20787,
+     "r": 20791,
      "dist": "san-miguel"
     },
     "194568723": {
@@ -168605,7 +168586,7 @@
      "lng": -77.07225,
      "mon": "USD",
      "monto": 350000.0,
-     "mant": 257.81,
+     "mant": 258.11,
      "anio": "",
      "dorm": "3",
      "zona": "Santiago De Surco",
@@ -168619,8 +168600,8 @@
       ]
      ],
      "f": 20776,
-     "r": 20790,
-     "dist": "miraflores"
+     "r": 20791,
+     "dist": "santiago-de-surco"
     },
     "194567268": {
      "op": "venta",
@@ -168636,8 +168617,8 @@
      "anio": "",
      "dorm": "3",
      "zona": "Santiago De Surco",
-     "titulo": "vendo Departamento en primer piso 3 dormitorios Terraza MONTERRICO Surco",
-     "u": "https://www.infocasas.com.pe/vendo-departamento-en-primer-piso-3-dormitorios-terraza-monterrico-surco/194567268",
+     "titulo": "vendo Departamento  1er piso, 3 dormitorios,  área de servicio, gran terraza  MO",
+     "u": "https://www.infocasas.com.pe/vendo-departamento-1er-piso-3-dormitorios-area-de-servicio-gran-terraza-monterrico-surco/194567268",
      "flags": [],
      "p": [
       [
@@ -168646,7 +168627,7 @@
       ]
      ],
      "f": 20776,
-     "r": 20788,
+     "r": 20791,
      "dist": "santiago-de-surco"
     },
     "194567256": {
@@ -168673,8 +168654,8 @@
       ]
      ],
      "f": 20776,
-     "r": 20790,
-     "dist": "miraflores"
+     "r": 20791,
+     "dist": "santiago-de-surco"
     },
     "194572754": {
      "op": "alquiler",
@@ -168700,7 +168681,7 @@
       ]
      ],
      "f": 20776,
-     "r": 20788,
+     "r": 20791,
      "dist": "santiago-de-surco"
     },
     "194572752": {
@@ -168727,14 +168708,14 @@
       ]
      ],
      "f": 20776,
-     "r": 20788,
+     "r": 20791,
      "dist": "santiago-de-surco"
     },
     "194571095": {
      "op": "alquiler",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 417.0,
+     "usd": 416.0,
      "area": 60.0,
      "lat": -12.13431,
      "lng": -77.0049,
@@ -168763,10 +168744,14 @@
       [
        20788,
        417.0
+      ],
+      [
+       20791,
+       416.0
       ]
      ],
      "f": 20776,
-     "r": 20788,
+     "r": 20791,
      "dist": "santiago-de-surco"
     },
     "194567258": {
@@ -168793,7 +168778,7 @@
       ]
      ],
      "f": 20776,
-     "r": 20788,
+     "r": 20791,
      "dist": "santiago-de-surco"
     },
     "194627884": {
@@ -169138,8 +169123,8 @@
       ]
      ],
      "f": 20778,
-     "r": 20790,
-     "dist": "miraflores"
+     "r": 20791,
+     "dist": "san-isidro"
     },
     "194627889": {
      "op": "venta",
@@ -169165,8 +169150,8 @@
       ]
      ],
      "f": 20778,
-     "r": 20790,
-     "dist": "miraflores"
+     "r": 20791,
+     "dist": "san-isidro"
     },
     "194634054": {
      "op": "venta",
@@ -169192,8 +169177,8 @@
       ]
      ],
      "f": 20778,
-     "r": 20790,
-     "dist": "miraflores"
+     "r": 20791,
+     "dist": "san-isidro"
     },
     "194627890": {
      "op": "venta",
@@ -169219,8 +169204,8 @@
       ]
      ],
      "f": 20778,
-     "r": 20790,
-     "dist": "miraflores"
+     "r": 20791,
+     "dist": "san-isidro"
     },
     "194627888": {
      "op": "venta",
@@ -169246,20 +169231,20 @@
       ]
      ],
      "f": 20778,
-     "r": 20787,
+     "r": 20791,
      "dist": "san-isidro"
     },
     "194635424": {
      "op": "venta",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 229168.0,
+     "usd": 229435.0,
      "area": 108.0,
      "lat": -12.11886,
      "lng": -76.99252,
      "mon": "PEN",
      "monto": 800000.0,
-     "mant": 97.4,
+     "mant": 97.51,
      "anio": "",
      "dorm": "3",
      "zona": "Santiago De Surco",
@@ -169294,11 +169279,15 @@
       [
        20790,
        229168.0
+      ],
+      [
+       20791,
+       229435.0
       ]
      ],
      "f": 20778,
-     "r": 20790,
-     "dist": "miraflores"
+     "r": 20791,
+     "dist": "santiago-de-surco"
     },
     "194640164": {
      "op": "venta",
@@ -169324,8 +169313,8 @@
       ]
      ],
      "f": 20778,
-     "r": 20790,
-     "dist": "miraflores"
+     "r": 20791,
+     "dist": "santiago-de-surco"
     },
     "194640165": {
      "op": "venta",
@@ -169351,8 +169340,8 @@
       ]
      ],
      "f": 20778,
-     "r": 20790,
-     "dist": "miraflores"
+     "r": 20791,
+     "dist": "santiago-de-surco"
     },
     "194640166": {
      "op": "venta",
@@ -169378,8 +169367,8 @@
       ]
      ],
      "f": 20778,
-     "r": 20790,
-     "dist": "miraflores"
+     "r": 20791,
+     "dist": "santiago-de-surco"
     },
     "194640167": {
      "op": "venta",
@@ -169405,8 +169394,8 @@
       ]
      ],
      "f": 20778,
-     "r": 20790,
-     "dist": "miraflores"
+     "r": 20791,
+     "dist": "santiago-de-surco"
     },
     "194640160": {
      "op": "venta",
@@ -169988,7 +169977,7 @@
       ]
      ],
      "f": 20781,
-     "r": 20787,
+     "r": 20791,
      "dist": "san-isidro"
     },
     "194642869": {
@@ -170015,20 +170004,20 @@
       ]
      ],
      "f": 20781,
-     "r": 20787,
+     "r": 20791,
      "dist": "san-isidro"
     },
     "194645218": {
      "op": "alquiler",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 461.0,
+     "usd": 459.0,
      "area": 65.0,
      "lat": -12.01692,
      "lng": -76.99722,
      "mon": "PEN",
      "monto": 1600.0,
-     "mant": 40.34,
+     "mant": 40.16,
      "anio": "",
      "dorm": "3",
      "zona": "San Juan De Lurigancho",
@@ -170047,10 +170036,14 @@
       [
        20785,
        461.0
+      ],
+      [
+       20791,
+       459.0
       ]
      ],
      "f": 20781,
-     "r": 20787,
+     "r": 20791,
      "dist": "san-juan-de-lurigancho"
     },
     "194649594": {
@@ -170738,7 +170731,7 @@
      "lng": -77.01513,
      "mon": "USD",
      "monto": 2000.0,
-     "mant": 129.6,
+     "mant": 129.06,
      "anio": "",
      "dorm": "3",
      "zona": "San Isidro",
@@ -170752,7 +170745,7 @@
       ]
      ],
      "f": 20782,
-     "r": 20787,
+     "r": 20791,
      "dist": "san-isidro"
     },
     "194653563": {
@@ -170779,20 +170772,20 @@
       ]
      ],
      "f": 20783,
-     "r": 20790,
-     "dist": "miraflores"
+     "r": 20791,
+     "dist": "santiago-de-surco"
     },
     "194643871": {
      "op": "alquiler",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 518.0,
+     "usd": 516.0,
      "area": 77.0,
      "lat": -12.15782,
      "lng": -76.98962,
      "mon": "PEN",
      "monto": 1800.0,
-     "mant": 66.14,
+     "mant": 65.99,
      "anio": "",
      "dorm": "3",
      "zona": "Santiago De Surco",
@@ -170807,10 +170800,14 @@
       [
        20788,
        518.0
+      ],
+      [
+       20791,
+       516.0
       ]
      ],
      "f": 20783,
-     "r": 20788,
+     "r": 20791,
      "dist": "santiago-de-surco"
     },
     "194657019": {
@@ -171471,14 +171468,14 @@
       ]
      ],
      "f": 20785,
-     "r": 20790,
-     "dist": "miraflores"
+     "r": 20791,
+     "dist": "san-isidro"
     },
     "194663519": {
      "op": "alquiler",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 720.0,
+     "usd": 717.0,
      "area": 54.0,
      "lat": -12.09735,
      "lng": -77.03239,
@@ -171499,10 +171496,14 @@
       [
        20787,
        720.0
+      ],
+      [
+       20791,
+       717.0
       ]
      ],
      "f": 20785,
-     "r": 20787,
+     "r": 20791,
      "dist": "san-isidro"
     },
     "194668142": {
@@ -171540,7 +171541,7 @@
      "op": "alquiler",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 576.0,
+     "usd": 574.0,
      "area": 180.0,
      "lat": -12.03471,
      "lng": -76.95413,
@@ -171561,17 +171562,21 @@
       [
        20788,
        576.0
+      ],
+      [
+       20791,
+       574.0
       ]
      ],
      "f": 20785,
-     "r": 20788,
+     "r": 20791,
      "dist": "santa-anita"
     },
     "194671806": {
      "op": "venta",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 348335.0,
+     "usd": 348742.0,
      "area": 135.0,
      "lat": -12.11276,
      "lng": -76.98653,
@@ -171596,17 +171601,21 @@
       [
        20790,
        348335.0
+      ],
+      [
+       20791,
+       348742.0
       ]
      ],
      "f": 20785,
-     "r": 20790,
-     "dist": "miraflores"
+     "r": 20791,
+     "dist": "santiago-de-surco"
     },
     "194671803": {
      "op": "venta",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 273856.0,
+     "usd": 274175.0,
      "area": 87.0,
      "lat": -12.11276,
      "lng": -76.98653,
@@ -171631,17 +171640,21 @@
       [
        20790,
        273856.0
+      ],
+      [
+       20791,
+       274175.0
       ]
      ],
      "f": 20785,
-     "r": 20790,
-     "dist": "miraflores"
+     "r": 20791,
+     "dist": "santiago-de-surco"
     },
     "194671810": {
      "op": "venta",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 474664.0,
+     "usd": 475218.0,
      "area": 175.0,
      "lat": -12.11276,
      "lng": -76.98653,
@@ -171666,17 +171679,21 @@
       [
        20790,
        474664.0
+      ],
+      [
+       20791,
+       475218.0
       ]
      ],
      "f": 20785,
-     "r": 20790,
-     "dist": "miraflores"
+     "r": 20791,
+     "dist": "santiago-de-surco"
     },
     "194671808": {
      "op": "venta",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 474664.0,
+     "usd": 475218.0,
      "area": 165.0,
      "lat": -12.11276,
      "lng": -76.98653,
@@ -171701,17 +171718,21 @@
       [
        20790,
        474664.0
+      ],
+      [
+       20791,
+       475218.0
       ]
      ],
      "f": 20785,
-     "r": 20790,
-     "dist": "miraflores"
+     "r": 20791,
+     "dist": "santiago-de-surco"
     },
     "194671802": {
      "op": "venta",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 294194.0,
+     "usd": 294538.0,
      "area": 111.0,
      "lat": -12.11276,
      "lng": -76.98653,
@@ -171736,17 +171757,21 @@
       [
        20790,
        294194.0
+      ],
+      [
+       20791,
+       294538.0
       ]
      ],
      "f": 20785,
-     "r": 20790,
-     "dist": "miraflores"
+     "r": 20791,
+     "dist": "santiago-de-surco"
     },
     "194671805": {
      "op": "venta",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 444500.0,
+     "usd": 445019.0,
      "area": 151.0,
      "lat": -12.11276,
      "lng": -76.98653,
@@ -171771,17 +171796,21 @@
       [
        20790,
        444500.0
+      ],
+      [
+       20791,
+       445019.0
       ]
      ],
      "f": 20785,
-     "r": 20790,
-     "dist": "miraflores"
+     "r": 20791,
+     "dist": "santiago-de-surco"
     },
     "194671809": {
      "op": "venta",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 494516.0,
+     "usd": 492627.0,
      "area": 130.0,
      "lat": -12.11276,
      "lng": -76.98653,
@@ -171802,10 +171831,14 @@
       [
        20788,
        494516.0
+      ],
+      [
+       20791,
+       492627.0
       ]
      ],
      "f": 20785,
-     "r": 20788,
+     "r": 20791,
      "dist": "santiago-de-surco"
     },
     "194676820": {
@@ -171839,7 +171872,7 @@
      "op": "venta",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 363546.0,
+     "usd": 363971.0,
      "area": 132.0,
      "lat": -12.11276,
      "lng": -76.98653,
@@ -171864,17 +171897,21 @@
       [
        20790,
        363546.0
+      ],
+      [
+       20791,
+       363971.0
       ]
      ],
      "f": 20785,
-     "r": 20790,
-     "dist": "miraflores"
+     "r": 20791,
+     "dist": "santiago-de-surco"
     },
     "194671807": {
      "op": "venta",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 423780.0,
+     "usd": 422161.0,
      "area": 150.0,
      "lat": -12.11276,
      "lng": -76.98653,
@@ -171895,10 +171932,14 @@
       [
        20788,
        423780.0
+      ],
+      [
+       20791,
+       422161.0
       ]
      ],
      "f": 20785,
-     "r": 20788,
+     "r": 20791,
      "dist": "santiago-de-surco"
     },
     "194676812": {
@@ -171952,7 +171993,7 @@
       ]
      ],
      "f": 20785,
-     "r": 20788,
+     "r": 20791,
      "dist": "santiago-de-surco"
     },
     "194676821": {
@@ -172778,7 +172819,7 @@
       ]
      ],
      "f": 20787,
-     "r": 20790,
+     "r": 20791,
      "dist": "arequipa"
     },
     "194680272": {
@@ -172865,7 +172906,7 @@
       ]
      ],
      "f": 20787,
-     "r": 20790,
+     "r": 20791,
      "dist": "arequipa"
     },
     "194680225": {
@@ -172894,7 +172935,7 @@
       ]
      ],
      "f": 20787,
-     "r": 20790,
+     "r": 20791,
      "dist": "arequipa"
     },
     "194680216": {
@@ -172952,7 +172993,7 @@
       ]
      ],
      "f": 20788,
-     "r": 20790,
+     "r": 20791,
      "dist": "arequipa"
     },
     "194682753": {
@@ -172981,7 +173022,7 @@
       ]
      ],
      "f": 20788,
-     "r": 20790,
+     "r": 20791,
      "dist": "arequipa"
     },
     "194682711": {
@@ -173039,7 +173080,7 @@
       ]
      ],
      "f": 20788,
-     "r": 20790,
+     "r": 20791,
      "dist": "arequipa"
     },
     "194682724": {
@@ -173097,7 +173138,7 @@
       ]
      ],
      "f": 20788,
-     "r": 20790,
+     "r": 20791,
      "dist": "arequipa"
     },
     "194682737": {
@@ -173265,7 +173306,7 @@
       ]
      ],
      "f": 20788,
-     "r": 20790,
+     "r": 20791,
      "dist": "arequipa"
     },
     "194682647": {
@@ -173294,7 +173335,7 @@
       ]
      ],
      "f": 20788,
-     "r": 20790,
+     "r": 20791,
      "dist": "arequipa"
     },
     "194682658": {
@@ -173323,7 +173364,7 @@
       ]
      ],
      "f": 20788,
-     "r": 20790,
+     "r": 20791,
      "dist": "arequipa"
     },
     "194684526": {
@@ -173741,7 +173782,7 @@
      "lng": -77.06736,
      "mon": "USD",
      "monto": 350000.0,
-     "mant": 257.81,
+     "mant": 258.11,
      "anio": "",
      "dorm": "3",
      "zona": "Santiago De Surco",
@@ -173755,8 +173796,8 @@
       ]
      ],
      "f": 20790,
-     "r": 20790,
-     "dist": "miraflores"
+     "r": 20791,
+     "dist": "santiago-de-surco"
     },
     "194685882": {
      "op": "venta",
@@ -173782,8 +173823,8 @@
       ]
      ],
      "f": 20790,
-     "r": 20790,
-     "dist": "miraflores"
+     "r": 20791,
+     "dist": "santiago-de-surco"
     },
     "194692034": {
      "op": "venta",
@@ -173870,7 +173911,7 @@
      "op": "venta",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 192788.0,
+     "usd": 193013.0,
      "area": 101.0,
      "lat": -12.14312,
      "lng": -77.0003,
@@ -173887,11 +173928,15 @@
       [
        20790,
        192788.0
+      ],
+      [
+       20791,
+       193013.0
       ]
      ],
      "f": 20790,
-     "r": 20790,
-     "dist": "miraflores"
+     "r": 20791,
+     "dist": "santiago-de-surco"
     },
     "194685889": {
      "op": "venta",
@@ -173917,8 +173962,8 @@
       ]
      ],
      "f": 20790,
-     "r": 20790,
-     "dist": "miraflores"
+     "r": 20791,
+     "dist": "santiago-de-surco"
     },
     "194692033": {
      "op": "venta",
@@ -173934,8 +173979,8 @@
      "anio": "",
      "dorm": "3",
      "zona": "Santiago De Surco",
-     "titulo": "Venta de Departamento en Surco, Urbanización Pancho Fierro, remodelado, 3 dormit",
-     "u": "https://www.infocasas.com.pe/venta-de-departamento-en-surco-urbanizacion-pancho-fierro-remodelado-3-dormitorios-terraza-bar/194692033",
+     "titulo": "Venta de Departamento, remodelado, 3 dormitorios, terraza, bar, 1 estacionamient",
+     "u": "https://www.infocasas.com.pe/venta-de-departamento-remodelado-3-dormitorios-terraza-bar-1-estacionamiento/194692033",
      "flags": [],
      "p": [
       [
@@ -173944,8 +173989,8 @@
       ]
      ],
      "f": 20790,
-     "r": 20790,
-     "dist": "miraflores"
+     "r": 20791,
+     "dist": "santiago-de-surco"
     },
     "194685886": {
      "op": "venta",
@@ -173971,8 +174016,8 @@
       ]
      ],
      "f": 20790,
-     "r": 20790,
-     "dist": "miraflores"
+     "r": 20791,
+     "dist": "san-isidro"
     },
     "194692037": {
      "op": "venta",
@@ -174052,8 +174097,8 @@
       ]
      ],
      "f": 20790,
-     "r": 20790,
-     "dist": "miraflores"
+     "r": 20791,
+     "dist": "santiago-de-surco"
     },
     "194692032": {
      "op": "venta",
@@ -174324,15 +174369,204 @@
      "f": 20791,
      "r": 20791,
      "dist": "san-borja"
+    },
+    "194704943": {
+     "op": "venta",
+     "tipo": "departamentos",
+     "ciudad": "lima",
+     "usd": 802000.0,
+     "area": 201.0,
+     "lat": -12.09843,
+     "lng": -77.04198,
+     "mon": "USD",
+     "monto": 802000.0,
+     "mant": 0.0,
+     "anio": "",
+     "dorm": "4",
+     "zona": "San Isidro",
+     "titulo": "Exclusivo departamento de 3 dormitorios a 2 cuadras del Golf San Isidro",
+     "u": "https://www.infocasas.com.pe/exclusivo-departamento-de-3-dormitorios-a-2-cuadras-del-golf-san-isidro/194704943",
+     "flags": [],
+     "p": [
+      [
+       20791,
+       802000.0
+      ]
+     ],
+     "f": 20791,
+     "r": 20791,
+     "dist": "san-isidro"
+    },
+    "194687885": {
+     "op": "venta",
+     "tipo": "casas",
+     "ciudad": "lima",
+     "usd": 195000.0,
+     "area": 264.0,
+     "lat": -11.94604,
+     "lng": -76.981,
+     "mon": "USD",
+     "monto": 195000.0,
+     "mant": 0.0,
+     "anio": "",
+     "dorm": "5",
+     "zona": "San Juan De Lurigancho",
+     "titulo": "¡Oportunidad de Inversion! Casa de 4 Pisos con Cochera en San Juan de Lurigancho",
+     "u": "https://www.infocasas.com.pe/oportunidad-de-inversion-casa-de-4-pisos-con-cochera-en-san-juan-de-lurigancho/194687885",
+     "flags": [],
+     "p": [
+      [
+       20791,
+       195000.0
+      ]
+     ],
+     "f": 20791,
+     "r": 20791,
+     "dist": "san-juan-de-lurigancho"
+    },
+    "194692023": {
+     "op": "venta",
+     "tipo": "casas",
+     "ciudad": "lima",
+     "usd": 180000.0,
+     "area": 90.0,
+     "lat": -12.03797,
+     "lng": -76.95595,
+     "mon": "USD",
+     "monto": 180000.0,
+     "mant": 0.0,
+     "anio": "",
+     "dorm": "2",
+     "zona": "San Juan De Lurigancho",
+     "titulo": "Casa en San Juan de Lurigancho",
+     "u": "https://www.infocasas.com.pe/casa-en-san-juan-de-lurigancho/194692023",
+     "flags": [],
+     "p": [
+      [
+       20791,
+       180000.0
+      ]
+     ],
+     "f": 20791,
+     "r": 20791,
+     "dist": "san-juan-de-lurigancho"
+    },
+    "194697832": {
+     "op": "alquiler",
+     "tipo": "departamentos",
+     "ciudad": "lima",
+     "usd": 516.0,
+     "area": 62.0,
+     "lat": -12.08448,
+     "lng": -77.07961,
+     "mon": "PEN",
+     "monto": 1800.0,
+     "mant": 86.0,
+     "anio": "",
+     "dorm": "2",
+     "zona": "San Miguel",
+     "titulo": "SE ALQUILA DPTO. EN SAN MIGUEL EN 1ER PISO",
+     "u": "https://www.infocasas.com.pe/se-alquila-dpto-en-san-miguel-en-1er-piso/194697832",
+     "flags": [],
+     "p": [
+      [
+       20791,
+       516.0
+      ]
+     ],
+     "f": 20791,
+     "r": 20791,
+     "dist": "san-miguel"
+    },
+    "194704948": {
+     "op": "venta",
+     "tipo": "departamentos",
+     "ciudad": "lima",
+     "usd": 289000.0,
+     "area": 139.0,
+     "lat": -12.4067,
+     "lng": -76.77504,
+     "mon": "USD",
+     "monto": 289000.0,
+     "mant": 0.0,
+     "anio": "",
+     "dorm": "3",
+     "zona": "Santa Maria Del Mar",
+     "titulo": "VENDO DEPARTAMENTO AMOBLADO - Playa Santa María del Mar",
+     "u": "https://www.infocasas.com.pe/vendo-departamento-amoblado-playa-santa-maria-del-mar/194704948",
+     "flags": [],
+     "p": [
+      [
+       20791,
+       289000.0
+      ]
+     ],
+     "f": 20791,
+     "r": 20791,
+     "dist": "santa-maria-del-mar"
+    },
+    "194704554": {
+     "op": "venta",
+     "tipo": "departamentos",
+     "ciudad": "lima",
+     "usd": 210000.0,
+     "area": 153.0,
+     "lat": -12.12187,
+     "lng": -76.98999,
+     "mon": "USD",
+     "monto": 210000.0,
+     "mant": 100.38,
+     "anio": "",
+     "dorm": "3",
+     "zona": "Santiago De Surco",
+     "titulo": "TRIPLEX EN VENTA EN HIGUERETA – SURCO",
+     "u": "https://www.infocasas.com.pe/triplex-en-venta-en-higuereta-surco/194704554",
+     "flags": [],
+     "p": [
+      [
+       20791,
+       210000.0
+      ]
+     ],
+     "f": 20791,
+     "r": 20791,
+     "dist": "santiago-de-surco"
+    },
+    "194708861": {
+     "op": "alquiler",
+     "tipo": "departamentos",
+     "ciudad": "lima",
+     "usd": 544.0,
+     "area": 29.0,
+     "lat": -12.13073,
+     "lng": -76.99218,
+     "mon": "PEN",
+     "monto": 1900.0,
+     "mant": 31.56,
+     "anio": "",
+     "dorm": "2",
+     "zona": "Santiago De Surco",
+     "titulo": "Alquilo Minidepartamento Independiente Frente Al Parque Argentina – Vista Ale",
+     "u": "https://www.infocasas.com.pe/alquilo-minidepartamento-independiente-frente-al-parque-argentina-vista-ale/194708861",
+     "flags": [],
+     "p": [
+      [
+       20791,
+       544.0
+      ]
+     ],
+     "f": 20791,
+     "r": 20791,
+     "dist": "santiago-de-surco"
     }
    },
-   "tc": 3.4836065573770494,
-   "turno": 120,
+   "tc": 3.4868197189090027,
+   "turno": 159,
    "pagina": 1,
    "rotacion_ciudades": {
     "arequipa": {
      "turno": 0,
-     "pagina": 2
+     "pagina": 1
     },
     "cusco": {
      "turno": 0,
@@ -174354,50 +174588,50 @@
    "ultima_cobertura": {
     "lima": {
      "paginas": 40,
-     "validos": 71,
-     "fuera_ciudad": 1,
-     "momento": 1796371707
+     "validos": 80,
+     "fuera_ciudad": 0,
+     "momento": 1796418241
     },
     "arequipa": {
      "paginas": 4,
-     "validos": 22,
+     "validos": 11,
      "fuera_ciudad": 0,
-     "momento": 1796371707
+     "momento": 1796418241
     },
     "cusco": {
      "paginas": 4,
      "validos": 0,
      "fuera_ciudad": 0,
-     "momento": 1796371707
+     "momento": 1796418241
     },
     "cajamarca": {
      "paginas": 4,
      "validos": 1,
      "fuera_ciudad": 3,
-     "momento": 1796371707
+     "momento": 1796418241
     },
     "trujillo": {
      "paginas": 4,
      "validos": 0,
      "fuera_ciudad": 0,
-     "momento": 1796371707
+     "momento": 1796418241
     },
     "huaraz": {
      "paginas": 4,
      "validos": 0,
      "fuera_ciudad": 0,
-     "momento": 1796371707
+     "momento": 1796418241
     }
    }
   },
   "cobertura_ciudades": {
    "lima": {
     "ciudad": "Lima",
-    "ventas": 1215,
-    "alquileres": 389,
+    "ventas": 1220,
+    "alquileres": 391,
     "estado": "con datos; comparables por microzona pendientes de cada aviso",
     "proyectos": 824,
-    "momento": 1796371707
+    "momento": 1796418241
    },
    "arequipa": {
     "ciudad": "Arequipa",
@@ -174405,7 +174639,7 @@
     "alquileres": 1,
     "estado": "insuficiente para rentabilidad",
     "proyectos": 7,
-    "momento": 1796371707
+    "momento": 1796418241
    },
    "cusco": {
     "ciudad": "Cusco",
@@ -174413,7 +174647,7 @@
     "alquileres": 0,
     "estado": "insuficiente para rentabilidad",
     "proyectos": 1,
-    "momento": 1796371707
+    "momento": 1796418241
    },
    "cajamarca": {
     "ciudad": "Cajamarca",
@@ -174421,7 +174655,7 @@
     "alquileres": 0,
     "estado": "insuficiente para rentabilidad",
     "proyectos": 0,
-    "momento": 1796371707
+    "momento": 1796418241
    },
    "trujillo": {
     "ciudad": "Trujillo",
@@ -174429,7 +174663,7 @@
     "alquileres": 0,
     "estado": "insuficiente para rentabilidad",
     "proyectos": 0,
-    "momento": 1796371707
+    "momento": 1796418241
    },
    "huaraz": {
     "ciudad": "Huaraz",
@@ -174437,7 +174671,7 @@
     "alquileres": 0,
     "estado": "sin datos",
     "proyectos": 0,
-    "momento": 1796371707
+    "momento": 1796418241
    }
   }
  }
