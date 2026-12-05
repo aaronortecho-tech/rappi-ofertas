@@ -13,7 +13,6 @@
   "0de20261f29dd8e9": 1793167205,
   "0e676a1c716113d9": 1794468578,
   "1241c17799a97738": 1794176441,
-  "196bf457c5db078e": 1791312305,
   "1a22fa524f98ee75": 1793483292,
   "1b85a40ca9129b2d": 1792252074,
   "1ba5cddc92587eb5": 1793734918,
@@ -111,13 +110,13 @@
   "fed3be03a3964ffa": 1795289628
  },
  "failures": {
-  "Nexo Inmobiliario/proyectos": 55
+  "Nexo Inmobiliario/proyectos": 56
  },
  "last_failure_notice": 1796458123,
  "store_list": {},
  "price_history": {},
  "value_notices": {},
- "saved_at": 1796458123,
+ "saved_at": 1796503576,
  "history": {},
  "cursors": {},
  "flight_alerts": {},
@@ -804,7 +803,7 @@
       ]
      },
      "r": 20758,
-     "x": 20791
+     "x": 20792
     },
     "2064": {
      "u": "https://nexoinmobiliario.pe/departamentos/lince/toscana-2064",
@@ -6161,7 +6160,7 @@
       ]
      },
      "r": 20759,
-     "x": 20767
+     "x": 20792
     },
     "2830": {
      "u": "https://nexoinmobiliario.pe/departamentos/magdalena-del-mar/entrenos-2830",
@@ -23649,7 +23648,7 @@
       ]
      },
      "r": 20766,
-     "x": 20785
+     "x": 20792
     },
     "3510": {
      "u": "https://nexoinmobiliario.pe/departamentos/san-miguel/edificio-calamo-3510",
@@ -34805,7 +34804,7 @@
       ]
      },
      "r": 20786,
-     "x": 20791
+     "x": 20792
     },
     "3672": {
      "u": "https://nexoinmobiliario.pe/departamentos/miraflores/lumo-3672",
@@ -37506,18 +37505,6 @@
      "lng": -77.01104,
      "etapa": "en construcción",
      "modelos": {
-      "Modelo SS03": [
-       144.9,
-       3,
-       "PEN",
-       952000.0
-      ],
-      "Modelo 103": [
-       95.9,
-       3,
-       "PEN",
-       831750.0
-      ],
       "Modelo 104": [
        90.9,
        3,
@@ -37548,18 +37535,6 @@
        "PEN",
        770000.0
       ],
-      "Modelo TIPO 02-PISO IMPAR": [
-       90.0,
-       3,
-       "PEN",
-       805500.0
-      ],
-      "Modelo TIPO 04-PISO IMPAR": [
-       90.1,
-       3,
-       "PEN",
-       770000.0
-      ],
       "Modelo TIPO 05-PISO IMPAR": [
        90.0,
        3,
@@ -37568,16 +37543,6 @@
       ]
      },
      "primero": {
-      "Modelo SS03": [
-       "PEN",
-       952000.0,
-       20719
-      ],
-      "Modelo 103": [
-       "PEN",
-       831750.0,
-       20719
-      ],
       "Modelo 104": [
        "PEN",
        811500.0,
@@ -37603,23 +37568,13 @@
        770000.0,
        20719
       ],
-      "Modelo TIPO 02-PISO IMPAR": [
-       "PEN",
-       805500.0,
-       20719
-      ],
-      "Modelo TIPO 04-PISO IMPAR": [
-       "PEN",
-       770000.0,
-       20719
-      ],
       "Modelo TIPO 05-PISO IMPAR": [
        "PEN",
        770000.0,
        20719
       ]
      },
-     "r": 20753,
+     "r": 20792,
      "x": 20792
     },
     "3736": {
@@ -37768,7 +37723,7 @@
        20719
       ]
      },
-     "r": 20753,
+     "r": 20792,
      "x": 20792
     },
     "3737": {
@@ -110632,7 +110587,7 @@
       ]
      },
      "r": 20770,
-     "x": 20784
+     "x": 20792
     },
     "4457": {
      "u": "https://nexoinmobiliario.pe/departamentos/cercado-de-lima/via-real-4457",
@@ -111592,7 +111547,7 @@
       ]
      },
      "r": 20771,
-     "x": 20784
+     "x": 20792
     },
     "4478": {
      "u": "https://nexoinmobiliario.pe/departamentos/pueblo-libre/fonte-4478",
@@ -116398,7 +116353,7 @@
      "valor": 1218200.0
     }
    },
-   "ultima": 1795853390
+   "ultima": 1796503576
   },
   "infocasas": {
    "avisos": {
@@ -162883,8 +162838,8 @@
       ]
      ],
      "f": 20762,
-     "r": 20790,
-     "dist": "miraflores"
+     "r": 20792,
+     "dist": "la-victoria"
     },
     "194508766": {
      "op": "venta",
@@ -162914,7 +162869,7 @@
       ]
      ],
      "f": 20762,
-     "r": 20790,
+     "r": 20792,
      "dist": "lince"
     },
     "194500447": {
@@ -163783,7 +163738,7 @@
      "lng": -77.00895,
      "mon": "USD",
      "monto": 135000.0,
-     "mant": 57.29,
+     "mant": 57.3,
      "anio": "",
      "dorm": "3",
      "zona": "Chorrillos",
@@ -163797,8 +163752,8 @@
       ]
      ],
      "f": 20764,
-     "r": 20790,
-     "dist": "miraflores"
+     "r": 20792,
+     "dist": "chorrillos"
     },
     "194517845": {
      "op": "venta",
@@ -163824,20 +163779,20 @@
       ]
      ],
      "f": 20764,
-     "r": 20789,
+     "r": 20792,
      "dist": "chorrillos"
     },
     "194514988": {
      "op": "alquiler",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 574.0,
+     "usd": 573.0,
      "area": 61.0,
      "lat": -11.99254,
      "lng": -77.05763,
      "mon": "PEN",
      "monto": 2000.0,
-     "mant": 57.4,
+     "mant": 57.3,
      "anio": "",
      "dorm": "2",
      "zona": "Independencia",
@@ -163845,10 +163800,6 @@
      "u": "https://www.infocasas.com.pe/alquiler-dpto-amoblado-2-hab2banos-y-cochera-cerca-a-megaplaza/194514988",
      "flags": [],
      "p": [
-      [
-       20770,
-       586.0
-      ],
       [
        20772,
        588.0
@@ -163876,10 +163827,14 @@
       [
        20789,
        574.0
+      ],
+      [
+       20792,
+       573.0
       ]
      ],
      "f": 20764,
-     "r": 20789,
+     "r": 20792,
      "dist": "independencia"
     },
     "194515017": {
@@ -163906,7 +163861,7 @@
       ]
      ],
      "f": 20764,
-     "r": 20790,
+     "r": 20792,
      "dist": "la-victoria"
     },
     "194519236": {
@@ -165756,7 +165711,7 @@
      "op": "alquiler",
      "tipo": "casas",
      "ciudad": "lima",
-     "usd": 2139.0,
+     "usd": 2137.0,
      "area": 96.0,
      "lat": -12.18281,
      "lng": -77.01094,
@@ -165770,10 +165725,6 @@
      "u": "https://www.infocasas.com.pe/local-comercial-en-alquiler-en-chorrillos/194549314",
      "flags": [],
      "p": [
-      [
-       20772,
-       2191.0
-      ],
       [
        20774,
        2188.0
@@ -165801,10 +165752,14 @@
       [
        20789,
        2139.0
+      ],
+      [
+       20792,
+       2137.0
       ]
      ],
      "f": 20770,
-     "r": 20789,
+     "r": 20792,
      "dist": "chorrillos"
     },
     "194551318": {
@@ -166811,7 +166766,7 @@
      "lng": -77.04996,
      "mon": "PEN",
      "monto": 3200.0,
-     "mant": 100.33,
+     "mant": 100.25,
      "anio": "",
      "dorm": "3",
      "zona": "Jesus Maria",
@@ -166849,7 +166804,7 @@
       ]
      ],
      "f": 20772,
-     "r": 20790,
+     "r": 20792,
      "dist": "jesus-maria"
     },
     "194560115": {
@@ -166862,7 +166817,7 @@
      "lng": -77.04996,
      "mon": "PEN",
      "monto": 1800.0,
-     "mant": 57.33,
+     "mant": 57.29,
      "anio": "",
      "dorm": "1",
      "zona": "Jesus Maria",
@@ -166900,7 +166855,7 @@
       ]
      ],
      "f": 20772,
-     "r": 20790,
+     "r": 20792,
      "dist": "jesus-maria"
     },
     "194559769": {
@@ -166955,7 +166910,7 @@
       ]
      ],
      "f": 20772,
-     "r": 20790,
+     "r": 20792,
      "dist": "lince"
     },
     "194560749": {
@@ -167010,7 +166965,7 @@
       ]
      ],
      "f": 20772,
-     "r": 20790,
+     "r": 20792,
      "dist": "lince"
     },
     "194562595": {
@@ -168829,7 +168784,7 @@
      "lng": -77.03998,
      "mon": "PEN",
      "monto": 2500.0,
-     "mant": 80.19,
+     "mant": 80.2,
      "anio": "",
      "dorm": "3",
      "zona": "Jesus Maria",
@@ -168868,7 +168823,7 @@
      ],
      "f": 20776,
      "r": 20792,
-     "dist": "ate"
+     "dist": "jesus-maria"
     },
     "194572017": {
      "op": "alquiler",
@@ -168964,7 +168919,7 @@
       ]
      ],
      "f": 20777,
-     "r": 20790,
+     "r": 20792,
      "dist": "la-molina"
     },
     "194626913": {
@@ -169482,8 +169437,8 @@
       ]
      ],
      "f": 20779,
-     "r": 20790,
-     "dist": "miraflores"
+     "r": 20792,
+     "dist": "jesus-maria"
     },
     "194634616": {
      "op": "alquiler",
@@ -169552,8 +169507,8 @@
       ]
      ],
      "f": 20779,
-     "r": 20790,
-     "dist": "miraflores"
+     "r": 20792,
+     "dist": "lince"
     },
     "194642872": {
      "op": "venta",
@@ -169579,8 +169534,8 @@
       ]
      ],
      "f": 20779,
-     "r": 20790,
-     "dist": "miraflores"
+     "r": 20792,
+     "dist": "lince"
     },
     "194640162": {
      "op": "alquiler",
@@ -169606,7 +169561,7 @@
       ]
      ],
      "f": 20779,
-     "r": 20790,
+     "r": 20792,
      "dist": "lince"
     },
     "194643216": {
@@ -169633,7 +169588,7 @@
       ]
      ],
      "f": 20779,
-     "r": 20790,
+     "r": 20792,
      "dist": "los-olivos"
     },
     "194641985": {
@@ -170412,7 +170367,7 @@
       ]
      ],
      "f": 20782,
-     "r": 20790,
+     "r": 20792,
      "dist": "la-victoria"
     },
     "194648051": {
@@ -170907,8 +170862,8 @@
       ]
      ],
      "f": 20784,
-     "r": 20790,
-     "dist": "miraflores"
+     "r": 20792,
+     "dist": "jesus-maria"
     },
     "194658257": {
      "op": "venta",
@@ -170938,8 +170893,8 @@
       ]
      ],
      "f": 20784,
-     "r": 20790,
-     "dist": "miraflores"
+     "r": 20792,
+     "dist": "la-victoria"
     },
     "194658259": {
      "op": "venta",
@@ -170996,8 +170951,8 @@
       ]
      ],
      "f": 20784,
-     "r": 20790,
-     "dist": "miraflores"
+     "r": 20792,
+     "dist": "la-victoria"
     },
     "194658261": {
      "op": "venta",
@@ -171027,8 +170982,8 @@
       ]
      ],
      "f": 20784,
-     "r": 20790,
-     "dist": "miraflores"
+     "r": 20792,
+     "dist": "la-victoria"
     },
     "194658258": {
      "op": "venta",
@@ -171058,8 +171013,8 @@
       ]
      ],
      "f": 20784,
-     "r": 20790,
-     "dist": "miraflores"
+     "r": 20792,
+     "dist": "la-victoria"
     },
     "194671801": {
      "op": "alquiler",
@@ -171120,7 +171075,7 @@
       ]
      ],
      "f": 20784,
-     "r": 20790,
+     "r": 20792,
      "dist": "lince"
     },
     "194664266": {
@@ -172263,8 +172218,8 @@
       ]
      ],
      "f": 20786,
-     "r": 20790,
-     "dist": "miraflores"
+     "r": 20792,
+     "dist": "chorrillos"
     },
     "194671794": {
      "op": "venta",
@@ -172290,7 +172245,7 @@
       ]
      ],
      "f": 20786,
-     "r": 20789,
+     "r": 20792,
      "dist": "chorrillos"
     },
     "194676814": {
@@ -172317,8 +172272,8 @@
       ]
      ],
      "f": 20786,
-     "r": 20790,
-     "dist": "miraflores"
+     "r": 20792,
+     "dist": "la-victoria"
     },
     "194676813": {
      "op": "venta",
@@ -172344,8 +172299,8 @@
       ]
      ],
      "f": 20786,
-     "r": 20790,
-     "dist": "miraflores"
+     "r": 20792,
+     "dist": "la-victoria"
     },
     "194676815": {
      "op": "venta",
@@ -172371,7 +172326,7 @@
       ]
      ],
      "f": 20786,
-     "r": 20790,
+     "r": 20792,
      "dist": "la-victoria"
     },
     "194676810": {
@@ -173495,8 +173450,8 @@
       ]
      ],
      "f": 20789,
-     "r": 20790,
-     "dist": "miraflores"
+     "r": 20792,
+     "dist": "chorrillos"
     },
     "194690310": {
      "op": "alquiler",
@@ -173522,7 +173477,7 @@
       ]
      ],
      "f": 20790,
-     "r": 20790,
+     "r": 20792,
      "dist": "jesus-maria"
     },
     "194692042": {
@@ -173549,8 +173504,8 @@
       ]
      ],
      "f": 20790,
-     "r": 20790,
-     "dist": "miraflores"
+     "r": 20792,
+     "dist": "la-victoria"
     },
     "194685891": {
      "op": "venta",
@@ -173576,8 +173531,8 @@
       ]
      ],
      "f": 20790,
-     "r": 20790,
-     "dist": "miraflores"
+     "r": 20792,
+     "dist": "lince"
     },
     "194692035": {
      "op": "venta",
@@ -174743,14 +174698,284 @@
      "f": 20792,
      "r": 20792,
      "dist": "barranco"
+    },
+    "194695119": {
+     "op": "alquiler",
+     "tipo": "casas",
+     "ciudad": "lima",
+     "usd": 2865.0,
+     "area": 300.0,
+     "lat": -11.99111,
+     "lng": -76.8202,
+     "mon": "PEN",
+     "monto": 10000.0,
+     "mant": 0.0,
+     "anio": "",
+     "dorm": "5",
+     "zona": "Chaclacayo",
+     "titulo": "Casa En Alquiler En Ñaña",
+     "u": "https://www.infocasas.com.pe/casa-en-alquiler-en-nana/194695119",
+     "flags": [],
+     "p": [
+      [
+       20792,
+       2865.0
+      ]
+     ],
+     "f": 20792,
+     "r": 20792,
+     "dist": "chaclacayo"
+    },
+    "194703053": {
+     "op": "venta",
+     "tipo": "departamentos",
+     "ciudad": "lima",
+     "usd": 72000.0,
+     "area": 56.0,
+     "lat": -12.18121,
+     "lng": -76.99891,
+     "mon": "USD",
+     "monto": 72000.0,
+     "mant": 51.57,
+     "anio": "",
+     "dorm": "3",
+     "zona": "Chorrillos",
+     "titulo": "DEPARTAMENTO",
+     "u": "https://www.infocasas.com.pe/departamento/194703053",
+     "flags": [],
+     "p": [
+      [
+       20792,
+       72000.0
+      ]
+     ],
+     "f": 20792,
+     "r": 20792,
+     "dist": "chorrillos"
+    },
+    "194704175": {
+     "op": "venta",
+     "tipo": "casas",
+     "ciudad": "lima",
+     "usd": 205000.0,
+     "area": 228.0,
+     "lat": -12.20257,
+     "lng": -77.01196,
+     "mon": "USD",
+     "monto": 205000.0,
+     "mant": 0.0,
+     "anio": "",
+     "dorm": "5",
+     "zona": "Chorrillos",
+     "titulo": "¡excelente Oportunidad En Chorrillos! Casa De 3 Niveles - Cedros De Villa",
+     "u": "https://www.infocasas.com.pe/excelente-oportunidad-en-chorrillos-casa-de-3-niveles-cedros-de-villa/194704175",
+     "flags": [],
+     "p": [
+      [
+       20792,
+       205000.0
+      ]
+     ],
+     "f": 20792,
+     "r": 20792,
+     "dist": "chorrillos"
+    },
+    "194712832": {
+     "op": "venta",
+     "tipo": "casas",
+     "ciudad": "lima",
+     "usd": 309000.0,
+     "area": 573.0,
+     "lat": -11.92558,
+     "lng": -77.0547,
+     "mon": "USD",
+     "monto": 309000.0,
+     "mant": 0.0,
+     "anio": "",
+     "dorm": "5",
+     "zona": "Comas",
+     "titulo": "Casa en Comas",
+     "u": "https://www.infocasas.com.pe/casa-en-comas/194712832",
+     "flags": [],
+     "p": [
+      [
+       20792,
+       309000.0
+      ]
+     ],
+     "f": 20792,
+     "r": 20792,
+     "dist": "comas"
+    },
+    "194712844": {
+     "op": "venta",
+     "tipo": "casas",
+     "ciudad": "lima",
+     "usd": 279999.0,
+     "area": 166.0,
+     "lat": -12.0354,
+     "lng": -76.98969,
+     "mon": "USD",
+     "monto": 279999.0,
+     "mant": 0.0,
+     "anio": "",
+     "dorm": "Mono",
+     "zona": "El Agustino",
+     "titulo": "Casa en Venta - Urb. Los Huancas cerca a evitamiento y puente nuevo.",
+     "u": "https://www.infocasas.com.pe/casa-en-venta-urb-los-huancas-cerca-a-evitamiento-y-puente-nuevo/194712844",
+     "flags": [],
+     "p": [
+      [
+       20792,
+       279999.0
+      ]
+     ],
+     "f": 20792,
+     "r": 20792,
+     "dist": "el-agustino"
+    },
+    "194712851": {
+     "op": "venta",
+     "tipo": "departamentos",
+     "ciudad": "lima",
+     "usd": 246662.0,
+     "area": 78.0,
+     "lat": -12.08694,
+     "lng": -77.05718,
+     "mon": "PEN",
+     "monto": 861000.0,
+     "mant": 0.0,
+     "anio": "",
+     "dorm": "3",
+     "zona": "Jesus Maria",
+     "titulo": "VENTA DEPARTAMENTO JESÚS MARÍA - DPTO 803 (609-1085-18)",
+     "u": "https://www.infocasas.com.pe/venta-departamento-jesus-maria-dpto-803-609-1085-18/194712851",
+     "flags": [],
+     "p": [
+      [
+       20792,
+       246662.0
+      ]
+     ],
+     "f": 20792,
+     "r": 20792,
+     "dist": "jesus-maria"
+    },
+    "194712850": {
+     "op": "venta",
+     "tipo": "departamentos",
+     "ciudad": "lima",
+     "usd": 149759.0,
+     "area": 59.0,
+     "lat": -12.08694,
+     "lng": -77.05718,
+     "mon": "PEN",
+     "monto": 522750.0,
+     "mant": 0.0,
+     "anio": "",
+     "dorm": "2",
+     "zona": "Jesus Maria",
+     "titulo": "VENTA DEPARTAMENTO JESÚS MARÍA - DPTO 703 (609-1085-14)",
+     "u": "https://www.infocasas.com.pe/venta-departamento-jesus-maria-dpto-703-609-1085-14/194712850",
+     "flags": [],
+     "p": [
+      [
+       20792,
+       149759.0
+      ]
+     ],
+     "f": 20792,
+     "r": 20792,
+     "dist": "jesus-maria"
+    },
+    "194712834": {
+     "op": "alquiler",
+     "tipo": "departamentos",
+     "ciudad": "lima",
+     "usd": 771.0,
+     "area": 61.0,
+     "lat": -12.08864,
+     "lng": -77.05948,
+     "mon": "USD",
+     "monto": 771.0,
+     "mant": 0.0,
+     "anio": "",
+     "dorm": "2",
+     "zona": "Jesus Maria",
+     "titulo": "Alquiler de moderno departamento con balcón y cochera incluida – Piso 17",
+     "u": "https://www.infocasas.com.pe/alquiler-de-moderno-departamento-con-balcon-y-cochera-incluida-piso-17/194712834",
+     "flags": [],
+     "p": [
+      [
+       20792,
+       771.0
+      ]
+     ],
+     "f": 20792,
+     "r": 20792,
+     "dist": "jesus-maria"
+    },
+    "194706800": {
+     "op": "alquiler",
+     "tipo": "departamentos",
+     "ciudad": "lima",
+     "usd": 802.0,
+     "area": 65.0,
+     "lat": -12.07298,
+     "lng": -77.05028,
+     "mon": "PEN",
+     "monto": 2800.0,
+     "mant": 126.03,
+     "anio": "",
+     "dorm": "3",
+     "zona": "Jesus Maria",
+     "titulo": "ALQUILER DEPA GARZÓN – JESÚS MARÍA",
+     "u": "https://www.infocasas.com.pe/alquiler-depa-garzon-jesus-maria/194706800",
+     "flags": [],
+     "p": [
+      [
+       20792,
+       802.0
+      ]
+     ],
+     "f": 20792,
+     "r": 20792,
+     "dist": "jesus-maria"
+    },
+    "194704946": {
+     "op": "alquiler",
+     "tipo": "departamentos",
+     "ciudad": "lima",
+     "usd": 776.0,
+     "area": 47.0,
+     "lat": -12.0895,
+     "lng": -77.04043,
+     "mon": "USD",
+     "monto": 776.0,
+     "mant": 0.0,
+     "anio": "",
+     "dorm": "1",
+     "zona": "Lince",
+     "titulo": "Alquiler de Departamento en la mejor zona, frente al parque castilla 47m2 con es",
+     "u": "https://www.infocasas.com.pe/alquiler-de-departamento-en-la-mejor-zona-frente-al-parque-castilla-47m2-con-estacionamiento/194704946",
+     "flags": [],
+     "p": [
+      [
+       20792,
+       776.0
+      ]
+     ],
+     "f": 20792,
+     "r": 20792,
+     "dist": "lince"
     }
    },
    "tc": 3.488372093023256,
-   "turno": 27,
+   "turno": 67,
    "pagina": 1,
    "rotacion_ciudades": {
     "arequipa": {
-     "turno": 3,
+     "turno": 2,
      "pagina": 1
     },
     "cusco": {
@@ -174773,50 +174998,50 @@
    "ultima_cobertura": {
     "lima": {
      "paginas": 40,
-     "validos": 52,
-     "fuera_ciudad": 1,
-     "momento": 1796458123
+     "validos": 44,
+     "fuera_ciudad": 0,
+     "momento": 1796503576
     },
     "arequipa": {
      "paginas": 4,
-     "validos": 32,
+     "validos": 31,
      "fuera_ciudad": 0,
-     "momento": 1796458123
+     "momento": 1796503576
     },
     "cusco": {
      "paginas": 4,
      "validos": 0,
      "fuera_ciudad": 0,
-     "momento": 1796458123
+     "momento": 1796503576
     },
     "cajamarca": {
      "paginas": 4,
      "validos": 1,
      "fuera_ciudad": 3,
-     "momento": 1796458123
+     "momento": 1796503576
     },
     "trujillo": {
      "paginas": 4,
      "validos": 0,
      "fuera_ciudad": 0,
-     "momento": 1796458123
+     "momento": 1796503576
     },
     "huaraz": {
      "paginas": 4,
      "validos": 0,
      "fuera_ciudad": 0,
-     "momento": 1796458123
+     "momento": 1796503576
     }
    }
   },
   "cobertura_ciudades": {
    "lima": {
     "ciudad": "Lima",
-    "ventas": 1223,
-    "alquileres": 394,
+    "ventas": 1229,
+    "alquileres": 398,
     "estado": "con datos; comparables por microzona pendientes de cada aviso",
     "proyectos": 824,
-    "momento": 1796458123
+    "momento": 1796503576
    },
    "arequipa": {
     "ciudad": "Arequipa",
@@ -174824,7 +175049,7 @@
     "alquileres": 1,
     "estado": "insuficiente para rentabilidad",
     "proyectos": 7,
-    "momento": 1796458123
+    "momento": 1796503576
    },
    "cusco": {
     "ciudad": "Cusco",
@@ -174832,7 +175057,7 @@
     "alquileres": 0,
     "estado": "insuficiente para rentabilidad",
     "proyectos": 1,
-    "momento": 1796458123
+    "momento": 1796503576
    },
    "cajamarca": {
     "ciudad": "Cajamarca",
@@ -174840,7 +175065,7 @@
     "alquileres": 0,
     "estado": "insuficiente para rentabilidad",
     "proyectos": 0,
-    "momento": 1796458123
+    "momento": 1796503576
    },
    "trujillo": {
     "ciudad": "Trujillo",
@@ -174848,7 +175073,7 @@
     "alquileres": 0,
     "estado": "insuficiente para rentabilidad",
     "proyectos": 0,
-    "momento": 1796458123
+    "momento": 1796503576
    },
    "huaraz": {
     "ciudad": "Huaraz",
@@ -174856,7 +175081,7 @@
     "alquileres": 0,
     "estado": "sin datos",
     "proyectos": 0,
-    "momento": 1796458123
+    "momento": 1796503576
    }
   }
  }
