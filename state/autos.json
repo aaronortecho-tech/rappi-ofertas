@@ -29,7 +29,6 @@
   "15c2f967a02c94cb": 1793078245,
   "166f056307c104be": 1795377086,
   "16f5a12ac8aa8a71": 1795853146,
-  "1717bfc43dfb2573": 1791377155,
   "19018e887fa3bad8": 1794553050,
   "19655355b4f14191": 1792472485,
   "1993dafd7d6be36e": 1793314317,
@@ -132,6 +131,7 @@
   "7aa53671fa14233a": 1795897224,
   "7ca618bc929e5c7a": 1795289396,
   "7e23dc6672b6a0fb": 1796418007,
+  "81595665664511b9": 1796589822,
   "81c4a176e6e3a849": 1793862101,
   "81e1246665254c69": 1793426242,
   "84ea868d95196869": 1792497090,
@@ -152,7 +152,6 @@
   "94d50b92058661eb": 1794987787,
   "94e7b74093a0b5a2": 1792904214,
   "98c33d33a8100a86": 1792251843,
-  "99663ef3f133165c": 1791377155,
   "9ab2ce0a62110af4": 1794263500,
   "9b74228d6f9bae0c": 1792004547,
   "9c4aab47a275ab41": 1795073974,
@@ -198,6 +197,7 @@
   "cc02cedc28665dc7": 1794769106,
   "cc4f45911247aa66": 1796371414,
   "cfd0f39adc8a8e82": 1794088902,
+  "d11c465ab60fe658": 1796589822,
   "d185b6ab1f5a39cd": 1793948481,
   "d18d181405ae0aca": 1792269867,
   "d2f0bc3f856ed568": 1794514093,
@@ -221,6 +221,7 @@
   "e44bb50cd0017f23": 1794295860,
   "e775dd951a012ad7": 1792251843,
   "e871bab6bc3ebf03": 1792339180,
+  "e970d31755e78aae": 1796589822,
   "eaa2c60d2421fa92": 1794680316,
   "eaf0ff70221bee6d": 1796092787,
   "ebe5c3b609ab9b88": 1793365954,
@@ -243,7 +244,7 @@
  "store_list": {},
  "price_history": {},
  "value_notices": {},
- "saved_at": 1796543450,
+ "saved_at": 1796589822,
  "history": {},
  "cursors": {},
  "flight_alerts": {},
@@ -3158,9 +3159,9 @@
       ]
      ],
      "f": 20714,
-     "r": 20791,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1796371414
+     "checked_at": 1796589822
     },
     "1886561": {
      "u": "https://neoauto.com/auto/usado/subaru-impreza-sport-2015-1886561",
@@ -9341,12 +9342,16 @@
       [
        20767,
        14200.0
+      ],
+      [
+       20793,
+       13900.0
       ]
      ],
      "f": 20715,
-     "r": 20791,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1796371414
+     "checked_at": 1796589822
     },
     "1886152": {
      "u": "https://neoauto.com/auto/usado/audi-a1-sportback-2016-1886152",
@@ -10175,9 +10180,9 @@
       ]
      ],
      "f": 20715,
-     "r": 20791,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1796371414
+     "checked_at": 1796589822
     },
     "1886102": {
      "u": "https://neoauto.com/auto/usado/mercedes-benz-cla-200-coupe-2017-1886102",
@@ -18709,14 +18714,14 @@
      "t": "usado",
      "m": "hyundai",
      "mo": "tucson",
-     "v": "ez",
+     "v": "gl 2wd at sport",
      "a": 2014,
-     "km": 82100,
+     "km": 82400,
      "mon": "USD",
      "vend": "particular",
      "tienda": "",
      "dist": "San Miguel",
-     "pub": "Publicado hace más de un mes",
+     "pub": "Publicado ayer",
      "flags": [],
      "nombre": "Hyundai Tucson 2014",
      "p": [
@@ -18727,12 +18732,16 @@
       [
        20786,
        12950.0
+      ],
+      [
+       20793,
+       12450.0
       ]
      ],
      "f": 20716,
-     "r": 20791,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1796371414
+     "checked_at": 1796589822
     },
     "1886902": {
      "u": "https://neoauto.com/auto/usado/nissan-tiida-2016-1886902",
@@ -21946,9 +21955,9 @@
       ]
      ],
      "f": 20716,
-     "r": 20791,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1796371414
+     "checked_at": 1796589822
     },
     "1885456": {
      "u": "https://neoauto.com/auto/usado/mercedes-benz-cla-45-amg-2021-1885456",
@@ -22986,9 +22995,9 @@
       ]
      ],
      "f": 20717,
-     "r": 20791,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1796371414
+     "checked_at": 1796589822
     },
     "1885383": {
      "u": "https://neoauto.com/auto/usado/kia-sorento-2022-1885383",
@@ -24871,9 +24880,9 @@
       ]
      ],
      "f": 20717,
-     "r": 20791,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1796371414
+     "checked_at": 1796589822
     },
     "1885278": {
      "u": "https://neoauto.com/auto/usado/subaru-xv-2019-1885278",
@@ -26014,9 +26023,9 @@
       ]
      ],
      "f": 20717,
-     "r": 20791,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1796371414
+     "checked_at": 1796589822
     },
     "1885164": {
      "u": "https://neoauto.com/auto/seminuevo/changan-unit-k-2026-1885164",
@@ -46750,9 +46759,9 @@
       ]
      ],
      "f": 20720,
-     "r": 20791,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1796371414
+     "checked_at": 1796589822
     },
     "1887329": {
      "u": "https://neoauto.com/auto/usado/volkswagen-amarok-2020-1887329",
@@ -47529,9 +47538,9 @@
       ]
      ],
      "f": 20720,
-     "r": 20791,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1796371414
+     "checked_at": 1796589822
     },
     "1887291": {
      "u": "https://neoauto.com/auto/usado/nissan-kicks-2021-1887291",
@@ -48137,9 +48146,9 @@
       ]
      ],
      "f": 20720,
-     "r": 20791,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1796371414
+     "checked_at": 1796589822
     },
     "1887263": {
      "u": "https://neoauto.com/auto/usado/volkswagen-tiguan-2017-1887263",
@@ -49442,9 +49451,9 @@
       ]
      ],
      "f": 20720,
-     "r": 20791,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1796418007
+     "checked_at": 1796589822
     },
     "1882707": {
      "u": "https://neoauto.com/auto/usado/mercedes-benz-a250-2017-1882707",
@@ -49632,9 +49641,9 @@
       ]
      ],
      "f": 20720,
-     "r": 20791,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1796418007
+     "checked_at": 1796589822
     },
     "1882677": {
      "u": "https://neoauto.com/auto/usado/mercedes-benz-glc-200-2024-1882677",
@@ -50719,9 +50728,9 @@
       ]
      ],
      "f": 20720,
-     "r": 20791,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1796418007
+     "checked_at": 1796589822
     },
     "1882448": {
      "u": "https://neoauto.com/auto/usado/volkswagen-tiguan-2017-1882448",
@@ -50761,9 +50770,9 @@
       ]
      ],
      "f": 20720,
-     "r": 20791,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1796418007
+     "checked_at": 1796589822
     },
     "1882444": {
      "u": "https://neoauto.com/auto/usado/subaru-forester-2020-1882444",
@@ -64114,9 +64123,9 @@
       ]
      ],
      "f": 20722,
-     "r": 20765,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1794118810
+     "checked_at": 1796589822
     },
     "1887537": {
      "u": "https://neoauto.com/auto/nuevo/ford-territory-2027-1887537",
@@ -64140,9 +64149,9 @@
       ]
      ],
      "f": 20722,
-     "r": 20765,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1794118810
+     "checked_at": 1796589822
     },
     "1887536": {
      "u": "https://neoauto.com/auto/usado/chery-tiggo-7-pro-2023-1887536",
@@ -64210,7 +64219,7 @@
      "vend": "particular",
      "tienda": "",
      "dist": "Santiago de Surco",
-     "pub": "Publicado hace unos días",
+     "pub": "Publicado hace una semana",
      "flags": [],
      "nombre": "Kia Sportage 2021",
      "p": [
@@ -64236,9 +64245,9 @@
       ]
      ],
      "f": 20722,
-     "r": 20791,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1796371414
+     "checked_at": 1796589822
     },
     "1887530": {
      "u": "https://neoauto.com/auto/usado/honda-pilot-2019-1887530",
@@ -64446,9 +64455,9 @@
       ]
      ],
      "f": 20722,
-     "r": 20765,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1794118810
+     "checked_at": 1796589822
     },
     "1887520": {
      "u": "https://neoauto.com/auto/seminuevo/toyota-corolla-cross-2024-1887520",
@@ -64755,9 +64764,9 @@
       ]
      ],
      "f": 20722,
-     "r": 20765,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1794118810
+     "checked_at": 1796589822
     },
     "1887504": {
      "u": "https://neoauto.com/auto/seminuevo/audi-a4-2021-1887504",
@@ -65005,12 +65014,16 @@
       [
        20722,
        37900.0
+      ],
+      [
+       20793,
+       31900.0
       ]
      ],
      "f": 20722,
-     "r": 20765,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1794118810
+     "checked_at": 1796589822
     },
     "1887493": {
      "u": "https://neoauto.com/auto/seminuevo/peugeot-3008-2026-1887493",
@@ -65034,9 +65047,9 @@
       ]
      ],
      "f": 20722,
-     "r": 20765,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1794118810
+     "checked_at": 1796589822
     },
     "1887492": {
      "u": "https://neoauto.com/auto/usado/nissan-kicks-2023-1887492",
@@ -65281,9 +65294,9 @@
       ]
      ],
      "f": 20722,
-     "r": 20765,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1794118810
+     "checked_at": 1796589822
     },
     "1887477": {
      "u": "https://neoauto.com/auto/usado/chevrolet-cruze-hb-2014-1887477",
@@ -69287,9 +69300,9 @@
       ]
      ],
      "f": 20723,
-     "r": 20765,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1794176210
+     "checked_at": 1796589822
     },
     "1878070": {
      "u": "https://neoauto.com/auto/usado/hyundai-creta-2023-1878070",
@@ -69808,9 +69821,9 @@
       ]
      ],
      "f": 20723,
-     "r": 20791,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1796418007
+     "checked_at": 1796589822
     },
     "1877930": {
      "u": "https://neoauto.com/auto/usado/hyundai-h-1-2017-1877930",
@@ -71945,9 +71958,9 @@
       ]
      ],
      "f": 20723,
-     "r": 20791,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1796418007
+     "checked_at": 1796589822
     },
     "1877363": {
      "u": "https://neoauto.com/auto/usado/mitsubishi-montero-2015-1877363",
@@ -72416,9 +72429,9 @@
       ]
      ],
      "f": 20723,
-     "r": 20791,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1796418007
+     "checked_at": 1796589822
     },
     "1877147": {
      "u": "https://neoauto.com/auto/seminuevo/toyota-rav4-2021-1877147",
@@ -72614,9 +72627,9 @@
       ]
      ],
      "f": 20723,
-     "r": 20791,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1796418007
+     "checked_at": 1796589822
     },
     "1876974": {
      "u": "https://neoauto.com/auto/seminuevo/mercedes-benz-cla-180-2017-1876974",
@@ -72700,9 +72713,9 @@
       ]
      ],
      "f": 20723,
-     "r": 20791,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1796418007
+     "checked_at": 1796589822
     },
     "1876938": {
      "u": "https://neoauto.com/auto/usado/bmw-328-i-2014-1876938",
@@ -73010,9 +73023,9 @@
       ]
      ],
      "f": 20723,
-     "r": 20791,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1796418007
+     "checked_at": 1796589822
     },
     "1876824": {
      "u": "https://neoauto.com/auto/usado/jeep-grand-cherokee-laredo-2018-1876824",
@@ -73956,9 +73969,9 @@
       ]
      ],
      "f": 20723,
-     "r": 20765,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1794145152
+     "checked_at": 1796589822
     },
     "1876231": {
      "u": "https://neoauto.com/auto/seminuevo/bmw-120i-2017-1876231",
@@ -73982,9 +73995,9 @@
       ]
      ],
      "f": 20723,
-     "r": 20765,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1794145152
+     "checked_at": 1796589822
     },
     "1876224": {
      "u": "https://neoauto.com/auto/usado/nissan-qashqai-2013-1876224",
@@ -74012,9 +74025,9 @@
       ]
      ],
      "f": 20723,
-     "r": 20765,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1794145152
+     "checked_at": 1796589822
     },
     "1876221": {
      "u": "https://neoauto.com/auto/usado/citroen-c-elysee-2019-1876221",
@@ -74040,9 +74053,9 @@
       ]
      ],
      "f": 20723,
-     "r": 20765,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1794145152
+     "checked_at": 1796589822
     },
     "1876209": {
      "u": "https://neoauto.com/auto/usado/jeep-wrangler-2016-1876209",
@@ -74122,9 +74135,9 @@
       ]
      ],
      "f": 20723,
-     "r": 20765,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1794145152
+     "checked_at": 1796589822
     },
     "1876190": {
      "u": "https://neoauto.com/auto/usado/volvo-v40-2018-1876190",
@@ -74283,9 +74296,9 @@
       ]
      ],
      "f": 20723,
-     "r": 20765,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1794145152
+     "checked_at": 1796589822
     },
     "1876075": {
      "u": "https://neoauto.com/auto/seminuevo/jeep-grand-cherokee-summit-2024-1876075",
@@ -74497,9 +74510,9 @@
       ]
      ],
      "f": 20723,
-     "r": 20765,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1794145152
+     "checked_at": 1796589822
     },
     "1875981": {
      "u": "https://neoauto.com/auto/usado/mercedes-benz-gls-400-4matic-2017-1875981",
@@ -74524,12 +74537,16 @@
       [
        20738,
        41900.0
+      ],
+      [
+       20793,
+       40000.0
       ]
      ],
      "f": 20723,
-     "r": 20765,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1794145152
+     "checked_at": 1796589822
     },
     "1875947": {
      "u": "https://neoauto.com/auto/seminuevo/mg-hs-2023-1875947",
@@ -74579,9 +74596,9 @@
       ]
      ],
      "f": 20723,
-     "r": 20765,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1794145152
+     "checked_at": 1796589822
     },
     "1875928": {
      "u": "https://neoauto.com/auto/usado/ford-explorer-2011-1875928",
@@ -74657,9 +74674,9 @@
       ]
      ],
      "f": 20723,
-     "r": 20765,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1794145152
+     "checked_at": 1796589822
     },
     "1875900": {
      "u": "https://neoauto.com/auto/seminuevo/toyota-rav4-2024-1875900",
@@ -74683,9 +74700,9 @@
       ]
      ],
      "f": 20723,
-     "r": 20765,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1794145152
+     "checked_at": 1796589822
     },
     "1875824": {
      "u": "https://neoauto.com/auto/usado/renault-duster-2018-1875824",
@@ -74739,9 +74756,9 @@
       ]
      ],
      "f": 20723,
-     "r": 20765,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1794145152
+     "checked_at": 1796589822
     },
     "1875810": {
      "u": "https://neoauto.com/auto/seminuevo/cupra-formentor-2024-1875810",
@@ -74765,9 +74782,9 @@
       ]
      ],
      "f": 20723,
-     "r": 20765,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1794145152
+     "checked_at": 1796589822
     },
     "1875787": {
      "u": "https://neoauto.com/auto/seminuevo/bmw-x3-2017-1875787",
@@ -74791,9 +74808,9 @@
       ]
      ],
      "f": 20723,
-     "r": 20765,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1794145152
+     "checked_at": 1796589822
     },
     "1875778": {
      "u": "https://neoauto.com/auto/usado/toyota-yaris-2010-1875778",
@@ -79373,9 +79390,9 @@
       ]
      ],
      "f": 20724,
-     "r": 20791,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1796418007
+     "checked_at": 1796589822
     },
     "1872230": {
      "u": "https://neoauto.com/auto/usado/toyota-yaris-cross-2025-1872230",
@@ -82280,9 +82297,9 @@
       ]
      ],
      "f": 20724,
-     "r": 20791,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1796418007
+     "checked_at": 1796589822
     },
     "1877668": {
      "u": "https://neoauto.com/auto/usado/toyota-corolla-cross-2024-1877668",
@@ -89553,9 +89570,9 @@
       ]
      ],
      "f": 20725,
-     "r": 20791,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1796418007
+     "checked_at": 1796589822
     },
     "1834962": {
      "u": "https://neoauto.com/auto/usado/suzuki-jimny-2022-1834962",
@@ -89569,7 +89586,7 @@
      "vend": "particular",
      "tienda": "",
      "dist": "Miraflores",
-     "pub": "Publicado hace un mes",
+     "pub": "Publicado hace más de un mes",
      "flags": [],
      "nombre": "Suzuki Jimny 2022",
      "p": [
@@ -89583,9 +89600,9 @@
       ]
      ],
      "f": 20725,
-     "r": 20791,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1796418007
+     "checked_at": 1796589822
     },
     "1834959": {
      "u": "https://neoauto.com/auto/usado/jeep-cherokee-longitude-2019-1834959",
@@ -91063,9 +91080,9 @@
       ]
      ],
      "f": 20725,
-     "r": 20791,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1796371414
+     "checked_at": 1796589822
     },
     "1887726": {
      "u": "https://neoauto.com/auto/usado/bmw-x1-2026-1887726",
@@ -95382,9 +95399,9 @@
       ]
      ],
      "f": 20726,
-     "r": 20791,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1796371414
+     "checked_at": 1796589822
     },
     "1887883": {
      "u": "https://neoauto.com/auto/usado/honda-wr-v-2021-1887883",
@@ -96572,9 +96589,9 @@
       ]
      ],
      "f": 20726,
-     "r": 20791,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1796371414
+     "checked_at": 1796589822
     },
     "1887827": {
      "u": "https://neoauto.com/auto/usado/haval-h2-2017-1887827",
@@ -96866,9 +96883,9 @@
       ]
      ],
      "f": 20726,
-     "r": 20791,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1796371414
+     "checked_at": 1796589822
     },
     "1887816": {
      "u": "https://neoauto.com/auto/seminuevo/chery-tiggo-8-2024-1887816",
@@ -102500,12 +102517,16 @@
       [
        20738,
        15000.0
+      ],
+      [
+       20793,
+       13900.0
       ]
      ],
      "f": 20729,
-     "r": 20765,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1794118810
+     "checked_at": 1796589822
     },
     "1888236": {
      "u": "https://neoauto.com/auto/seminuevo/audi-q5-2013-1888236",
@@ -102617,9 +102638,9 @@
       ]
      ],
      "f": 20729,
-     "r": 20765,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1794118810
+     "checked_at": 1796589822
     },
     "1888232": {
      "u": "https://neoauto.com/auto/usado/kia-sorento-2016-1888232",
@@ -102751,9 +102772,9 @@
       ]
      ],
      "f": 20729,
-     "r": 20765,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1794118810
+     "checked_at": 1796589822
     },
     "1888227": {
      "u": "https://neoauto.com/auto/usado/nissan-x-trail-2021-1888227",
@@ -102829,9 +102850,9 @@
       ]
      ],
      "f": 20729,
-     "r": 20765,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1794118810
+     "checked_at": 1796589822
     },
     "1888224": {
      "u": "https://neoauto.com/auto/usado/suzuki-swift-2015-1888224",
@@ -102898,9 +102919,9 @@
      "t": "usado",
      "m": "subaru",
      "mo": "evoltis",
-     "v": "limited",
+     "v": "limited a/t",
      "a": 2021,
-     "km": 66000,
+     "km": 68000,
      "mon": "USD",
      "vend": "particular",
      "tienda": "",
@@ -102916,12 +102937,16 @@
       [
        20748,
        32000.0
+      ],
+      [
+       20793,
+       29500.0
       ]
      ],
      "f": 20729,
-     "r": 20765,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1794118810
+     "checked_at": 1796589822
     },
     "1888220": {
      "u": "https://neoauto.com/auto/usado/jeep-commander-limited-2024-1888220",
@@ -102945,9 +102970,9 @@
       ]
      ],
      "f": 20729,
-     "r": 20765,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1794118810
+     "checked_at": 1796589822
     },
     "1888219": {
      "u": "https://neoauto.com/auto/usado/nissan-frontier-2022-1888219",
@@ -103005,9 +103030,9 @@
       ]
      ],
      "f": 20729,
-     "r": 20791,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1796371414
+     "checked_at": 1796589822
     },
     "1888217": {
      "u": "https://neoauto.com/auto/usado/subaru-forester-2019-1888217",
@@ -103115,9 +103140,9 @@
       ]
      ],
      "f": 20729,
-     "r": 20765,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1794118810
+     "checked_at": 1796589822
     },
     "1888213": {
      "u": "https://neoauto.com/auto/seminuevo/volvo-xc-40-2024-1888213",
@@ -103167,9 +103192,9 @@
       ]
      ],
      "f": 20729,
-     "r": 20765,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1794118810
+     "checked_at": 1796589822
     },
     "1888211": {
      "u": "https://neoauto.com/auto/usado/mg-rx5-2024-1888211",
@@ -103219,9 +103244,9 @@
       ]
      ],
      "f": 20729,
-     "r": 20765,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1794118810
+     "checked_at": 1796589822
     },
     "1888208": {
      "u": "https://neoauto.com/auto/usado/jac-js2-2023-1888208",
@@ -103409,9 +103434,9 @@
       ]
      ],
      "f": 20729,
-     "r": 20765,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1794118810
+     "checked_at": 1796589822
     },
     "1888198": {
      "u": "https://neoauto.com/auto/usado/audi-q3-2017-1888198",
@@ -103523,9 +103548,9 @@
       ]
      ],
      "f": 20729,
-     "r": 20791,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1796371414
+     "checked_at": 1796589822
     },
     "1888194": {
      "u": "https://neoauto.com/auto/usado/toyota-corolla-2022-1888194",
@@ -103774,9 +103799,9 @@
       ]
      ],
      "f": 20729,
-     "r": 20765,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1794118810
+     "checked_at": 1796589822
     },
     "1888184": {
      "u": "https://neoauto.com/auto/seminuevo/volvo-xc-40-2024-1888184",
@@ -104105,9 +104130,9 @@
       ]
      ],
      "f": 20729,
-     "r": 20791,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1796371414
+     "checked_at": 1796589822
     },
     "1888168": {
      "u": "https://neoauto.com/auto/usado/audi-q2-2021-1888168",
@@ -104157,9 +104182,9 @@
       ]
      ],
      "f": 20729,
-     "r": 20765,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1794118810
+     "checked_at": 1796589822
     },
     "1888166": {
      "u": "https://neoauto.com/auto/usado/toyota-rush-2026-1888166",
@@ -104379,9 +104404,9 @@
       ]
      ],
      "f": 20729,
-     "r": 20765,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1794118810
+     "checked_at": 1796589822
     },
     "1888156": {
      "u": "https://neoauto.com/auto/usado/suzuki-grand-vitara-2015-1888156",
@@ -104631,9 +104656,9 @@
       ]
      ],
      "f": 20729,
-     "r": 20791,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1796371414
+     "checked_at": 1796589822
     },
     "1888067": {
      "u": "https://neoauto.com/auto/usado/volkswagen-amarok-2019-1888067",
@@ -110276,9 +110301,9 @@
       ]
      ],
      "f": 20732,
-     "r": 20791,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1796371414
+     "checked_at": 1796589822
     },
     "1888413": {
      "u": "https://neoauto.com/auto/usado/toyota-rush-2023-1888413",
@@ -119898,9 +119923,9 @@
       ]
      ],
      "f": 20736,
-     "r": 20791,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1796371414
+     "checked_at": 1796589822
     },
     "1888940": {
      "u": "https://neoauto.com/auto/usado/bmw-320i-2024-1888940",
@@ -120126,9 +120151,9 @@
       ]
      ],
      "f": 20736,
-     "r": 20791,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1796371414
+     "checked_at": 1796589822
     },
     "1888932": {
      "u": "https://neoauto.com/auto/usado/toyota-yaris-cross-2025-1888932",
@@ -120740,9 +120765,9 @@
       ]
      ],
      "f": 20736,
-     "r": 20791,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1796371414
+     "checked_at": 1796589822
     },
     "1888909": {
      "u": "https://neoauto.com/auto/usado/bmw-x1-20i-2017-1888909",
@@ -120778,9 +120803,9 @@
       ]
      ],
      "f": 20736,
-     "r": 20791,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1796371414
+     "checked_at": 1796589822
     },
     "1888908": {
      "u": "https://neoauto.com/auto/usado/toyota-rush-2021-1888908",
@@ -121098,9 +121123,9 @@
       ]
      ],
      "f": 20736,
-     "r": 20791,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1796371414
+     "checked_at": 1796589822
     },
     "1888897": {
      "u": "https://neoauto.com/auto/usado/mercedes-benz-glc-200-advance-2026-1888897",
@@ -153306,9 +153331,9 @@
       ]
      ],
      "f": 20747,
-     "r": 20791,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1796371414
+     "checked_at": 1796589822
     },
     "1890073": {
      "u": "https://neoauto.com/auto/seminuevo/jac-t8-pro-2023-1890073",
@@ -154989,7 +155014,7 @@
      "vend": "particular",
      "tienda": "",
      "dist": "Lima",
-     "pub": "Publicado hace más de una semana",
+     "pub": "Publicado hace más de un mes",
      "flags": [],
      "nombre": "Hyundai Santa Fe 2023",
      "p": [
@@ -154999,9 +155024,9 @@
       ]
      ],
      "f": 20747,
-     "r": 20765,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1794118810
+     "checked_at": 1796589822
     },
     "1890002": {
      "u": "https://neoauto.com/auto/seminuevo/mitsubishi-montero-sport-2022-1890002",
@@ -155174,7 +155199,7 @@
      "vend": "particular",
      "tienda": "",
      "dist": "La Victoria",
-     "pub": "Publicado hace más de una semana",
+     "pub": "Publicado hace más de un mes",
      "flags": [],
      "nombre": "Toyota Corolla 2026",
      "p": [
@@ -155184,9 +155209,9 @@
       ]
      ],
      "f": 20747,
-     "r": 20765,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1794118810
+     "checked_at": 1796589822
     },
     "1889993": {
      "u": "https://neoauto.com/auto/seminuevo/porsche-panamera-gts-2015-1889993",
@@ -155200,7 +155225,7 @@
      "vend": "particular",
      "tienda": "",
      "dist": "Santiago de Surco",
-     "pub": "Publicado hace más de una semana",
+     "pub": "Publicado hace más de un mes",
      "flags": [],
      "nombre": "Porsche Panamera Gts 2015",
      "p": [
@@ -155210,9 +155235,9 @@
       ]
      ],
      "f": 20747,
-     "r": 20765,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1794118810
+     "checked_at": 1796589822
     },
     "1889992": {
      "u": "https://neoauto.com/auto/seminuevo/kia-sportage-2025-1889992",
@@ -155254,7 +155279,7 @@
      "vend": "particular",
      "tienda": "",
      "dist": "Satipo",
-     "pub": "Publicado hace más de una semana",
+     "pub": "Publicado hace más de un mes",
      "flags": [],
      "nombre": "Subaru Impreza 2007",
      "p": [
@@ -155264,9 +155289,9 @@
       ]
      ],
      "f": 20747,
-     "r": 20765,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1794118810
+     "checked_at": 1796589822
     },
     "1889989": {
      "u": "https://neoauto.com/auto/usado/hyundai-tucson-2009-1889989",
@@ -155358,7 +155383,7 @@
      "vend": "particular",
      "tienda": "",
      "dist": "Surquillo",
-     "pub": "Publicado hace más de una semana",
+     "pub": "Publicado hace más de un mes",
      "flags": [],
      "nombre": "Renault Koleos 2025",
      "p": [
@@ -155368,9 +155393,9 @@
       ]
      ],
      "f": 20747,
-     "r": 20765,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1794118810
+     "checked_at": 1796589822
     },
     "1889985": {
      "u": "https://neoauto.com/auto/usado/honda-zr-v-2027-1889985",
@@ -155462,19 +155487,23 @@
      "vend": "particular",
      "tienda": "",
      "dist": "San Isidro",
-     "pub": "Publicado hace más de una semana",
+     "pub": "Publicado hace más de un mes",
      "flags": [],
      "nombre": "Volkswagen Amarok 2024",
      "p": [
       [
        20747,
        43990.0
+      ],
+      [
+       20793,
+       42500.0
       ]
      ],
      "f": 20747,
-     "r": 20765,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1794118810
+     "checked_at": 1796589822
     },
     "1889981": {
      "u": "https://neoauto.com/auto/seminuevo/lexus-rx-500h-f-sport-2025-1889981",
@@ -173122,9 +173151,9 @@
       ]
      ],
      "f": 20754,
-     "r": 20791,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1796371414
+     "checked_at": 1796589822
     },
     "1890754": {
      "u": "https://neoauto.com/auto/usado/volkswagen-t-cross-2020-1890754",
@@ -173400,9 +173429,9 @@
       ]
      ],
      "f": 20754,
-     "r": 20791,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1796371414
+     "checked_at": 1796589822
     },
     "1890744": {
      "u": "https://neoauto.com/auto/usado/mini-hatch-2024-1890744",
@@ -185849,9 +185878,9 @@
       ]
      ],
      "f": 20761,
-     "r": 20791,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1796371414
+     "checked_at": 1796589822
     },
     "1891302": {
      "u": "https://neoauto.com/auto/usado/subaru-impreza-2018-1891302",
@@ -186273,9 +186302,9 @@
       ]
      ],
      "f": 20761,
-     "r": 20791,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1796371414
+     "checked_at": 1796589822
     },
     "1891286": {
      "u": "https://neoauto.com/auto/seminuevo/bmw-320i-2024-1891286",
@@ -192847,7 +192876,7 @@
      "vend": "particular",
      "tienda": "",
      "dist": "San Juan de Miraflores",
-     "pub": "Publicado hace más de una semana",
+     "pub": "Publicado hace más de un mes",
      "flags": [],
      "nombre": "Chevrolet Cruze 2013",
      "p": [
@@ -192861,9 +192890,9 @@
       ]
      ],
      "f": 20763,
-     "r": 20791,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1796371414
+     "checked_at": 1796589822
     },
     "1891649": {
      "u": "https://neoauto.com/auto/usado/mahindra-scorpio-2012-1891649",
@@ -193115,7 +193144,7 @@
      "vend": "particular",
      "tienda": "",
      "dist": "Miraflores",
-     "pub": "Publicado hace más de una semana",
+     "pub": "Publicado hace más de un mes",
      "flags": [],
      "nombre": "Citroen C-4 2017",
      "p": [
@@ -193129,9 +193158,9 @@
       ]
      ],
      "f": 20763,
-     "r": 20791,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1796371414
+     "checked_at": 1796589822
     },
     "1891636": {
      "u": "https://neoauto.com/auto/seminuevo/audi-q7-2021-1891636",
@@ -197381,24 +197410,28 @@
      "mo": "jetta",
      "v": "trendline 2.0 tip",
      "a": 2015,
-     "km": 62100,
+     "km": 62300,
      "mon": "USD",
      "vend": "particular",
      "tienda": "",
      "dist": "Santiago de Surco",
-     "pub": "Publicado hace unos días",
+     "pub": "Publicado hace más de un mes",
      "flags": [],
      "nombre": "Volkswagen Jetta 2015",
      "p": [
       [
        20765,
        11900.0
+      ],
+      [
+       20793,
+       11500.0
       ]
      ],
      "f": 20765,
-     "r": 20765,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1794118810
+     "checked_at": 1796589822
     },
     "1891262": {
      "u": "https://neoauto.com/auto/usado/volkswagen-amarok-2023-1891262",
@@ -197678,7 +197711,7 @@
      "vend": "particular",
      "tienda": "",
      "dist": "La Victoria",
-     "pub": "Publicado hace unos días",
+     "pub": "Publicado hace más de un mes",
      "flags": [],
      "nombre": "Ford Ranger Raptor 2025",
      "p": [
@@ -197688,9 +197721,9 @@
       ]
      ],
      "f": 20765,
-     "r": 20765,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1794118810
+     "checked_at": 1796589822
     },
     "1891249": {
      "u": "https://neoauto.com/auto/seminuevo/bmw-x3-20i-2017-1891249",
@@ -197704,7 +197737,7 @@
      "vend": "particular",
      "tienda": "",
      "dist": "La Victoria",
-     "pub": "Publicado hace unos días",
+     "pub": "Publicado hace más de un mes",
      "flags": [],
      "nombre": "Bmw X3 20I 2017",
      "p": [
@@ -197714,9 +197747,9 @@
       ]
      ],
      "f": 20765,
-     "r": 20765,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1794118810
+     "checked_at": 1796589822
     },
     "1891248": {
      "u": "https://neoauto.com/auto/usado/honda-wr-v-2024-1891248",
@@ -197756,7 +197789,7 @@
      "vend": "particular",
      "tienda": "",
      "dist": "Santiago de Surco",
-     "pub": "Publicado hace unos días",
+     "pub": "Publicado hace más de un mes",
      "flags": [
       "glp"
      ],
@@ -197768,9 +197801,9 @@
       ]
      ],
      "f": 20765,
-     "r": 20765,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1794118810
+     "checked_at": 1796589822
     },
     "1891246": {
      "u": "https://neoauto.com/auto/usado/honda-hr-v-2026-1891246",
@@ -197838,19 +197871,23 @@
      "vend": "particular",
      "tienda": "",
      "dist": "Los Olivos",
-     "pub": "Publicado hace unos días",
+     "pub": "Publicado hace más de un mes",
      "flags": [],
      "nombre": "Toyota Hilux 2022",
      "p": [
       [
        20765,
        39900.0
+      ],
+      [
+       20793,
+       36900.0
       ]
      ],
      "f": 20765,
-     "r": 20765,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1794118810
+     "checked_at": 1796589822
     },
     "1890131": {
      "u": "https://neoauto.com/auto/usado/volvo-xc-60-2019-1890131",
@@ -197864,19 +197901,23 @@
      "vend": "particular",
      "tienda": "",
      "dist": "San Isidro",
-     "pub": "Publicado hace unos días",
+     "pub": "Publicado hace más de un mes",
      "flags": [],
      "nombre": "Volvo Xc-60 2019",
      "p": [
       [
        20765,
        25500.0
+      ],
+      [
+       20793,
+       24900.0
       ]
      ],
      "f": 20765,
-     "r": 20765,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1794118810
+     "checked_at": 1796589822
     },
     "1889990": {
      "u": "https://neoauto.com/auto/usado/nissan-sentra-2020-1889990",
@@ -197890,7 +197931,7 @@
      "vend": "particular",
      "tienda": "",
      "dist": "San Juan de Lurigancho",
-     "pub": "Publicado hace unos días",
+     "pub": "Publicado hace más de un mes",
      "flags": [
       "gnv"
      ],
@@ -197902,9 +197943,9 @@
       ]
      ],
      "f": 20765,
-     "r": 20765,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1794118810
+     "checked_at": 1796589822
     },
     "1889642": {
      "u": "https://neoauto.com/auto/usado/mercedes-benz-cla-180-coupe-2018-1889642",
@@ -197918,7 +197959,7 @@
      "vend": "particular",
      "tienda": "",
      "dist": "San Miguel",
-     "pub": "Publicado hace unos días",
+     "pub": "Publicado hace más de un mes",
      "flags": [],
      "nombre": "Mercedes-Benz Cla 180 Coupe 2018",
      "p": [
@@ -197928,9 +197969,9 @@
       ]
      ],
      "f": 20765,
-     "r": 20765,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1794118810
+     "checked_at": 1796589822
     },
     "1883509": {
      "u": "https://neoauto.com/auto/usado/mitsubishi-outlander-2019-1883509",
@@ -197944,7 +197985,7 @@
      "vend": "particular",
      "tienda": "",
      "dist": "Pisac",
-     "pub": "Publicado hace unos días",
+     "pub": "Publicado hace un mes",
      "flags": [],
      "nombre": "Mitsubishi Outlander 2019",
      "p": [
@@ -197954,9 +197995,9 @@
       ]
      ],
      "f": 20765,
-     "r": 20765,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1794118810
+     "checked_at": 1796589822
     },
     "1883277": {
      "u": "https://neoauto.com/auto/usado/toyota-yaris-2009-1883277",
@@ -197970,7 +198011,7 @@
      "vend": "particular",
      "tienda": "",
      "dist": "San Miguel",
-     "pub": "Publicado hace unos días",
+     "pub": "Publicado hace un mes",
      "flags": [
       "gnv"
      ],
@@ -197982,9 +198023,9 @@
       ]
      ],
      "f": 20765,
-     "r": 20765,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1794118810
+     "checked_at": 1796589822
     },
     "1880940": {
      "u": "https://neoauto.com/auto/usado/peugeot-partner-2018-1880940",
@@ -227057,7 +227098,7 @@
      "vend": "particular",
      "tienda": "",
      "dist": "La Molina",
-     "pub": "Publicado ayer",
+     "pub": "Publicado hace más de una semana",
      "flags": [],
      "nombre": "Kia Sportage 2023",
      "p": [
@@ -227067,9 +227108,9 @@
       ]
      ],
      "f": 20777,
-     "r": 20777,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1795159789
+     "checked_at": 1796589822
     },
     "1893334": {
      "u": "https://neoauto.com/auto/usado/kia-k3-2026-1893334",
@@ -253449,26 +253490,30 @@
      "t": "usado",
      "m": "nissan",
      "mo": "qashqai",
-     "v": "",
+     "v": "sense m/t",
      "a": 2024,
      "km": 23600,
      "mon": "USD",
      "vend": "particular",
      "tienda": "",
      "dist": "San Isidro",
-     "pub": "Publicado ayer",
+     "pub": "Publicado hace unos días",
      "flags": [],
      "nombre": "Nissan Qashqai 2024",
      "p": [
       [
        20790,
        22300.0
+      ],
+      [
+       20793,
+       22000.0
       ]
      ],
      "f": 20790,
-     "r": 20790,
+     "r": 20793,
      "x": 20793,
-     "checked_at": 1796284293
+     "checked_at": 1796589822
     },
     "1894588": {
      "u": "https://neoauto.com/auto/usado/kia-sorento-2012-1894588",
@@ -261180,13 +261225,1324 @@
      "r": 20793,
      "x": 20793,
      "checked_at": 1796543450
+    },
+    "1894826": {
+     "u": "https://neoauto.com/auto/usado/mg-gt-2017-1894826",
+     "t": "usado",
+     "m": "mg",
+     "mo": "gt",
+     "v": "full equipo",
+     "a": 2017,
+     "km": 53000,
+     "mon": "USD",
+     "vend": "particular",
+     "tienda": "",
+     "dist": "San Borja",
+     "pub": "Publicado ayer",
+     "flags": [],
+     "nombre": "Mg Gt 2017",
+     "p": [
+      [
+       20793,
+       9900.0
+      ]
+     ],
+     "f": 20793,
+     "r": 20793,
+     "x": 20793,
+     "checked_at": 1796589822
+    },
+    "1894825": {
+     "u": "https://neoauto.com/auto/usado/chery-tiggo-5-2017-1894825",
+     "t": "usado",
+     "m": "chery",
+     "mo": "tiggo 5",
+     "v": "2.0",
+     "a": 2017,
+     "km": 81000,
+     "mon": "USD",
+     "vend": "particular",
+     "tienda": "",
+     "dist": "San Borja",
+     "pub": "Publicado ayer",
+     "flags": [],
+     "nombre": "Chery Tiggo 5 2017",
+     "p": [
+      [
+       20793,
+       10900.0
+      ]
+     ],
+     "f": 20793,
+     "r": 20793,
+     "x": 20793,
+     "checked_at": 1796589822
+    },
+    "1894823": {
+     "u": "https://neoauto.com/auto/usado/ford-escape-se-2014-1894823",
+     "t": "usado",
+     "m": "ford",
+     "mo": "escape se",
+     "v": "full equipo",
+     "a": 2014,
+     "km": 127000,
+     "mon": "USD",
+     "vend": "particular",
+     "tienda": "",
+     "dist": "San Borja",
+     "pub": "Publicado ayer",
+     "flags": [],
+     "nombre": "Ford Escape Se 2014",
+     "p": [
+      [
+       20793,
+       12400.0
+      ]
+     ],
+     "f": 20793,
+     "r": 20793,
+     "x": 20793,
+     "checked_at": 1796589822
+    },
+    "1894822": {
+     "u": "https://neoauto.com/auto/usado/jeep-cherokee-sport-2011-1894822",
+     "t": "usado",
+     "m": "jeep",
+     "mo": "cherokee sport",
+     "v": "sport 4wd gasolina 3.7",
+     "a": 2011,
+     "km": 157000,
+     "mon": "USD",
+     "vend": "particular",
+     "tienda": "",
+     "dist": "San Borja",
+     "pub": "Publicado ayer",
+     "flags": [],
+     "nombre": "Jeep Cherokee Sport 2011",
+     "p": [
+      [
+       20793,
+       11900.0
+      ]
+     ],
+     "f": 20793,
+     "r": 20793,
+     "x": 20793,
+     "checked_at": 1796589822
+    },
+    "1894821": {
+     "u": "https://neoauto.com/auto/usado/geely-coolray-2023-1894821",
+     "t": "usado",
+     "m": "geely",
+     "mo": "coolray",
+     "v": "",
+     "a": 2023,
+     "km": 34500,
+     "mon": "USD",
+     "vend": "particular",
+     "tienda": "",
+     "dist": "Miraflores",
+     "pub": "Publicado ayer",
+     "flags": [],
+     "nombre": "Geely Coolray 2023",
+     "p": [
+      [
+       20793,
+       13200.0
+      ]
+     ],
+     "f": 20793,
+     "r": 20793,
+     "x": 20793,
+     "checked_at": 1796589822
+    },
+    "1894820": {
+     "u": "https://neoauto.com/auto/usado/suzuki-vitara-2018-1894820",
+     "t": "usado",
+     "m": "suzuki",
+     "mo": "vitara",
+     "v": "new vitara glx lux 6at 2wd vvt",
+     "a": 2018,
+     "km": 66000,
+     "mon": "USD",
+     "vend": "particular",
+     "tienda": "",
+     "dist": "Lince",
+     "pub": "Publicado ayer",
+     "flags": [],
+     "nombre": "Suzuki Vitara 2018",
+     "p": [
+      [
+       20793,
+       14200.0
+      ]
+     ],
+     "f": 20793,
+     "r": 20793,
+     "x": 20793,
+     "checked_at": 1796589822
+    },
+    "1894819": {
+     "u": "https://neoauto.com/auto/usado/volkswagen-polo-1998-1894819",
+     "t": "usado",
+     "m": "volkswagen",
+     "mo": "polo",
+     "v": "",
+     "a": 1998,
+     "km": 224000,
+     "mon": "USD",
+     "vend": "particular",
+     "tienda": "",
+     "dist": "Pueblo Libre",
+     "pub": "Publicado ayer",
+     "flags": [
+      "glp"
+     ],
+     "nombre": "Volkswagen Polo 1998",
+     "p": [
+      [
+       20793,
+       3750.0
+      ]
+     ],
+     "f": 20793,
+     "r": 20793,
+     "x": 20793,
+     "checked_at": 1796589822
+    },
+    "1894526": {
+     "u": "https://neoauto.com/auto/usado/chevrolet-captiva-2012-1894526",
+     "t": "usado",
+     "m": "chevrolet",
+     "mo": "captiva",
+     "v": "",
+     "a": 2012,
+     "km": 218000,
+     "mon": "USD",
+     "vend": "particular",
+     "tienda": "",
+     "dist": "Santiago de Surco",
+     "pub": "Publicado hace unos días",
+     "flags": [
+      "gnv",
+      "remate"
+     ],
+     "nombre": "Chevrolet Captiva 2012",
+     "p": [
+      [
+       20793,
+       8500.0
+      ]
+     ],
+     "f": 20793,
+     "r": 20793,
+     "x": 20793,
+     "checked_at": 1796589822
+    },
+    "1894525": {
+     "u": "https://neoauto.com/auto/seminuevo/jeep-grand-cherokee-2021-1894525",
+     "t": "seminuevo",
+     "m": "jeep",
+     "mo": "grand cherokee",
+     "v": "grand cherokee limited",
+     "a": 2021,
+     "km": 42000,
+     "mon": "USD",
+     "vend": "particular",
+     "tienda": "",
+     "dist": "San Borja",
+     "pub": "Publicado hace unos días",
+     "flags": [],
+     "nombre": "Jeep Grand Cherokee 2021",
+     "p": [
+      [
+       20793,
+       35900.0
+      ]
+     ],
+     "f": 20793,
+     "r": 20793,
+     "x": 20793,
+     "checked_at": 1796589822
+    },
+    "1894524": {
+     "u": "https://neoauto.com/auto/usado/subaru-xv-2019-1894524",
+     "t": "usado",
+     "m": "subaru",
+     "mo": "xv",
+     "v": "1.6i a/t",
+     "a": 2019,
+     "km": 56000,
+     "mon": "USD",
+     "vend": "particular",
+     "tienda": "",
+     "dist": "La Molina",
+     "pub": "Publicado hace unos días",
+     "flags": [],
+     "nombre": "Subaru Xv 2019",
+     "p": [
+      [
+       20793,
+       16500.0
+      ]
+     ],
+     "f": 20793,
+     "r": 20793,
+     "x": 20793,
+     "checked_at": 1796589822
+    },
+    "1894523": {
+     "u": "https://neoauto.com/auto/usado/jeep-grand-cherokee-l-2021-1894523",
+     "t": "usado",
+     "m": "jeep",
+     "mo": "grand cherokee l",
+     "v": "",
+     "a": 2021,
+     "km": 41963,
+     "mon": "USD",
+     "vend": "particular",
+     "tienda": "",
+     "dist": "Lima",
+     "pub": "Publicado hace unos días",
+     "flags": [],
+     "nombre": "Jeep Grand Cherokee L 2021",
+     "p": [
+      [
+       20793,
+       35900.0
+      ]
+     ],
+     "f": 20793,
+     "r": 20793,
+     "x": 20793,
+     "checked_at": 1796589822
+    },
+    "1894522": {
+     "u": "https://neoauto.com/auto/usado/mitsubishi-outlander-sport-2027-1894522",
+     "t": "usado",
+     "m": "mitsubishi",
+     "mo": "outlander sport",
+     "v": "",
+     "a": 2027,
+     "km": 4000,
+     "mon": "USD",
+     "vend": "particular",
+     "tienda": "",
+     "dist": "Lima",
+     "pub": "Publicado hace unos días",
+     "flags": [],
+     "nombre": "Mitsubishi Outlander Sport 2027",
+     "p": [
+      [
+       20793,
+       22900.0
+      ]
+     ],
+     "f": 20793,
+     "r": 20793,
+     "x": 20793,
+     "checked_at": 1796589822
+    },
+    "1894521": {
+     "u": "https://neoauto.com/auto/usado/toyota-sequoia-2026-1894521",
+     "t": "usado",
+     "m": "toyota",
+     "mo": "sequoia",
+     "v": "nightshade",
+     "a": 2026,
+     "km": null,
+     "mon": "USD",
+     "vend": "particular",
+     "tienda": "",
+     "dist": "Miraflores",
+     "pub": "Publicado hace unos días",
+     "flags": [],
+     "nombre": "Toyota Sequoia 2026",
+     "p": [
+      [
+       20793,
+       155000.0
+      ]
+     ],
+     "f": 20793,
+     "r": 20793,
+     "x": 20793,
+     "checked_at": 1796589822
+    },
+    "1894520": {
+     "u": "https://neoauto.com/auto/seminuevo/mini-countryman-cooper-2023-1894520",
+     "t": "seminuevo",
+     "m": "mini",
+     "mo": "countryman cooper",
+     "v": "cooper se all4",
+     "a": 2023,
+     "km": 23576,
+     "mon": "USD",
+     "vend": "particular",
+     "tienda": "",
+     "dist": "La Victoria",
+     "pub": "Publicado hace unos días",
+     "flags": [],
+     "nombre": "Mini Countryman Cooper 2023",
+     "p": [
+      [
+       20793,
+       41900.0
+      ]
+     ],
+     "f": 20793,
+     "r": 20793,
+     "x": 20793,
+     "checked_at": 1796589822
+    },
+    "1894519": {
+     "u": "https://neoauto.com/auto/usado/volkswagen-virtus-2026-1894519",
+     "t": "usado",
+     "m": "volkswagen",
+     "mo": "virtus",
+     "v": "trendlinw turbo",
+     "a": 2026,
+     "km": 10000,
+     "mon": "USD",
+     "vend": "particular",
+     "tienda": "",
+     "dist": "San Isidro",
+     "pub": "Publicado hace unos días",
+     "flags": [
+      "chocado"
+     ],
+     "nombre": "Volkswagen Virtus 2026",
+     "p": [
+      [
+       20793,
+       17500.0
+      ]
+     ],
+     "f": 20793,
+     "r": 20793,
+     "x": 20793,
+     "checked_at": 1796589822
+    },
+    "1894518": {
+     "u": "https://neoauto.com/auto/usado/mazda-all-new-mazda-3-2018-1894518",
+     "t": "usado",
+     "m": "mazda",
+     "mo": "all new mazda 3",
+     "v": "mazda 3 sedan at 1.1",
+     "a": 2018,
+     "km": 75000,
+     "mon": "USD",
+     "vend": "particular",
+     "tienda": "",
+     "dist": "Santiago de Surco",
+     "pub": "Publicado hace unos días",
+     "flags": [],
+     "nombre": "Mazda All New Mazda 3 2018",
+     "p": [
+      [
+       20793,
+       12700.0
+      ]
+     ],
+     "f": 20793,
+     "r": 20793,
+     "x": 20793,
+     "checked_at": 1796589822
+    },
+    "1894516": {
+     "u": "https://neoauto.com/auto/seminuevo/chery-tiggo-8-pro-2023-1894516",
+     "t": "seminuevo",
+     "m": "chery",
+     "mo": "tiggo 8 pro",
+     "v": "1.6 a/t",
+     "a": 2023,
+     "km": 30964,
+     "mon": "USD",
+     "vend": "particular",
+     "tienda": "",
+     "dist": "San Isidro",
+     "pub": "Publicado hace unos días",
+     "flags": [],
+     "nombre": "Chery Tiggo 8 Pro 2023",
+     "p": [
+      [
+       20793,
+       21000.0
+      ]
+     ],
+     "f": 20793,
+     "r": 20793,
+     "x": 20793,
+     "checked_at": 1796589822
+    },
+    "1894515": {
+     "u": "https://neoauto.com/auto/seminuevo/ford-ranger-raptor-2024-1894515",
+     "t": "seminuevo",
+     "m": "ford",
+     "mo": "ranger raptor",
+     "v": "3.0 a/t",
+     "a": 2024,
+     "km": 35819,
+     "mon": "USD",
+     "vend": "particular",
+     "tienda": "",
+     "dist": "San Isidro",
+     "pub": "Publicado hace unos días",
+     "flags": [],
+     "nombre": "Ford Ranger Raptor 2024",
+     "p": [
+      [
+       20793,
+       58900.0
+      ]
+     ],
+     "f": 20793,
+     "r": 20793,
+     "x": 20793,
+     "checked_at": 1796589822
+    },
+    "1894514": {
+     "u": "https://neoauto.com/auto/seminuevo/audi-a3-sportback-2020-1894514",
+     "t": "seminuevo",
+     "m": "audi",
+     "mo": "a3 sportback",
+     "v": "",
+     "a": 2020,
+     "km": 53825,
+     "mon": "USD",
+     "vend": "particular",
+     "tienda": "",
+     "dist": "San Isidro",
+     "pub": "Publicado hace unos días",
+     "flags": [],
+     "nombre": "Audi A3 Sportback 2020",
+     "p": [
+      [
+       20793,
+       21900.0
+      ]
+     ],
+     "f": 20793,
+     "r": 20793,
+     "x": 20793,
+     "checked_at": 1796589822
+    },
+    "1894513": {
+     "u": "https://neoauto.com/auto/seminuevo/audi-q5-2017-1894513",
+     "t": "seminuevo",
+     "m": "audi",
+     "mo": "q5",
+     "v": "2.0 tfsi quattro sport",
+     "a": 2017,
+     "km": 99900,
+     "mon": "USD",
+     "vend": "particular",
+     "tienda": "",
+     "dist": "San Isidro",
+     "pub": "Publicado hace unos días",
+     "flags": [],
+     "nombre": "Audi Q5 2017",
+     "p": [
+      [
+       20793,
+       19900.0
+      ]
+     ],
+     "f": 20793,
+     "r": 20793,
+     "x": 20793,
+     "checked_at": 1796589822
+    },
+    "1894512": {
+     "u": "https://neoauto.com/auto/seminuevo/hyundai-palisade-2022-1894512",
+     "t": "seminuevo",
+     "m": "hyundai",
+     "mo": "palisade",
+     "v": "gls",
+     "a": 2022,
+     "km": 46889,
+     "mon": "USD",
+     "vend": "particular",
+     "tienda": "",
+     "dist": "San Isidro",
+     "pub": "Publicado hace unos días",
+     "flags": [],
+     "nombre": "Hyundai Palisade 2022",
+     "p": [
+      [
+       20793,
+       26900.0
+      ]
+     ],
+     "f": 20793,
+     "r": 20793,
+     "x": 20793,
+     "checked_at": 1796589822
+    },
+    "1894511": {
+     "u": "https://neoauto.com/auto/usado/nissan-qashqai-2024-1894511",
+     "t": "usado",
+     "m": "nissan",
+     "mo": "qashqai",
+     "v": "",
+     "a": 2024,
+     "km": 33000,
+     "mon": "USD",
+     "vend": "particular",
+     "tienda": "",
+     "dist": "Miraflores",
+     "pub": "Publicado hace unos días",
+     "flags": [],
+     "nombre": "Nissan Qashqai 2024",
+     "p": [
+      [
+       20793,
+       22350.0
+      ]
+     ],
+     "f": 20793,
+     "r": 20793,
+     "x": 20793,
+     "checked_at": 1796589822
+    },
+    "1894510": {
+     "u": "https://neoauto.com/auto/usado/volvo-xc-90-2020-1894510",
+     "t": "usado",
+     "m": "volvo",
+     "mo": "xc-90",
+     "v": "",
+     "a": 2020,
+     "km": 59052,
+     "mon": "USD",
+     "vend": "particular",
+     "tienda": "",
+     "dist": "Surquillo",
+     "pub": "Publicado hace unos días",
+     "flags": [],
+     "nombre": "Volvo Xc-90 2020",
+     "p": [
+      [
+       20793,
+       37900.0
+      ]
+     ],
+     "f": 20793,
+     "r": 20793,
+     "x": 20793,
+     "checked_at": 1796589822
+    },
+    "1894508": {
+     "u": "https://neoauto.com/auto/usado/toyota-fortuner-2025-1894508",
+     "t": "usado",
+     "m": "toyota",
+     "mo": "fortuner",
+     "v": "",
+     "a": 2025,
+     "km": 23200,
+     "mon": "USD",
+     "vend": "particular",
+     "tienda": "",
+     "dist": "Lurigancho-Chosica",
+     "pub": "Publicado hace unos días",
+     "flags": [],
+     "nombre": "Toyota Fortuner 2025",
+     "p": [
+      [
+       20793,
+       41000.0
+      ]
+     ],
+     "f": 20793,
+     "r": 20793,
+     "x": 20793,
+     "checked_at": 1796589822
+    },
+    "1894507": {
+     "u": "https://neoauto.com/auto/usado/subaru-impreza-sport-2025-1894507",
+     "t": "usado",
+     "m": "subaru",
+     "mo": "impreza sport",
+     "v": "2.0i awd",
+     "a": 2025,
+     "km": 14000,
+     "mon": "USD",
+     "vend": "particular",
+     "tienda": "",
+     "dist": "Santiago de Surco",
+     "pub": "Publicado hace unos días",
+     "flags": [],
+     "nombre": "Subaru Impreza Sport 2025",
+     "p": [
+      [
+       20793,
+       20500.0
+      ]
+     ],
+     "f": 20793,
+     "r": 20793,
+     "x": 20793,
+     "checked_at": 1796589822
+    },
+    "1894506": {
+     "u": "https://neoauto.com/auto/usado/toyota-corona-1992-1894506",
+     "t": "usado",
+     "m": "toyota",
+     "mo": "corona",
+     "v": "full equipo",
+     "a": 1992,
+     "km": 200000,
+     "mon": "USD",
+     "vend": "particular",
+     "tienda": "",
+     "dist": "Pueblo Libre",
+     "pub": "Publicado hace unos días",
+     "flags": [
+      "glp"
+     ],
+     "nombre": "Toyota Corona 1992",
+     "p": [
+      [
+       20793,
+       3250.0
+      ]
+     ],
+     "f": 20793,
+     "r": 20793,
+     "x": 20793,
+     "checked_at": 1796589822
+    },
+    "1894505": {
+     "u": "https://neoauto.com/auto/usado/bmw-x4-20i-2023-1894505",
+     "t": "usado",
+     "m": "bmw",
+     "mo": "x4 20i",
+     "v": "x4 20i",
+     "a": 2023,
+     "km": 27000,
+     "mon": "USD",
+     "vend": "particular",
+     "tienda": "",
+     "dist": "Santiago de Surco",
+     "pub": "Publicado hace unos días",
+     "flags": [],
+     "nombre": "Bmw X4 20I 2023",
+     "p": [
+      [
+       20793,
+       48000.0
+      ]
+     ],
+     "f": 20793,
+     "r": 20793,
+     "x": 20793,
+     "checked_at": 1796589822
+    },
+    "1894504": {
+     "u": "https://neoauto.com/auto/usado/jac-j4-2020-1894504",
+     "t": "usado",
+     "m": "jac",
+     "mo": "j4",
+     "v": "",
+     "a": 2020,
+     "km": 108000,
+     "mon": "USD",
+     "vend": "particular",
+     "tienda": "",
+     "dist": "La Molina",
+     "pub": "Publicado hace unos días",
+     "flags": [],
+     "nombre": "Jac J4 2020",
+     "p": [
+      [
+       20793,
+       5600.0
+      ]
+     ],
+     "f": 20793,
+     "r": 20793,
+     "x": 20793,
+     "checked_at": 1796589822
+    },
+    "1894503": {
+     "u": "https://neoauto.com/auto/usado/honda-hr-v-2019-1894503",
+     "t": "usado",
+     "m": "honda",
+     "mo": "hr-v",
+     "v": "",
+     "a": 2019,
+     "km": 90000,
+     "mon": "USD",
+     "vend": "particular",
+     "tienda": "",
+     "dist": "San Borja",
+     "pub": "Publicado hace unos días",
+     "flags": [],
+     "nombre": "Honda Hr-V 2019",
+     "p": [
+      [
+       20793,
+       16900.0
+      ]
+     ],
+     "f": 20793,
+     "r": 20793,
+     "x": 20793,
+     "checked_at": 1796589822
+    },
+    "1894502": {
+     "u": "https://neoauto.com/auto/usado/mitsubishi-montero-2006-1894502",
+     "t": "usado",
+     "m": "mitsubishi",
+     "mo": "montero",
+     "v": "2800",
+     "a": 2006,
+     "km": 244000,
+     "mon": "USD",
+     "vend": "particular",
+     "tienda": "",
+     "dist": "San Isidro",
+     "pub": "Publicado hace unos días",
+     "flags": [],
+     "nombre": "Mitsubishi Montero 2006",
+     "p": [
+      [
+       20793,
+       11900.0
+      ]
+     ],
+     "f": 20793,
+     "r": 20793,
+     "x": 20793,
+     "checked_at": 1796589822
+    },
+    "1894501": {
+     "u": "https://neoauto.com/auto/usado/mini-countryman-cooper-s-2011-1894501",
+     "t": "usado",
+     "m": "mini",
+     "mo": "countryman cooper s",
+     "v": "all4",
+     "a": 2011,
+     "km": 100000,
+     "mon": "USD",
+     "vend": "particular",
+     "tienda": "",
+     "dist": "Miraflores",
+     "pub": "Publicado hace unos días",
+     "flags": [],
+     "nombre": "Mini Countryman Cooper S 2011",
+     "p": [
+      [
+       20793,
+       10800.0
+      ]
+     ],
+     "f": 20793,
+     "r": 20793,
+     "x": 20793,
+     "checked_at": 1796589822
+    },
+    "1894500": {
+     "u": "https://neoauto.com/auto/seminuevo/audi-q5-2018-1894500",
+     "t": "seminuevo",
+     "m": "audi",
+     "mo": "q5",
+     "v": "2.0 tfsi quattro attraction",
+     "a": 2018,
+     "km": 114577,
+     "mon": "USD",
+     "vend": "particular",
+     "tienda": "",
+     "dist": "La Victoria",
+     "pub": "Publicado hace unos días",
+     "flags": [],
+     "nombre": "Audi Q5 2018",
+     "p": [
+      [
+       20793,
+       23900.0
+      ]
+     ],
+     "f": 20793,
+     "r": 20793,
+     "x": 20793,
+     "checked_at": 1796589822
+    },
+    "1894499": {
+     "u": "https://neoauto.com/auto/usado/mercedes-benz-gle-400-4matic-2016-1894499",
+     "t": "usado",
+     "m": "mercedes-benz",
+     "mo": "gle 400 4matic",
+     "v": "gle 400 4matic",
+     "a": 2016,
+     "km": 34000,
+     "mon": "USD",
+     "vend": "particular",
+     "tienda": "",
+     "dist": "San Isidro",
+     "pub": "Publicado hace unos días",
+     "flags": [],
+     "nombre": "Mercedes-Benz Gle 400 4Matic 2016",
+     "p": [
+      [
+       20793,
+       34800.0
+      ]
+     ],
+     "f": 20793,
+     "r": 20793,
+     "x": 20793,
+     "checked_at": 1796589822
+    },
+    "1894498": {
+     "u": "https://neoauto.com/auto/usado/jeep-renegade-2025-1894498",
+     "t": "usado",
+     "m": "jeep",
+     "mo": "renegade",
+     "v": "",
+     "a": 2025,
+     "km": 3200,
+     "mon": "USD",
+     "vend": "particular",
+     "tienda": "",
+     "dist": "Miraflores",
+     "pub": "Publicado hace unos días",
+     "flags": [],
+     "nombre": "Jeep Renegade 2025",
+     "p": [
+      [
+       20793,
+       24800.0
+      ]
+     ],
+     "f": 20793,
+     "r": 20793,
+     "x": 20793,
+     "checked_at": 1796589822
+    },
+    "1894494": {
+     "u": "https://neoauto.com/auto/usado/hyundai-creta-2027-1894494",
+     "t": "usado",
+     "m": "hyundai",
+     "mo": "creta",
+     "v": "full mt",
+     "a": 2027,
+     "km": 6100,
+     "mon": "USD",
+     "vend": "particular",
+     "tienda": "",
+     "dist": "Huancayo",
+     "pub": "Publicado hace unos días",
+     "flags": [
+      "glp"
+     ],
+     "nombre": "Hyundai Creta 2027",
+     "p": [
+      [
+       20793,
+       21000.0
+      ]
+     ],
+     "f": 20793,
+     "r": 20793,
+     "x": 20793,
+     "checked_at": 1796589822
+    },
+    "1894493": {
+     "u": "https://neoauto.com/auto/usado/jeep-commander-2023-1894493",
+     "t": "usado",
+     "m": "jeep",
+     "mo": "commander",
+     "v": "",
+     "a": 2023,
+     "km": 44931,
+     "mon": "USD",
+     "vend": "particular",
+     "tienda": "",
+     "dist": "La Molina",
+     "pub": "Publicado hace unos días",
+     "flags": [],
+     "nombre": "Jeep Commander 2023",
+     "p": [
+      [
+       20793,
+       37500.0
+      ]
+     ],
+     "f": 20793,
+     "r": 20793,
+     "x": 20793,
+     "checked_at": 1796589822
+    },
+    "1894492": {
+     "u": "https://neoauto.com/auto/usado/audi-q3-2024-1894492",
+     "t": "usado",
+     "m": "audi",
+     "mo": "q3",
+     "v": "advanced 35 tfsi s tronic",
+     "a": 2024,
+     "km": 20000,
+     "mon": "USD",
+     "vend": "particular",
+     "tienda": "",
+     "dist": "San Miguel",
+     "pub": "Publicado hace unos días",
+     "flags": [],
+     "nombre": "Audi Q3 2024",
+     "p": [
+      [
+       20793,
+       44000.0
+      ]
+     ],
+     "f": 20793,
+     "r": 20793,
+     "x": 20793,
+     "checked_at": 1796589822
+    },
+    "1894491": {
+     "u": "https://neoauto.com/auto/usado/mazda-3-2015-1894491",
+     "t": "usado",
+     "m": "mazda",
+     "mo": "3",
+     "v": "",
+     "a": 2015,
+     "km": 63000,
+     "mon": "USD",
+     "vend": "particular",
+     "tienda": "",
+     "dist": "San Isidro",
+     "pub": "Publicado hace unos días",
+     "flags": [],
+     "nombre": "Mazda 3 2015",
+     "p": [
+      [
+       20793,
+       12950.0
+      ]
+     ],
+     "f": 20793,
+     "r": 20793,
+     "x": 20793,
+     "checked_at": 1796589822
+    },
+    "1894490": {
+     "u": "https://neoauto.com/auto/usado/hyundai-grand-i10-sedan-2018-1894490",
+     "t": "usado",
+     "m": "hyundai",
+     "mo": "grand i10 sedan",
+     "v": "",
+     "a": 2018,
+     "km": 265000,
+     "mon": "USD",
+     "vend": "particular",
+     "tienda": "",
+     "dist": "La Esperanza",
+     "pub": "Publicado hace unos días",
+     "flags": [],
+     "nombre": "Hyundai Grand I10 Sedan 2018",
+     "p": [
+      [
+       20793,
+       7200.0
+      ]
+     ],
+     "f": 20793,
+     "r": 20793,
+     "x": 20793,
+     "checked_at": 1796589822
+    },
+    "1894489": {
+     "u": "https://neoauto.com/auto/usado/mitsubishi-montero-sport-2016-1894489",
+     "t": "usado",
+     "m": "mitsubishi",
+     "mo": "montero sport",
+     "v": "",
+     "a": 2016,
+     "km": 108000,
+     "mon": "USD",
+     "vend": "particular",
+     "tienda": "",
+     "dist": "Puno",
+     "pub": "Publicado hace unos días",
+     "flags": [],
+     "nombre": "Mitsubishi Montero Sport 2016",
+     "p": [
+      [
+       20793,
+       21500.0
+      ]
+     ],
+     "f": 20793,
+     "r": 20793,
+     "x": 20793,
+     "checked_at": 1796589822
+    },
+    "1894488": {
+     "u": "https://neoauto.com/auto/usado/honda-civic-coupe-2013-1894488",
+     "t": "usado",
+     "m": "honda",
+     "mo": "civic coupe",
+     "v": "",
+     "a": 2013,
+     "km": 92000,
+     "mon": "USD",
+     "vend": "particular",
+     "tienda": "",
+     "dist": "Arequipa",
+     "pub": "Publicado hace unos días",
+     "flags": [],
+     "nombre": "Honda Civic Coupe 2013",
+     "p": [
+      [
+       20793,
+       16500.0
+      ]
+     ],
+     "f": 20793,
+     "r": 20793,
+     "x": 20793,
+     "checked_at": 1796589822
+    },
+    "1894487": {
+     "u": "https://neoauto.com/auto/usado/mazda-all-new-mazda-3-2017-1894487",
+     "t": "usado",
+     "m": "mazda",
+     "mo": "all new mazda 3",
+     "v": "mazda 3 sedan at2.ogscoreipmpe",
+     "a": 2017,
+     "km": 27711,
+     "mon": "USD",
+     "vend": "particular",
+     "tienda": "",
+     "dist": "San Miguel",
+     "pub": "Publicado hace unos días",
+     "flags": [],
+     "nombre": "Mazda All New Mazda 3 2017",
+     "p": [
+      [
+       20793,
+       14900.0
+      ]
+     ],
+     "f": 20793,
+     "r": 20793,
+     "x": 20793,
+     "checked_at": 1796589822
+    },
+    "1894486": {
+     "u": "https://neoauto.com/auto/usado/honda-civic-2011-1894486",
+     "t": "usado",
+     "m": "honda",
+     "mo": "civic",
+     "v": "",
+     "a": 2011,
+     "km": 173000,
+     "mon": "USD",
+     "vend": "particular",
+     "tienda": "",
+     "dist": "La Molina",
+     "pub": "Publicado hace unos días",
+     "flags": [],
+     "nombre": "Honda Civic 2011",
+     "p": [
+      [
+       20793,
+       8500.0
+      ]
+     ],
+     "f": 20793,
+     "r": 20793,
+     "x": 20793,
+     "checked_at": 1796589822
+    },
+    "1894483": {
+     "u": "https://neoauto.com/auto/usado/geely-gx3-pro-2024-1894483",
+     "t": "usado",
+     "m": "geely",
+     "mo": "gx3 pro",
+     "v": "",
+     "a": 2024,
+     "km": 15900,
+     "mon": "USD",
+     "vend": "particular",
+     "tienda": "",
+     "dist": "Lurin",
+     "pub": "Publicado hace unos días",
+     "flags": [],
+     "nombre": "Geely Gx3 Pro 2024",
+     "p": [
+      [
+       20793,
+       12500.0
+      ]
+     ],
+     "f": 20793,
+     "r": 20793,
+     "x": 20793,
+     "checked_at": 1796589822
+    },
+    "1894481": {
+     "u": "https://neoauto.com/auto/seminuevo/porsche-macan-gts-2025-1894481",
+     "t": "seminuevo",
+     "m": "porsche",
+     "mo": "macan gts",
+     "v": "gts",
+     "a": 2025,
+     "km": 7100,
+     "mon": "USD",
+     "vend": "particular",
+     "tienda": "",
+     "dist": "Lima",
+     "pub": "Publicado hace unos días",
+     "flags": [],
+     "nombre": "Porsche Macan Gts 2025",
+     "p": [
+      [
+       20793,
+       119990.0
+      ]
+     ],
+     "f": 20793,
+     "r": 20793,
+     "x": 20793,
+     "checked_at": 1796589822
+    },
+    "1894480": {
+     "u": "https://neoauto.com/auto/usado/geely-gx3-pro-2027-1894480",
+     "t": "usado",
+     "m": "geely",
+     "mo": "gx3 pro",
+     "v": "",
+     "a": 2027,
+     "km": 8000,
+     "mon": "USD",
+     "vend": "particular",
+     "tienda": "",
+     "dist": "San Juan de Miraflores",
+     "pub": "Publicado hace unos días",
+     "flags": [],
+     "nombre": "Geely Gx3 Pro 2027",
+     "p": [
+      [
+       20793,
+       13200.0
+      ]
+     ],
+     "f": 20793,
+     "r": 20793,
+     "x": 20793,
+     "checked_at": 1796589822
+    },
+    "1894478": {
+     "u": "https://neoauto.com/auto/usado/toyota-agya-2025-1894478",
+     "t": "usado",
+     "m": "toyota",
+     "mo": "agya",
+     "v": "",
+     "a": 2025,
+     "km": 35000,
+     "mon": "USD",
+     "vend": "particular",
+     "tienda": "",
+     "dist": "San Borja",
+     "pub": "Publicado hace unos días",
+     "flags": [],
+     "nombre": "Toyota Agya 2025",
+     "p": [
+      [
+       20793,
+       11100.0
+      ]
+     ],
+     "f": 20793,
+     "r": 20793,
+     "x": 20793,
+     "checked_at": 1796589822
+    },
+    "1894477": {
+     "u": "https://neoauto.com/auto/usado/volkswagen-beetle-coupe-2015-1894477",
+     "t": "usado",
+     "m": "volkswagen",
+     "mo": "beetle coupe",
+     "v": "design 2.5 tip",
+     "a": 2015,
+     "km": 43000,
+     "mon": "USD",
+     "vend": "particular",
+     "tienda": "",
+     "dist": "San Isidro",
+     "pub": "Publicado hace unos días",
+     "flags": [],
+     "nombre": "Volkswagen Beetle Coupe 2015",
+     "p": [
+      [
+       20793,
+       14000.0
+      ]
+     ],
+     "f": 20793,
+     "r": 20793,
+     "x": 20793,
+     "checked_at": 1796589822
+    },
+    "1894476": {
+     "u": "https://neoauto.com/auto/usado/kia-sonet-2025-1894476",
+     "t": "usado",
+     "m": "kia",
+     "mo": "sonet",
+     "v": "",
+     "a": 2025,
+     "km": 25000,
+     "mon": "USD",
+     "vend": "particular",
+     "tienda": "",
+     "dist": "Santiago de Surco",
+     "pub": "Publicado hace unos días",
+     "flags": [],
+     "nombre": "Kia Sonet 2025",
+     "p": [
+      [
+       20793,
+       16900.0
+      ]
+     ],
+     "f": 20793,
+     "r": 20793,
+     "x": 20793,
+     "checked_at": 1796589822
+    },
+    "1894473": {
+     "u": "https://neoauto.com/auto/usado/nissan-qashqai-2024-1894473",
+     "t": "usado",
+     "m": "nissan",
+     "mo": "qashqai",
+     "v": "",
+     "a": 2024,
+     "km": 28700,
+     "mon": "USD",
+     "vend": "particular",
+     "tienda": "",
+     "dist": "Santiago de Surco",
+     "pub": "Publicado hace unos días",
+     "flags": [],
+     "nombre": "Nissan Qashqai 2024",
+     "p": [
+      [
+       20793,
+       23900.0
+      ]
+     ],
+     "f": 20793,
+     "r": 20793,
+     "x": 20793,
+     "checked_at": 1796589822
     }
    },
    "seleccion_lecturas": {
     "prioritarias": 50,
     "relecturas": 100,
     "nuevas": 50,
-    "momento": 1796543450
+    "momento": 1796589822
    }
   }
  }

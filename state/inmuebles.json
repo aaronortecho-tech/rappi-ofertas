@@ -41,6 +41,7 @@
   "52fd466dd6c7e1b0": 1796181038,
   "5398cc8ca504e1d9": 1793426473,
   "5883ae5c641a59b6": 1792220799,
+  "595920ae2906e751": 1796590053,
   "59f9fea3a368db63": 1795985189,
   "5a36ae2b0b2c3cfe": 1792497321,
   "5d04ea137f9d2b83": 1793227566,
@@ -112,13 +113,14 @@
   "fed3be03a3964ffa": 1795289628
  },
  "failures": {
-  "Nexo Inmobiliario/proyectos": 57
+  "Infocasas/avisos recientes": 1,
+  "Nexo Inmobiliario/proyectos": 58
  },
- "last_failure_notice": 1796458123,
+ "last_failure_notice": 1796590053,
  "store_list": {},
  "price_history": {},
  "value_notices": {},
- "saved_at": 1796543680,
+ "saved_at": 1796590053,
  "history": {},
  "cursors": {},
  "flight_alerts": {},
@@ -37962,12 +37964,6 @@
        "PEN",
        1072100.0
       ],
-      "Modelo TIPO 4A": [
-       79.18,
-       3,
-       "PEN",
-       742200.0
-      ],
       "Modelo TIPO 10A": [
        147.32,
        3,
@@ -37980,11 +37976,17 @@
        "PEN",
        634700.0
       ],
-      "Modelo TIPO 7A": [
-       153.43,
+      "Modelo TIPO 6A": [
+       80.12,
        3,
        "PEN",
-       1099300.0
+       754300.0
+      ],
+      "Modelo TIPO 7A": [
+       79.22,
+       3,
+       "PEN",
+       715400.0
       ],
       "Modelo TIPO 1B": [
        57.58,
@@ -37998,17 +38000,17 @@
        "PEN",
        607900.0
       ],
-      "Modelo TIPO 4B": [
-       40.68,
-       1,
-       "PEN",
-       398300.0
-      ],
       "Modelo TIPO 5B": [
        118.31,
        2,
        "PEN",
        844600.0
+      ],
+      "Modelo TIPO 2B": [
+       65.28,
+       3,
+       "PEN",
+       620600.0
       ],
       "Modelo TIPO 9A": [
        98.82,
@@ -38031,11 +38033,6 @@
       "Modelo TIPO 3A": [
        "PEN",
        1072100.0,
-       20719
-      ],
-      "Modelo TIPO 4A": [
-       "PEN",
-       742200.0,
        20719
       ],
       "Modelo TIPO 10A": [
@@ -38063,11 +38060,6 @@
        607900.0,
        20719
       ],
-      "Modelo TIPO 4B": [
-       "PEN",
-       371100.0,
-       20719
-      ],
       "Modelo TIPO 5B": [
        "PEN",
        844600.0,
@@ -38077,9 +38069,19 @@
        "PEN",
        770300.0,
        20719
+      ],
+      "Modelo TIPO 6A": [
+       "PEN",
+       754300.0,
+       20793
+      ],
+      "Modelo TIPO 2B": [
+       "PEN",
+       620600.0,
+       20793
       ]
      },
-     "r": 20753,
+     "r": 20793,
      "x": 20793
     },
     "3746": {
@@ -38213,7 +38215,13 @@
        72.0,
        3,
        "PEN",
-       528900.0
+       532800.0
+      ],
+      "Modelo 2": [
+       68.0,
+       3,
+       "PEN",
+       517900.0
       ],
       "Modelo 3": [
        74.67,
@@ -38254,9 +38262,14 @@
        "PEN",
        297452.0,
        20719
+      ],
+      "Modelo 2": [
+       "PEN",
+       517900.0,
+       20793
       ]
      },
-     "r": 20753,
+     "r": 20793,
      "x": 20793
     },
     "3751": {
@@ -175248,40 +175261,10 @@
    },
    "ultima_cobertura": {
     "lima": {
-     "paginas": 40,
-     "validos": 114,
-     "fuera_ciudad": 1,
-     "momento": 1796543680
-    },
-    "arequipa": {
-     "paginas": 4,
-     "validos": 32,
-     "fuera_ciudad": 0,
-     "momento": 1796543680
-    },
-    "cusco": {
-     "paginas": 4,
+     "paginas": 0,
      "validos": 0,
      "fuera_ciudad": 0,
-     "momento": 1796543680
-    },
-    "cajamarca": {
-     "paginas": 4,
-     "validos": 1,
-     "fuera_ciudad": 3,
-     "momento": 1796543680
-    },
-    "trujillo": {
-     "paginas": 4,
-     "validos": 0,
-     "fuera_ciudad": 0,
-     "momento": 1796543680
-    },
-    "huaraz": {
-     "paginas": 4,
-     "validos": 0,
-     "fuera_ciudad": 0,
-     "momento": 1796543680
+     "momento": 1796590053
     }
    }
   },
@@ -175292,7 +175275,7 @@
     "alquileres": 404,
     "estado": "con datos; comparables por microzona pendientes de cada aviso",
     "proyectos": 824,
-    "momento": 1796543680
+    "momento": 1796590053
    },
    "arequipa": {
     "ciudad": "Arequipa",
@@ -175300,7 +175283,7 @@
     "alquileres": 1,
     "estado": "insuficiente para rentabilidad",
     "proyectos": 7,
-    "momento": 1796543680
+    "momento": 1796590053
    },
    "cusco": {
     "ciudad": "Cusco",
@@ -175308,7 +175291,7 @@
     "alquileres": 0,
     "estado": "insuficiente para rentabilidad",
     "proyectos": 1,
-    "momento": 1796543680
+    "momento": 1796590053
    },
    "cajamarca": {
     "ciudad": "Cajamarca",
@@ -175316,7 +175299,7 @@
     "alquileres": 0,
     "estado": "insuficiente para rentabilidad",
     "proyectos": 0,
-    "momento": 1796543680
+    "momento": 1796590053
    },
    "trujillo": {
     "ciudad": "Trujillo",
@@ -175324,7 +175307,7 @@
     "alquileres": 0,
     "estado": "insuficiente para rentabilidad",
     "proyectos": 0,
-    "momento": 1796543680
+    "momento": 1796590053
    },
    "huaraz": {
     "ciudad": "Huaraz",
@@ -175332,7 +175315,7 @@
     "alquileres": 0,
     "estado": "sin datos",
     "proyectos": 0,
-    "momento": 1796543680
+    "momento": 1796590053
    }
   }
  }
