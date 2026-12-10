@@ -112,13 +112,13 @@
   "fed3be03a3964ffa": 1795289628
  },
  "failures": {
-  "Nexo Inmobiliario/proyectos": 63
+  "Nexo Inmobiliario/proyectos": 64
  },
- "last_failure_notice": 1796816841,
+ "last_failure_notice": 1796944379,
  "store_list": {},
  "price_history": {},
  "value_notices": {},
- "saved_at": 1796873096,
+ "saved_at": 1796944379,
  "history": {},
  "cursors": {},
  "flight_alerts": {},
@@ -11836,7 +11836,7 @@
       ]
      },
      "r": 20761,
-     "x": 20795
+     "x": 20797
     },
     "3211": {
      "u": "https://nexoinmobiliario.pe/departamentos/chorrillos/las-praderas-3211",
@@ -39149,115 +39149,109 @@
      "etapa": "en planos",
      "modelos": {
       "Modelo X04": [
-       42.6,
+       42.09,
        1,
        "PEN",
        304000.0
       ],
       "Modelo X06": [
-       52.78,
+       52.66,
        2,
        "PEN",
        357274.0
       ],
       "Modelo X07": [
-       51.53,
+       51.41,
        2,
        "PEN",
        359065.0
       ],
       "Modelo X09": [
-       66.46,
+       66.48,
        3,
        "PEN",
        461833.0
       ],
       "Modelo X10": [
-       67.29,
+       66.55,
        3,
        "PEN",
        460137.0
       ],
       "Modelo X01": [
-       67.71,
+       67.59,
        3,
        "PEN",
        484423.0
       ],
       "Modelo X02": [
-       67.77,
+       67.72,
        3,
        "PEN",
        484671.0
       ],
       "Modelo X03": [
-       68.13,
+       68.23,
        3,
        "PEN",
        470417.0
       ],
       "Modelo X05": [
-       68.59,
+       68.35,
        3,
        "PEN",
        466006.0
       ],
       "Modelo X102": [
-       57.79,
+       57.94,
        2,
        "PEN",
        440075.0
       ],
-      "Modelo X103": [
-       42.96,
-       1,
-       "PEN",
-       333527.0
-      ],
       "Modelo DÚPLEX 01": [
-       101.08,
+       102.48,
        2,
        "PEN",
        731552.0
       ],
       "Modelo DÚPLEX 02": [
-       82.48,
+       82.14,
        2,
        "PEN",
        586173.0
       ],
       "Modelo DÚPLEX 03": [
-       108.9,
+       108.57,
        2,
        "PEN",
        687209.0
       ],
       "Modelo DÚPLEX 04": [
-       84.95,
+       123.98,
        2,
        "PEN",
        830284.0
       ],
       "Modelo DÚPLEX 05": [
-       63.75,
+       86.06,
        2,
        "PEN",
        584409.0
       ],
       "Modelo DÚPLEX 06": [
-       88.01,
+       137.28,
        2,
        "PEN",
        878859.0
       ],
       "Modelo DÚPLEX 07": [
-       71.74,
+       103.77,
        2,
        "PEN",
        694497.0
       ],
       "Modelo DÚPLEX 08": [
-       69.74,
+       102.82,
        2,
        "PEN",
        685314.0
@@ -39314,11 +39308,6 @@
        437450.0,
        20720
       ],
-      "Modelo X103": [
-       "PEN",
-       331538.0,
-       20720
-      ],
       "Modelo DÚPLEX 01": [
        "PEN",
        727189.0,
@@ -39360,7 +39349,7 @@
        20720
       ]
      },
-     "r": 20753,
+     "r": 20797,
      "x": 20797
     },
     "3784": {
@@ -39531,7 +39520,7 @@
        20720
       ]
      },
-     "r": 20753,
+     "r": 20797,
      "x": 20797
     },
     "3787": {
@@ -39549,43 +39538,43 @@
        65.64,
        2,
        "PEN",
-       608811.0
+       620000.0
       ],
       "Modelo X02I": [
        72.02,
        2,
        "PEN",
-       718400.0
+       760000.0
       ],
       "Modelo X02P": [
        72.02,
        2,
        "PEN",
-       718400.0
+       760000.0
       ],
       "Modelo X03I": [
        75.69,
        2,
        "PEN",
-       755008.0
+       820000.0
       ],
       "Modelo X03P": [
        75.69,
        2,
        "PEN",
-       755008.0
+       820000.0
       ],
       "Modelo X05I": [
        72.11,
-       2,
+       1,
        "PEN",
-       681440.0
+       700000.0
       ],
       "Modelo X05P": [
        72.11,
        2,
        "PEN",
-       648990.0
+       700000.0
       ],
       "Modelo ATP": [
        136.14,
@@ -39597,7 +39586,7 @@
        62.12,
        1,
        "PEN",
-       576163.0
+       547433.0
       ],
       "Modelo ATP-2": [
        136.43,
@@ -39658,7 +39647,7 @@
        20720
       ]
      },
-     "r": 20753,
+     "r": 20797,
      "x": 20797
     },
     "3788": {
@@ -65607,7 +65596,7 @@
       ]
      },
      "r": 20755,
-     "x": 20795
+     "x": 20797
     },
     "4065": {
      "u": "https://nexoinmobiliario.pe/departamentos/jesus-maria/prime-santa-cruz-4065",
@@ -164689,7 +164678,7 @@
      "lng": -77.01033,
      "mon": "USD",
      "monto": 105000.0,
-     "mant": 54.59,
+     "mant": 54.87,
      "anio": "",
      "dorm": "3",
      "zona": "Santiago De Surco",
@@ -164703,7 +164692,7 @@
       ]
      ],
      "f": 20767,
-     "r": 20795,
+     "r": 20797,
      "dist": "santiago-de-surco"
     },
     "194532011": {
@@ -164716,7 +164705,7 @@
      "lng": -76.9618,
      "mon": "USD",
      "monto": 555000.0,
-     "mant": 205.73,
+     "mant": 206.76,
      "anio": "",
      "dorm": "3",
      "zona": "Santiago De Surco",
@@ -164730,7 +164719,7 @@
       ]
      ],
      "f": 20767,
-     "r": 20795,
+     "r": 20797,
      "dist": "santiago-de-surco"
     },
     "194524144": {
@@ -166534,7 +166523,7 @@
      "lng": -77.09579,
      "mon": "USD",
      "monto": 350000.0,
-     "mant": 258.6,
+     "mant": 259.89,
      "anio": "",
      "dorm": "3",
      "zona": "Santiago De Surco",
@@ -166548,7 +166537,7 @@
       ]
      ],
      "f": 20771,
-     "r": 20795,
+     "r": 20797,
      "dist": "santiago-de-surco"
     },
     "194558698": {
@@ -166606,7 +166595,7 @@
       ]
      ],
      "f": 20771,
-     "r": 20795,
+     "r": 20797,
      "dist": "santiago-de-surco"
     },
     "194553486": {
@@ -166716,11 +166705,11 @@
      "lng": -77.0014,
      "mon": "USD",
      "monto": 125000.0,
-     "mant": 80.52,
+     "mant": 80.85,
      "anio": "",
      "dorm": "3",
      "zona": "Surquillo",
-     "titulo": "???? ¡DEPARTAMENTO EN VENTA EN SURQUILLO – LA CALERA DE LA MERCED!",
+     "titulo": "¡DEPARTAMENTO EN VENTA EN SURQUILLO – LA CALERA DE LA MERCED!",
      "u": "https://www.infocasas.com.pe/departamento-en-venta-en-surquillo-la-calera-de-la-merced/194558561",
      "flags": [],
      "p": [
@@ -166730,7 +166719,7 @@
       ]
      ],
      "f": 20771,
-     "r": 20795,
+     "r": 20797,
      "dist": "surquillo"
     },
     "194555663": {
@@ -167672,7 +167661,7 @@
       ]
      ],
      "f": 20773,
-     "r": 20795,
+     "r": 20797,
      "dist": "santiago-de-surco"
     },
     "194563818": {
@@ -167699,7 +167688,7 @@
       ]
      ],
      "f": 20773,
-     "r": 20795,
+     "r": 20797,
      "dist": "surquillo"
     },
     "194564164": {
@@ -168628,7 +168617,7 @@
      "op": "alquiler",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 632.0,
+     "usd": 635.0,
      "area": 78.0,
      "lat": -12.06496,
      "lng": -77.08037,
@@ -168669,10 +168658,14 @@
       [
        20794,
        632.0
+      ],
+      [
+       20797,
+       635.0
       ]
      ],
      "f": 20776,
-     "r": 20794,
+     "r": 20797,
      "dist": "san-miguel"
     },
     "194568723": {
@@ -168685,7 +168678,7 @@
      "lng": -77.07225,
      "mon": "USD",
      "monto": 350000.0,
-     "mant": 258.6,
+     "mant": 259.89,
      "anio": "",
      "dorm": "3",
      "zona": "Santiago De Surco",
@@ -168699,7 +168692,7 @@
       ]
      ],
      "f": 20776,
-     "r": 20795,
+     "r": 20797,
      "dist": "santiago-de-surco"
     },
     "194567268": {
@@ -168726,7 +168719,7 @@
       ]
      ],
      "f": 20776,
-     "r": 20795,
+     "r": 20797,
      "dist": "santiago-de-surco"
     },
     "194567256": {
@@ -168753,7 +168746,7 @@
       ]
      ],
      "f": 20776,
-     "r": 20795,
+     "r": 20797,
      "dist": "santiago-de-surco"
     },
     "194572754": {
@@ -168780,7 +168773,7 @@
       ]
      ],
      "f": 20776,
-     "r": 20795,
+     "r": 20797,
      "dist": "santiago-de-surco"
     },
     "194572752": {
@@ -168807,14 +168800,14 @@
       ]
      ],
      "f": 20776,
-     "r": 20795,
+     "r": 20797,
      "dist": "santiago-de-surco"
     },
     "194571095": {
      "op": "alquiler",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 417.0,
+     "usd": 419.0,
      "area": 60.0,
      "lat": -12.13431,
      "lng": -77.0049,
@@ -168851,10 +168844,14 @@
       [
        20795,
        417.0
+      ],
+      [
+       20797,
+       419.0
       ]
      ],
      "f": 20776,
-     "r": 20795,
+     "r": 20797,
      "dist": "santiago-de-surco"
     },
     "194567258": {
@@ -168881,7 +168878,7 @@
       ]
      ],
      "f": 20776,
-     "r": 20795,
+     "r": 20797,
      "dist": "santiago-de-surco"
     },
     "194627884": {
@@ -169349,13 +169346,13 @@
      "op": "venta",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 229871.0,
+     "usd": 231012.0,
      "area": 108.0,
      "lat": -12.11886,
      "lng": -76.99252,
      "mon": "PEN",
      "monto": 800000.0,
-     "mant": 97.7,
+     "mant": 98.18,
      "anio": "",
      "dorm": "3",
      "zona": "Santiago De Surco",
@@ -169363,10 +169360,6 @@
      "u": "https://www.infocasas.com.pe/departamentos-y-duplex-en-surco-residencial/194635424",
      "flags": [],
      "p": [
-      [
-       20781,
-       233443.0
-      ],
       [
        20781,
        231499.0
@@ -169394,10 +169387,14 @@
       [
        20795,
        229871.0
+      ],
+      [
+       20797,
+       231012.0
       ]
      ],
      "f": 20778,
-     "r": 20795,
+     "r": 20797,
      "dist": "santiago-de-surco"
     },
     "194640164": {
@@ -169424,7 +169421,7 @@
       ]
      ],
      "f": 20778,
-     "r": 20795,
+     "r": 20797,
      "dist": "santiago-de-surco"
     },
     "194640165": {
@@ -169451,7 +169448,7 @@
       ]
      ],
      "f": 20778,
-     "r": 20795,
+     "r": 20797,
      "dist": "santiago-de-surco"
     },
     "194640166": {
@@ -169478,7 +169475,7 @@
       ]
      ],
      "f": 20778,
-     "r": 20795,
+     "r": 20797,
      "dist": "santiago-de-surco"
     },
     "194640167": {
@@ -169505,7 +169502,7 @@
       ]
      ],
      "f": 20778,
-     "r": 20795,
+     "r": 20797,
      "dist": "santiago-de-surco"
     },
     "194640160": {
@@ -170165,13 +170162,13 @@
      "op": "alquiler",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 658.0,
+     "usd": 661.0,
      "area": 82.0,
      "lat": -12.11847,
      "lng": -77.01684,
      "mon": "PEN",
      "monto": 2290.0,
-     "mant": 92.0,
+     "mant": 92.46,
      "anio": "",
      "dorm": "2",
      "zona": "Surquillo",
@@ -170198,10 +170195,14 @@
       [
        20795,
        658.0
+      ],
+      [
+       20797,
+       661.0
       ]
      ],
      "f": 20781,
-     "r": 20795,
+     "r": 20797,
      "dist": "surquillo"
     },
     "194650030": {
@@ -170927,20 +170928,20 @@
       ]
      ],
      "f": 20783,
-     "r": 20795,
+     "r": 20797,
      "dist": "santiago-de-surco"
     },
     "194643871": {
      "op": "alquiler",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 517.0,
+     "usd": 520.0,
      "area": 77.0,
      "lat": -12.15782,
      "lng": -76.98962,
      "mon": "PEN",
      "monto": 1800.0,
-     "mant": 66.14,
+     "mant": 66.46,
      "anio": "",
      "dorm": "3",
      "zona": "Santiago De Surco",
@@ -170963,23 +170964,27 @@
       [
        20795,
        517.0
+      ],
+      [
+       20797,
+       520.0
       ]
      ],
      "f": 20783,
-     "r": 20795,
+     "r": 20797,
      "dist": "santiago-de-surco"
     },
     "194657019": {
      "op": "alquiler",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 460.0,
+     "usd": 462.0,
      "area": 50.0,
      "lat": -12.11559,
      "lng": -77.00239,
      "mon": "PEN",
      "monto": 1600.0,
-     "mant": 66.12,
+     "mant": 66.45,
      "anio": "",
      "dorm": "Mono",
      "zona": "Surquillo",
@@ -170998,10 +171003,14 @@
       [
        20795,
        460.0
+      ],
+      [
+       20797,
+       462.0
       ]
      ],
      "f": 20783,
-     "r": 20795,
+     "r": 20797,
      "dist": "surquillo"
     },
     "194658249": {
@@ -171763,7 +171772,7 @@
      "op": "venta",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 349403.0,
+     "usd": 351139.0,
      "area": 135.0,
      "lat": -12.11276,
      "lng": -76.98653,
@@ -171796,17 +171805,21 @@
       [
        20795,
        349403.0
+      ],
+      [
+       20797,
+       351139.0
       ]
      ],
      "f": 20785,
-     "r": 20795,
+     "r": 20797,
      "dist": "santiago-de-surco"
     },
     "194671803": {
      "op": "venta",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 274695.0,
+     "usd": 276060.0,
      "area": 87.0,
      "lat": -12.11276,
      "lng": -76.98653,
@@ -171839,17 +171852,21 @@
       [
        20795,
        274695.0
+      ],
+      [
+       20797,
+       276060.0
       ]
      ],
      "f": 20785,
-     "r": 20795,
+     "r": 20797,
      "dist": "santiago-de-surco"
     },
     "194671810": {
      "op": "venta",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 476119.0,
+     "usd": 478484.0,
      "area": 175.0,
      "lat": -12.11276,
      "lng": -76.98653,
@@ -171882,17 +171899,21 @@
       [
        20795,
        476119.0
+      ],
+      [
+       20797,
+       478484.0
       ]
      ],
      "f": 20785,
-     "r": 20795,
+     "r": 20797,
      "dist": "santiago-de-surco"
     },
     "194671808": {
      "op": "venta",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 476119.0,
+     "usd": 478484.0,
      "area": 165.0,
      "lat": -12.11276,
      "lng": -76.98653,
@@ -171925,17 +171946,21 @@
       [
        20795,
        476119.0
+      ],
+      [
+       20797,
+       478484.0
       ]
      ],
      "f": 20785,
-     "r": 20795,
+     "r": 20797,
      "dist": "santiago-de-surco"
     },
     "194671802": {
      "op": "venta",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 295096.0,
+     "usd": 296562.0,
      "area": 111.0,
      "lat": -12.11276,
      "lng": -76.98653,
@@ -171968,17 +171993,21 @@
       [
        20795,
        295096.0
+      ],
+      [
+       20797,
+       296562.0
       ]
      ],
      "f": 20785,
-     "r": 20795,
+     "r": 20797,
      "dist": "santiago-de-surco"
     },
     "194671805": {
      "op": "venta",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 445863.0,
+     "usd": 448077.0,
      "area": 151.0,
      "lat": -12.11276,
      "lng": -76.98653,
@@ -172011,17 +172040,21 @@
       [
        20795,
        445863.0
+      ],
+      [
+       20797,
+       448077.0
       ]
      ],
      "f": 20785,
-     "r": 20795,
+     "r": 20797,
      "dist": "santiago-de-surco"
     },
     "194671809": {
      "op": "venta",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 493561.0,
+     "usd": 496012.0,
      "area": 130.0,
      "lat": -12.11276,
      "lng": -76.98653,
@@ -172050,10 +172083,14 @@
       [
        20795,
        493561.0
+      ],
+      [
+       20797,
+       496012.0
       ]
      ],
      "f": 20785,
-     "r": 20795,
+     "r": 20797,
      "dist": "santiago-de-surco"
     },
     "194676820": {
@@ -172087,7 +172124,7 @@
      "op": "venta",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 364661.0,
+     "usd": 366472.0,
      "area": 132.0,
      "lat": -12.11276,
      "lng": -76.98653,
@@ -172120,17 +172157,21 @@
       [
        20795,
        364661.0
+      ],
+      [
+       20797,
+       366472.0
       ]
      ],
      "f": 20785,
-     "r": 20795,
+     "r": 20797,
      "dist": "santiago-de-surco"
     },
     "194671807": {
      "op": "venta",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 422962.0,
+     "usd": 425063.0,
      "area": 150.0,
      "lat": -12.11276,
      "lng": -76.98653,
@@ -172159,10 +172200,14 @@
       [
        20795,
        422962.0
+      ],
+      [
+       20797,
+       425063.0
       ]
      ],
      "f": 20785,
-     "r": 20795,
+     "r": 20797,
      "dist": "santiago-de-surco"
     },
     "194676812": {
@@ -172216,7 +172261,7 @@
       ]
      ],
      "f": 20785,
-     "r": 20795,
+     "r": 20797,
      "dist": "santiago-de-surco"
     },
     "194676821": {
@@ -172243,20 +172288,20 @@
       ]
      ],
      "f": 20785,
-     "r": 20795,
+     "r": 20797,
      "dist": "santiago-de-surco"
     },
     "194676224": {
      "op": "alquiler",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 805.0,
+     "usd": 809.0,
      "area": 70.0,
      "lat": -12.1161,
      "lng": -77.01379,
      "mon": "PEN",
      "monto": 2800.0,
-     "mant": 89.12,
+     "mant": 89.57,
      "anio": "",
      "dorm": "3",
      "zona": "Surquillo",
@@ -172279,10 +172324,14 @@
       [
        20795,
        805.0
+      ],
+      [
+       20797,
+       809.0
       ]
      ],
      "f": 20785,
-     "r": 20795,
+     "r": 20797,
      "dist": "surquillo"
     },
     "194676806": {
@@ -174021,7 +174070,7 @@
      "lng": -77.06736,
      "mon": "USD",
      "monto": 350000.0,
-     "mant": 258.6,
+     "mant": 259.89,
      "anio": "",
      "dorm": "3",
      "zona": "Santiago De Surco",
@@ -174035,7 +174084,7 @@
       ]
      ],
      "f": 20790,
-     "r": 20795,
+     "r": 20797,
      "dist": "santiago-de-surco"
     },
     "194685882": {
@@ -174062,7 +174111,7 @@
       ]
      ],
      "f": 20790,
-     "r": 20795,
+     "r": 20797,
      "dist": "santiago-de-surco"
     },
     "194692034": {
@@ -174150,7 +174199,7 @@
      "op": "venta",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 193379.0,
+     "usd": 194339.0,
      "area": 101.0,
      "lat": -12.14312,
      "lng": -77.0003,
@@ -174175,10 +174224,14 @@
       [
        20795,
        193379.0
+      ],
+      [
+       20797,
+       194339.0
       ]
      ],
      "f": 20790,
-     "r": 20795,
+     "r": 20797,
      "dist": "santiago-de-surco"
     },
     "194685889": {
@@ -174205,7 +174258,7 @@
       ]
      ],
      "f": 20790,
-     "r": 20795,
+     "r": 20797,
      "dist": "santiago-de-surco"
     },
     "194692033": {
@@ -174222,8 +174275,8 @@
      "anio": "",
      "dorm": "3",
      "zona": "Santiago De Surco",
-     "titulo": "Venta de Departamento, remodelado, 3 dormitorios, terraza, bar, 1 estacionamient",
-     "u": "https://www.infocasas.com.pe/venta-de-departamento-remodelado-3-dormitorios-terraza-bar-1-estacionamiento/194692033",
+     "titulo": "Venta de Departamento, 100% remodelado, 3 dormitorios, terraza, bar, 1 estaciona",
+     "u": "https://www.infocasas.com.pe/venta-de-departamento-100-remodelado-3-dormitorios-terraza-bar-1-estacionamiento/194692033",
      "flags": [],
      "p": [
       [
@@ -174232,7 +174285,7 @@
       ]
      ],
      "f": 20790,
-     "r": 20795,
+     "r": 20797,
      "dist": "santiago-de-surco"
     },
     "194685886": {
@@ -174313,7 +174366,7 @@
       ]
      ],
      "f": 20790,
-     "r": 20795,
+     "r": 20797,
      "dist": "surquillo"
     },
     "194692021": {
@@ -174340,7 +174393,7 @@
       ]
      ],
      "f": 20790,
-     "r": 20795,
+     "r": 20797,
      "dist": "santiago-de-surco"
     },
     "194692032": {
@@ -174702,13 +174755,13 @@
      "op": "alquiler",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 517.0,
+     "usd": 520.0,
      "area": 62.0,
      "lat": -12.08448,
      "lng": -77.07961,
      "mon": "PEN",
      "monto": 1800.0,
-     "mant": 86.17,
+     "mant": 86.67,
      "anio": "",
      "dorm": "2",
      "zona": "San Miguel",
@@ -174723,10 +174776,14 @@
       [
        20794,
        517.0
+      ],
+      [
+       20797,
+       520.0
       ]
      ],
      "f": 20791,
-     "r": 20794,
+     "r": 20797,
      "dist": "san-miguel"
     },
     "194704948": {
@@ -174753,47 +174810,51 @@
       ]
      ],
      "f": 20791,
-     "r": 20795,
+     "r": 20797,
      "dist": "santa-maria-del-mar"
     },
     "194704554": {
      "op": "venta",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 210000.0,
+     "usd": 205000.0,
      "area": 153.0,
      "lat": -12.12187,
      "lng": -76.98999,
      "mon": "USD",
-     "monto": 210000.0,
-     "mant": 100.57,
+     "monto": 205000.0,
+     "mant": 101.07,
      "anio": "",
      "dorm": "3",
      "zona": "Santiago De Surco",
-     "titulo": "TRIPLEX EN VENTA EN HIGUERETA – SURCO",
+     "titulo": "Triplex En Venta En Higuereta – Surco",
      "u": "https://www.infocasas.com.pe/triplex-en-venta-en-higuereta-surco/194704554",
      "flags": [],
      "p": [
       [
        20791,
        210000.0
+      ],
+      [
+       20797,
+       205000.0
       ]
      ],
      "f": 20791,
-     "r": 20795,
+     "r": 20797,
      "dist": "santiago-de-surco"
     },
     "194708861": {
      "op": "alquiler",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 547.0,
+     "usd": 549.0,
      "area": 29.0,
      "lat": -12.13073,
      "lng": -76.99218,
      "mon": "PEN",
      "monto": 1900.0,
-     "mant": 31.63,
+     "mant": 31.79,
      "anio": "",
      "dorm": "2",
      "zona": "Santiago De Surco",
@@ -174808,10 +174869,14 @@
       [
        20795,
        547.0
+      ],
+      [
+       20797,
+       549.0
       ]
      ],
      "f": 20791,
-     "r": 20795,
+     "r": 20797,
      "dist": "santiago-de-surco"
     },
     "194692040": {
@@ -174838,20 +174903,20 @@
       ]
      ],
      "f": 20792,
-     "r": 20795,
+     "r": 20797,
      "dist": "surquillo"
     },
     "194696332": {
      "op": "alquiler",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 718.0,
+     "usd": 722.0,
      "area": 82.0,
      "lat": -12.11755,
      "lng": -77.0014,
      "mon": "PEN",
      "monto": 2500.0,
-     "mant": 71.88,
+     "mant": 72.23,
      "anio": "",
      "dorm": "3",
      "zona": "Surquillo",
@@ -174866,10 +174931,14 @@
       [
        20795,
        718.0
+      ],
+      [
+       20797,
+       722.0
       ]
      ],
      "f": 20792,
-     "r": 20795,
+     "r": 20797,
      "dist": "surquillo"
     },
     "194704944": {
@@ -174896,7 +174965,7 @@
       ]
      ],
      "f": 20792,
-     "r": 20795,
+     "r": 20797,
      "dist": "surquillo"
     },
     "194712839": {
@@ -175954,7 +176023,7 @@
      "op": "venta",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 222855.0,
+     "usd": 223962.0,
      "area": 93.0,
      "lat": -12.11168,
      "lng": -76.9827,
@@ -175971,10 +176040,14 @@
       [
        20795,
        222855.0
+      ],
+      [
+       20797,
+       223962.0
       ]
      ],
      "f": 20795,
-     "r": 20795,
+     "r": 20797,
      "dist": "santiago-de-surco"
     },
     "194714873": {
@@ -176001,14 +176074,14 @@
       ]
      ],
      "f": 20795,
-     "r": 20795,
+     "r": 20797,
      "dist": "santiago-de-surco"
     },
     "194714904": {
      "op": "venta",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 516155.0,
+     "usd": 518718.0,
      "area": 207.0,
      "lat": -12.11168,
      "lng": -76.9827,
@@ -176025,17 +176098,21 @@
       [
        20795,
        516155.0
+      ],
+      [
+       20797,
+       518718.0
       ]
      ],
      "f": 20795,
-     "r": 20795,
+     "r": 20797,
      "dist": "santiago-de-surco"
     },
     "194714900": {
      "op": "venta",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 318741.0,
+     "usd": 320324.0,
      "area": 133.0,
      "lat": -12.11168,
      "lng": -76.9827,
@@ -176052,10 +176129,14 @@
       [
        20795,
        318741.0
+      ],
+      [
+       20797,
+       320324.0
       ]
      ],
      "f": 20795,
-     "r": 20795,
+     "r": 20797,
      "dist": "santiago-de-surco"
     },
     "194714899": {
@@ -176082,7 +176163,7 @@
       ]
      ],
      "f": 20795,
-     "r": 20795,
+     "r": 20797,
      "dist": "santiago-de-surco"
     },
     "194714897": {
@@ -176109,7 +176190,7 @@
       ]
      ],
      "f": 20795,
-     "r": 20795,
+     "r": 20797,
      "dist": "santiago-de-surco"
     },
     "194714889": {
@@ -176136,14 +176217,14 @@
       ]
      ],
      "f": 20795,
-     "r": 20795,
+     "r": 20797,
      "dist": "santiago-de-surco"
     },
     "194714882": {
      "op": "venta",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 227280.0,
+     "usd": 228409.0,
      "area": 91.0,
      "lat": -12.11168,
      "lng": -76.9827,
@@ -176160,10 +176241,14 @@
       [
        20795,
        227280.0
+      ],
+      [
+       20797,
+       228409.0
       ]
      ],
      "f": 20795,
-     "r": 20795,
+     "r": 20797,
      "dist": "santiago-de-surco"
     },
     "194714875": {
@@ -176190,14 +176275,14 @@
       ]
      ],
      "f": 20795,
-     "r": 20795,
+     "r": 20797,
      "dist": "santiago-de-surco"
     },
     "194714874": {
      "op": "venta",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 196916.0,
+     "usd": 197894.0,
      "area": 82.0,
      "lat": -12.11168,
      "lng": -76.9827,
@@ -176214,17 +176299,21 @@
       [
        20795,
        196916.0
+      ],
+      [
+       20797,
+       197894.0
       ]
      ],
      "f": 20795,
-     "r": 20795,
+     "r": 20797,
      "dist": "santiago-de-surco"
     },
     "194714902": {
      "op": "venta",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 390506.0,
+     "usd": 392445.0,
      "area": 163.0,
      "lat": -12.11168,
      "lng": -76.9827,
@@ -176241,17 +176330,21 @@
       [
        20795,
        390506.0
+      ],
+      [
+       20797,
+       392445.0
       ]
      ],
      "f": 20795,
-     "r": 20795,
+     "r": 20797,
      "dist": "santiago-de-surco"
     },
     "194714898": {
      "op": "venta",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 319933.0,
+     "usd": 321522.0,
      "area": 128.0,
      "lat": -12.11168,
      "lng": -76.9827,
@@ -176268,17 +176361,21 @@
       [
        20795,
        319933.0
+      ],
+      [
+       20797,
+       321522.0
       ]
      ],
      "f": 20795,
-     "r": 20795,
+     "r": 20797,
      "dist": "santiago-de-surco"
     },
     "194714896": {
      "op": "venta",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 305799.0,
+     "usd": 307318.0,
      "area": 122.0,
      "lat": -12.11168,
      "lng": -76.9827,
@@ -176295,10 +176392,14 @@
       [
        20795,
        305799.0
+      ],
+      [
+       20797,
+       307318.0
       ]
      ],
      "f": 20795,
-     "r": 20795,
+     "r": 20797,
      "dist": "santiago-de-surco"
     },
     "194714895": {
@@ -176325,14 +176426,14 @@
       ]
      ],
      "f": 20795,
-     "r": 20795,
+     "r": 20797,
      "dist": "santiago-de-surco"
     },
     "194714892": {
      "op": "venta",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 290818.0,
+     "usd": 292263.0,
      "area": 116.0,
      "lat": -12.11168,
      "lng": -76.9827,
@@ -176349,17 +176450,21 @@
       [
        20795,
        290818.0
+      ],
+      [
+       20797,
+       292263.0
       ]
      ],
      "f": 20795,
-     "r": 20795,
+     "r": 20797,
      "dist": "santiago-de-surco"
     },
     "194714888": {
      "op": "venta",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 259112.0,
+     "usd": 260399.0,
      "area": 103.0,
      "lat": -12.11168,
      "lng": -76.9827,
@@ -176376,10 +176481,14 @@
       [
        20795,
        259112.0
+      ],
+      [
+       20797,
+       260399.0
       ]
      ],
      "f": 20795,
-     "r": 20795,
+     "r": 20797,
      "dist": "santiago-de-surco"
     },
     "194714883": {
@@ -176406,14 +176515,14 @@
       ]
      ],
      "f": 20795,
-     "r": 20795,
+     "r": 20797,
      "dist": "santiago-de-surco"
     },
     "194714880": {
      "op": "venta",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 223591.0,
+     "usd": 224702.0,
      "area": 89.0,
      "lat": -12.11168,
      "lng": -76.9827,
@@ -176430,10 +176539,14 @@
       [
        20795,
        223591.0
+      ],
+      [
+       20797,
+       224702.0
       ]
      ],
      "f": 20795,
-     "r": 20795,
+     "r": 20797,
      "dist": "santiago-de-surco"
     },
     "194714877": {
@@ -176460,14 +176573,14 @@
       ]
      ],
      "f": 20795,
-     "r": 20795,
+     "r": 20797,
      "dist": "santiago-de-surco"
     },
     "194714876": {
      "op": "venta",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 196437.0,
+     "usd": 197413.0,
      "area": 82.0,
      "lat": -12.11168,
      "lng": -76.9827,
@@ -176484,17 +176597,21 @@
       [
        20795,
        196437.0
+      ],
+      [
+       20797,
+       197413.0
       ]
      ],
      "f": 20795,
-     "r": 20795,
+     "r": 20797,
      "dist": "santiago-de-surco"
     },
     "194714872": {
      "op": "venta",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 206841.0,
+     "usd": 207868.0,
      "area": 82.0,
      "lat": -12.11168,
      "lng": -76.9827,
@@ -176511,10 +176628,14 @@
       [
        20795,
        206841.0
+      ],
+      [
+       20797,
+       207868.0
       ]
      ],
      "f": 20795,
-     "r": 20795,
+     "r": 20797,
      "dist": "santiago-de-surco"
     },
     "194712842": {
@@ -176541,7 +176662,7 @@
       ]
      ],
      "f": 20795,
-     "r": 20795,
+     "r": 20797,
      "dist": "santiago-de-surco"
     },
     "194714903": {
@@ -176568,7 +176689,7 @@
       ]
      ],
      "f": 20795,
-     "r": 20795,
+     "r": 20797,
      "dist": "santiago-de-surco"
     },
     "194714901": {
@@ -176595,7 +176716,7 @@
       ]
      ],
      "f": 20795,
-     "r": 20795,
+     "r": 20797,
      "dist": "santiago-de-surco"
     },
     "194714893": {
@@ -176622,7 +176743,7 @@
       ]
      ],
      "f": 20795,
-     "r": 20795,
+     "r": 20797,
      "dist": "santiago-de-surco"
     },
     "194714887": {
@@ -176649,14 +176770,14 @@
       ]
      ],
      "f": 20795,
-     "r": 20795,
+     "r": 20797,
      "dist": "santiago-de-surco"
     },
     "194714886": {
      "op": "venta",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 230010.0,
+     "usd": 231153.0,
      "area": 96.0,
      "lat": -12.11168,
      "lng": -76.9827,
@@ -176673,10 +176794,14 @@
       [
        20795,
        230010.0
+      ],
+      [
+       20797,
+       231153.0
       ]
      ],
      "f": 20795,
-     "r": 20795,
+     "r": 20797,
      "dist": "santiago-de-surco"
     },
     "194714885": {
@@ -176703,7 +176828,7 @@
       ]
      ],
      "f": 20795,
-     "r": 20795,
+     "r": 20797,
      "dist": "santiago-de-surco"
     },
     "194714881": {
@@ -176730,7 +176855,7 @@
       ]
      ],
      "f": 20795,
-     "r": 20795,
+     "r": 20797,
      "dist": "santiago-de-surco"
     },
     "194714879": {
@@ -176757,14 +176882,14 @@
       ]
      ],
      "f": 20795,
-     "r": 20795,
+     "r": 20797,
      "dist": "santiago-de-surco"
     },
     "194714878": {
      "op": "venta",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 214643.0,
+     "usd": 215709.0,
      "area": 86.0,
      "lat": -12.11168,
      "lng": -76.9827,
@@ -176781,10 +176906,14 @@
       [
        20795,
        214643.0
+      ],
+      [
+       20797,
+       215709.0
       ]
      ],
      "f": 20795,
-     "r": 20795,
+     "r": 20797,
      "dist": "santiago-de-surco"
     },
     "194712845": {
@@ -176811,14 +176940,14 @@
       ]
      ],
      "f": 20795,
-     "r": 20795,
+     "r": 20797,
      "dist": "santiago-de-surco"
     },
     "194714894": {
      "op": "venta",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 285360.0,
+     "usd": 286777.0,
      "area": 119.0,
      "lat": -12.11168,
      "lng": -76.9827,
@@ -176835,17 +176964,21 @@
       [
        20795,
        285360.0
+      ],
+      [
+       20797,
+       286777.0
       ]
      ],
      "f": 20795,
-     "r": 20795,
+     "r": 20797,
      "dist": "santiago-de-surco"
     },
     "194714890": {
      "op": "venta",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 265665.0,
+     "usd": 266985.0,
      "area": 111.0,
      "lat": -12.11168,
      "lng": -76.9827,
@@ -176862,10 +176995,14 @@
       [
        20795,
        265665.0
+      ],
+      [
+       20797,
+       266985.0
       ]
      ],
      "f": 20795,
-     "r": 20795,
+     "r": 20797,
      "dist": "santiago-de-surco"
     },
     "194714871": {
@@ -176892,7 +177029,7 @@
       ]
      ],
      "f": 20795,
-     "r": 20795,
+     "r": 20797,
      "dist": "santiago-de-surco"
     },
     "194712835": {
@@ -176919,7 +177056,7 @@
       ]
      ],
      "f": 20795,
-     "r": 20795,
+     "r": 20797,
      "dist": "santiago-de-surco"
     },
     "194712841": {
@@ -176946,7 +177083,7 @@
       ]
      ],
      "f": 20795,
-     "r": 20795,
+     "r": 20797,
      "dist": "santiago-de-surco"
     },
     "194712836": {
@@ -176973,7 +177110,7 @@
       ]
      ],
      "f": 20795,
-     "r": 20795,
+     "r": 20797,
      "dist": "santiago-de-surco"
     },
     "194712838": {
@@ -177515,15 +177652,206 @@
      "f": 20797,
      "r": 20797,
      "dist": "san-isidro"
+    },
+    "194719022": {
+     "op": "venta",
+     "tipo": "departamentos",
+     "ciudad": "lima",
+     "usd": 127634.0,
+     "area": 86.0,
+     "lat": -12.16381,
+     "lng": -76.96417,
+     "mon": "PEN",
+     "monto": 442000.0,
+     "mant": 56.31,
+     "anio": "",
+     "dorm": "3",
+     "zona": "San Juan De Miraflores",
+     "titulo": "EDIFICIO PASOS 1048-San Juan de Miraflores",
+     "u": "https://www.infocasas.com.pe/edificio-pasos-1048-san-juan-de-miraflores/194719022",
+     "flags": [],
+     "p": [
+      [
+       20797,
+       127634.0
+      ]
+     ],
+     "f": 20797,
+     "r": 20797,
+     "dist": "san-juan-de-miraflores"
+    },
+    "194720477": {
+     "op": "venta",
+     "tipo": "casas",
+     "ciudad": "lima",
+     "usd": 375000.0,
+     "area": 280.0,
+     "lat": -12.07863,
+     "lng": -76.99772,
+     "mon": "USD",
+     "monto": 375000.0,
+     "mant": 0.0,
+     "anio": "",
+     "dorm": "5",
+     "zona": "San Luis",
+     "titulo": "Casa en San Luis",
+     "u": "https://www.infocasas.com.pe/casa-en-san-luis/194720477",
+     "flags": [],
+     "p": [
+      [
+       20797,
+       375000.0
+      ]
+     ],
+     "f": 20797,
+     "r": 20797,
+     "dist": "san-luis"
+    },
+    "194722207": {
+     "op": "venta",
+     "tipo": "departamentos",
+     "ciudad": "lima",
+     "usd": 132832.0,
+     "area": 79.0,
+     "lat": -12.07908,
+     "lng": -77.09368,
+     "mon": "PEN",
+     "monto": 460000.0,
+     "mant": 89.52,
+     "anio": "",
+     "dorm": "3",
+     "zona": "San Miguel",
+     "titulo": "TV/ Depa Vista a Parque, Piso 4, 3 Dorm + Cochera, Alt. De la UPC de La Marina",
+     "u": "https://www.infocasas.com.pe/tv-depa-vista-a-parque-piso-4-3-dorm-cochera-alt-de-la-upc-de-la-marina/194722207",
+     "flags": [
+      "ocupado"
+     ],
+     "p": [
+      [
+       20797,
+       132832.0
+      ]
+     ],
+     "f": 20797,
+     "r": 20797,
+     "dist": "san-miguel"
+    },
+    "194725202": {
+     "op": "alquiler",
+     "tipo": "departamentos",
+     "ciudad": "lima",
+     "usd": 621.0,
+     "area": 44.0,
+     "lat": -12.11648,
+     "lng": -77.02182,
+     "mon": "PEN",
+     "monto": 2150.0,
+     "mant": 0.29,
+     "anio": "",
+     "dorm": "1",
+     "zona": "San Miguel",
+     "titulo": "Soy propietario",
+     "u": "https://www.infocasas.com.pe/soy-propietario/194725202",
+     "flags": [],
+     "p": [
+      [
+       20797,
+       621.0
+      ]
+     ],
+     "f": 20797,
+     "r": 20797,
+     "dist": "san-miguel"
+    },
+    "194719514": {
+     "op": "venta",
+     "tipo": "casas",
+     "ciudad": "lima",
+     "usd": 575000.0,
+     "area": 436.0,
+     "lat": -12.09206,
+     "lng": -77.07645,
+     "mon": "USD",
+     "monto": 575000.0,
+     "mant": 0.0,
+     "anio": "",
+     "dorm": "5",
+     "zona": "San Miguel",
+     "titulo": "Excelente Ubicación Para Edificio Multifamiliar De 5 Pisos En San Miguel",
+     "u": "https://www.infocasas.com.pe/excelente-ubicacion-para-edificio-multifamiliar-de-5-pisos-en-san-miguel/194719514",
+     "flags": [],
+     "p": [
+      [
+       20797,
+       575000.0
+      ]
+     ],
+     "f": 20797,
+     "r": 20797,
+     "dist": "san-miguel"
+    },
+    "194720486": {
+     "op": "venta",
+     "tipo": "casas",
+     "ciudad": "lima",
+     "usd": 2311277.0,
+     "area": 703.0,
+     "lat": -12.12278,
+     "lng": -76.96712,
+     "mon": "PEN",
+     "monto": 8004000.0,
+     "mant": 0.0,
+     "anio": "",
+     "dorm": "5",
+     "zona": "Santiago De Surco",
+     "titulo": "VENTA MODERNA CASA EN CASUARINAS (609-917-3)",
+     "u": "https://www.infocasas.com.pe/venta-moderna-casa-en-casuarinas-609-917-3/194720486",
+     "flags": [],
+     "p": [
+      [
+       20797,
+       2311277.0
+      ]
+     ],
+     "f": 20797,
+     "r": 20797,
+     "dist": "santiago-de-surco"
+    },
+    "194720485": {
+     "op": "venta",
+     "tipo": "casas",
+     "ciudad": "lima",
+     "usd": 2300000.0,
+     "area": 703.0,
+     "lat": -12.12278,
+     "lng": -76.96712,
+     "mon": "USD",
+     "monto": 2300000.0,
+     "mant": 0.0,
+     "anio": "",
+     "dorm": "5",
+     "zona": "Santiago De Surco",
+     "titulo": "VENTA MODERNA CASA EN CASUARINAS (609-917-3)",
+     "u": "https://www.infocasas.com.pe/venta-moderna-casa-en-casuarinas-609-917-3/194720485",
+     "flags": [],
+     "p": [
+      [
+       20797,
+       2300000.0
+      ]
+     ],
+     "f": 20797,
+     "r": 20797,
+     "dist": "santiago-de-surco"
     }
    },
-   "tc": 3.4782608695652173,
-   "turno": 127,
+   "tc": 3.4610630407911,
+   "turno": 164,
    "pagina": 1,
    "rotacion_ciudades": {
     "arequipa": {
-     "turno": 1,
-     "pagina": 1
+     "turno": 0,
+     "pagina": 2
     },
     "cusco": {
      "turno": 0,
@@ -177545,50 +177873,50 @@
    "ultima_cobertura": {
     "lima": {
      "paginas": 40,
-     "validos": 88,
+     "validos": 95,
      "fuera_ciudad": 0,
-     "momento": 1796873096
+     "momento": 1796944379
     },
     "arequipa": {
      "paginas": 4,
-     "validos": 32,
+     "validos": 22,
      "fuera_ciudad": 0,
-     "momento": 1796873096
+     "momento": 1796944379
     },
     "cusco": {
      "paginas": 4,
      "validos": 0,
      "fuera_ciudad": 0,
-     "momento": 1796873096
+     "momento": 1796944379
     },
     "cajamarca": {
      "paginas": 4,
      "validos": 1,
      "fuera_ciudad": 3,
-     "momento": 1796873096
+     "momento": 1796944379
     },
     "trujillo": {
      "paginas": 4,
      "validos": 0,
      "fuera_ciudad": 0,
-     "momento": 1796873096
+     "momento": 1796944379
     },
     "huaraz": {
      "paginas": 4,
      "validos": 0,
      "fuera_ciudad": 0,
-     "momento": 1796873096
+     "momento": 1796944379
     }
    }
   },
   "cobertura_ciudades": {
    "lima": {
     "ciudad": "Lima",
-    "ventas": 1289,
-    "alquileres": 420,
+    "ventas": 1295,
+    "alquileres": 421,
     "estado": "con datos; comparables por microzona pendientes de cada aviso",
     "proyectos": 822,
-    "momento": 1796873096
+    "momento": 1796944379
    },
    "arequipa": {
     "ciudad": "Arequipa",
@@ -177596,7 +177924,7 @@
     "alquileres": 1,
     "estado": "insuficiente para rentabilidad",
     "proyectos": 7,
-    "momento": 1796873096
+    "momento": 1796944379
    },
    "cusco": {
     "ciudad": "Cusco",
@@ -177604,7 +177932,7 @@
     "alquileres": 0,
     "estado": "insuficiente para rentabilidad",
     "proyectos": 1,
-    "momento": 1796873096
+    "momento": 1796944379
    },
    "cajamarca": {
     "ciudad": "Cajamarca",
@@ -177612,7 +177940,7 @@
     "alquileres": 0,
     "estado": "insuficiente para rentabilidad",
     "proyectos": 0,
-    "momento": 1796873096
+    "momento": 1796944379
    },
    "trujillo": {
     "ciudad": "Trujillo",
@@ -177620,7 +177948,7 @@
     "alquileres": 0,
     "estado": "insuficiente para rentabilidad",
     "proyectos": 0,
-    "momento": 1796873096
+    "momento": 1796944379
    },
    "huaraz": {
     "ciudad": "Huaraz",
@@ -177628,7 +177956,7 @@
     "alquileres": 0,
     "estado": "sin datos",
     "proyectos": 0,
-    "momento": 1796873096
+    "momento": 1796944379
    }
   }
  }
