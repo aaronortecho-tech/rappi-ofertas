@@ -50,7 +50,6 @@
   "656fdefdd2f1924f": 1794680547,
   "65a40b24021c9302": 1793253917,
   "65f545ac5eedfceb": 1795643684,
-  "665d99be163511fe": 1791983319,
   "666e393df0176d46": 1792048385,
   "6dc4f0d02ed4c6bf": 1793366185,
   "71a1f13a4fde7ea9": 1792840870,
@@ -60,7 +59,6 @@
   "89ff3b2d8f6ff4fa": 1793734918,
   "8dc7946952c7398a": 1792449176,
   "8e50fc63c40b4d08": 1792603619,
-  "909635d2b72d80a0": 1791983319,
   "92832c2d8e152f52": 1793948712,
   "942608035fa3c92a": 1794263731,
   "969cf39c3e269bc2": 1794032280,
@@ -70,7 +68,6 @@
   "a496ef753d1f6815": 1792904445,
   "a66220084d04cfb4": 1795377317,
   "a67b4426a2d8d107": 1793253917,
-  "a6a032f0be5099dc": 1791983319,
   "aaed2ffe5ad9ecf1": 1792732055,
   "aca4d62bfa2d47f5": 1793451165,
   "af18400b1f746baa": 1792252074,
@@ -111,13 +108,13 @@
   "fed3be03a3964ffa": 1795289628
  },
  "failures": {
-  "Nexo Inmobiliario/proyectos": 67
+  "Nexo Inmobiliario/proyectos": 68
  },
- "last_failure_notice": 1797069002,
+ "last_failure_notice": 1797199298,
  "store_list": {},
  "price_history": {},
  "value_notices": {},
- "saved_at": 1797137168,
+ "saved_at": 1797199298,
  "history": {},
  "cursors": {},
  "flight_alerts": {},
@@ -40739,7 +40736,7 @@
        20720
       ]
      },
-     "r": 20753,
+     "r": 20800,
      "x": 20800
     },
     "3802": {
@@ -40753,29 +40750,23 @@
      "lng": -77.05611,
      "etapa": "en construcción",
      "modelos": {
-      "Modelo 101": [
-       96.99,
-       3,
-       "PEN",
-       768000.0
-      ],
       "Modelo 102": [
        93.51,
        2,
        "PEN",
        706000.0
       ],
-      "Modelo X03-B": [
-       68.81,
+      "Modelo X01": [
+       66.15,
        3,
        "PEN",
-       590000.0
+       599000.0
       ],
       "Modelo X04": [
        50.5,
        2,
        "PEN",
-       423000.0
+       430000.0
       ],
       "Modelo X05": [
        50.9,
@@ -40787,19 +40778,13 @@
        89.46,
        3,
        "PEN",
-       761000.0
+       741000.0
       ],
       "Modelo 701": [
        136.09,
        3,
        "PEN",
        1009000.0
-      ],
-      "Modelo 703": [
-       131.58,
-       3,
-       "PEN",
-       955000.0
       ],
       "Modelo 704": [
        99.73,
@@ -40809,11 +40794,6 @@
       ]
      },
      "primero": {
-      "Modelo 101": [
-       "PEN",
-       768000.0,
-       20720
-      ],
       "Modelo 102": [
        "PEN",
        706000.0,
@@ -40844,18 +40824,13 @@
        721000.0,
        20720
       ],
-      "Modelo X03-B": [
+      "Modelo X01": [
        "PEN",
-       590000.0,
-       20742
-      ],
-      "Modelo 703": [
-       "PEN",
-       955000.0,
-       20742
+       599000.0,
+       20800
       ]
      },
-     "r": 20753,
+     "r": 20800,
      "x": 20800
     },
     "3803": {
@@ -40905,7 +40880,7 @@
        20720
       ]
      },
-     "r": 20753,
+     "r": 20800,
      "x": 20800
     },
     "3804": {
@@ -165887,7 +165862,7 @@
       ]
      ],
      "f": 20771,
-     "r": 20797,
+     "r": 20800,
      "dist": "san-borja"
     },
     "194553014": {
@@ -165914,7 +165889,7 @@
       ]
      ],
      "f": 20771,
-     "r": 20797,
+     "r": 20800,
      "dist": "san-borja"
     },
     "194553013": {
@@ -165941,7 +165916,7 @@
       ]
      ],
      "f": 20771,
-     "r": 20797,
+     "r": 20800,
      "dist": "san-borja"
     },
     "194547388": {
@@ -166108,7 +166083,7 @@
       ]
      ],
      "f": 20771,
-     "r": 20797,
+     "r": 20800,
      "dist": "san-isidro"
     },
     "194547382": {
@@ -167258,14 +167233,14 @@
       ]
      ],
      "f": 20773,
-     "r": 20797,
+     "r": 20800,
      "dist": "san-isidro"
     },
     "194562597": {
      "op": "venta",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 210281.0,
+     "usd": 209887.0,
      "area": 90.0,
      "lat": -12.09717,
      "lng": -77.05674,
@@ -167279,10 +167254,6 @@
      "u": "https://www.infocasas.com.pe/depa-cerca-a-parques-en-san-isidro-dpto-703-609-280-1/194562597",
      "flags": [],
      "p": [
-      [
-       20781,
-       211532.0
-      ],
       [
        20782,
        211519.0
@@ -167310,10 +167281,14 @@
       [
        20797,
        210281.0
+      ],
+      [
+       20800,
+       209887.0
       ]
      ],
      "f": 20773,
-     "r": 20797,
+     "r": 20800,
      "dist": "san-isidro"
     },
     "194563816": {
@@ -168131,7 +168106,7 @@
       ]
      ],
      "f": 20775,
-     "r": 20797,
+     "r": 20800,
      "dist": "rimac"
     },
     "194564403": {
@@ -168144,7 +168119,7 @@
      "lng": -76.99235,
      "mon": "USD",
      "monto": 419500.0,
-     "mant": 241.64,
+     "mant": 241.18,
      "anio": "",
      "dorm": "3",
      "zona": "San Borja",
@@ -168158,7 +168133,7 @@
       ]
      ],
      "f": 20776,
-     "r": 20797,
+     "r": 20800,
      "dist": "san-borja"
     },
     "194572749": {
@@ -168185,7 +168160,7 @@
       ]
      ],
      "f": 20776,
-     "r": 20797,
+     "r": 20800,
      "dist": "san-borja"
     },
     "194572757": {
@@ -168293,14 +168268,14 @@
       ]
      ],
      "f": 20776,
-     "r": 20797,
+     "r": 20800,
      "dist": "san-juan-de-lurigancho"
     },
     "194571450": {
      "op": "alquiler",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 635.0,
+     "usd": 632.0,
      "area": 78.0,
      "lat": -12.06496,
      "lng": -77.08037,
@@ -168314,10 +168289,6 @@
      "u": "https://www.infocasas.com.pe/alquiler-departamento-3-habitaciones-san-miguel/194571450",
      "flags": [],
      "p": [
-      [
-       20776,
-       644.0
-      ],
       [
        20778,
        641.0
@@ -168345,10 +168316,14 @@
       [
        20797,
        635.0
+      ],
+      [
+       20800,
+       632.0
       ]
      ],
      "f": 20776,
-     "r": 20797,
+     "r": 20800,
      "dist": "san-miguel"
     },
     "194568723": {
@@ -168887,7 +168862,7 @@
       ]
      ],
      "f": 20778,
-     "r": 20797,
+     "r": 20800,
      "dist": "san-borja"
     },
     "194627887": {
@@ -168914,7 +168889,7 @@
       ]
      ],
      "f": 20778,
-     "r": 20797,
+     "r": 20800,
      "dist": "san-isidro"
     },
     "194627889": {
@@ -168941,7 +168916,7 @@
       ]
      ],
      "f": 20778,
-     "r": 20797,
+     "r": 20800,
      "dist": "san-isidro"
     },
     "194634054": {
@@ -168968,7 +168943,7 @@
       ]
      ],
      "f": 20778,
-     "r": 20797,
+     "r": 20800,
      "dist": "san-isidro"
     },
     "194627890": {
@@ -168995,7 +168970,7 @@
       ]
      ],
      "f": 20778,
-     "r": 20797,
+     "r": 20800,
      "dist": "san-isidro"
     },
     "194627888": {
@@ -169022,7 +168997,7 @@
       ]
      ],
      "f": 20778,
-     "r": 20797,
+     "r": 20800,
      "dist": "san-isidro"
     },
     "194635424": {
@@ -169768,7 +169743,7 @@
       ]
      ],
      "f": 20781,
-     "r": 20797,
+     "r": 20800,
      "dist": "san-isidro"
     },
     "194642869": {
@@ -169795,20 +169770,20 @@
       ]
      ],
      "f": 20781,
-     "r": 20797,
+     "r": 20800,
      "dist": "san-isidro"
     },
     "194645218": {
      "op": "alquiler",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 460.0,
+     "usd": 459.0,
      "area": 65.0,
      "lat": -12.01692,
      "lng": -76.99722,
      "mon": "PEN",
      "monto": 1600.0,
-     "mant": 40.25,
+     "mant": 40.16,
      "anio": "",
      "dorm": "3",
      "zona": "San Juan De Lurigancho",
@@ -169835,10 +169810,14 @@
       [
        20794,
        460.0
+      ],
+      [
+       20800,
+       459.0
       ]
      ],
      "f": 20781,
-     "r": 20797,
+     "r": 20800,
      "dist": "san-juan-de-lurigancho"
     },
     "194649594": {
@@ -170573,7 +170552,7 @@
       ]
      ],
      "f": 20782,
-     "r": 20797,
+     "r": 20800,
      "dist": "san-borja"
     },
     "194657547": {
@@ -170586,7 +170565,7 @@
      "lng": -77.01513,
      "mon": "USD",
      "monto": 2000.0,
-     "mant": 129.47,
+     "mant": 129.29,
      "anio": "",
      "dorm": "3",
      "zona": "San Isidro",
@@ -170600,7 +170579,7 @@
       ]
      ],
      "f": 20782,
-     "r": 20797,
+     "r": 20800,
      "dist": "san-isidro"
     },
     "194653563": {
@@ -171336,7 +171315,7 @@
       ]
      ],
      "f": 20784,
-     "r": 20797,
+     "r": 20800,
      "dist": "san-bartolo"
     },
     "194664273": {
@@ -171367,14 +171346,14 @@
       ]
      ],
      "f": 20785,
-     "r": 20797,
+     "r": 20800,
      "dist": "san-isidro"
     },
     "194663519": {
      "op": "alquiler",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 722.0,
+     "usd": 718.0,
      "area": 54.0,
      "lat": -12.09735,
      "lng": -77.03239,
@@ -171407,10 +171386,14 @@
       [
        20797,
        722.0
+      ],
+      [
+       20800,
+       718.0
       ]
      ],
      "f": 20785,
-     "r": 20797,
+     "r": 20800,
      "dist": "san-isidro"
     },
     "194668142": {
@@ -172955,7 +172938,7 @@
       ]
      ],
      "f": 20787,
-     "r": 20799,
+     "r": 20800,
      "dist": "arequipa"
     },
     "194682764": {
@@ -173664,7 +173647,7 @@
       ]
      ],
      "f": 20790,
-     "r": 20797,
+     "r": 20800,
      "dist": "san-borja"
     },
     "194685890": {
@@ -174027,7 +174010,7 @@
       ]
      ],
      "f": 20790,
-     "r": 20797,
+     "r": 20800,
      "dist": "san-isidro"
     },
     "194692037": {
@@ -174355,7 +174338,7 @@
       ]
      ],
      "f": 20791,
-     "r": 20797,
+     "r": 20800,
      "dist": "san-bartolo"
     },
     "194692024": {
@@ -174382,7 +174365,7 @@
       ]
      ],
      "f": 20791,
-     "r": 20797,
+     "r": 20800,
      "dist": "san-borja"
     },
     "194704943": {
@@ -174409,7 +174392,7 @@
       ]
      ],
      "f": 20791,
-     "r": 20797,
+     "r": 20800,
      "dist": "san-isidro"
     },
     "194687885": {
@@ -174436,7 +174419,7 @@
       ]
      ],
      "f": 20791,
-     "r": 20797,
+     "r": 20800,
      "dist": "san-juan-de-lurigancho"
     },
     "194692023": {
@@ -174463,20 +174446,20 @@
       ]
      ],
      "f": 20791,
-     "r": 20797,
+     "r": 20800,
      "dist": "san-juan-de-lurigancho"
     },
     "194697832": {
      "op": "alquiler",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 520.0,
+     "usd": 517.0,
      "area": 62.0,
      "lat": -12.08448,
      "lng": -77.07961,
      "mon": "PEN",
      "monto": 1800.0,
-     "mant": 86.67,
+     "mant": 86.18,
      "anio": "",
      "dorm": "2",
      "zona": "San Miguel",
@@ -174495,10 +174478,14 @@
       [
        20797,
        520.0
+      ],
+      [
+       20800,
+       517.0
       ]
      ],
      "f": 20791,
-     "r": 20797,
+     "r": 20800,
      "dist": "san-miguel"
     },
     "194704948": {
@@ -174525,7 +174512,7 @@
       ]
      ],
      "f": 20791,
-     "r": 20797,
+     "r": 20800,
      "dist": "santa-maria-del-mar"
     },
     "194704554": {
@@ -175334,7 +175321,7 @@
       ]
      ],
      "f": 20794,
-     "r": 20797,
+     "r": 20800,
      "dist": "san-borja"
     },
     "194712853": {
@@ -175361,7 +175348,7 @@
       ]
      ],
      "f": 20794,
-     "r": 20797,
+     "r": 20800,
      "dist": "san-borja"
     },
     "194712865": {
@@ -175388,7 +175375,7 @@
       ]
      ],
      "f": 20794,
-     "r": 20797,
+     "r": 20800,
      "dist": "san-borja"
     },
     "194712859": {
@@ -175415,14 +175402,14 @@
       ]
      ],
      "f": 20794,
-     "r": 20797,
+     "r": 20800,
      "dist": "san-borja"
     },
     "194712856": {
      "op": "venta",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 462161.0,
+     "usd": 461294.0,
      "area": 158.0,
      "lat": -12.09429,
      "lng": -76.98929,
@@ -175443,10 +175430,14 @@
       [
        20797,
        462161.0
+      ],
+      [
+       20800,
+       461294.0
       ]
      ],
      "f": 20794,
-     "r": 20797,
+     "r": 20800,
      "dist": "san-borja"
     },
     "194712855": {
@@ -175480,7 +175471,7 @@
      "op": "venta",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 457170.0,
+     "usd": 456313.0,
      "area": 156.0,
      "lat": -12.09429,
      "lng": -76.98929,
@@ -175501,17 +175492,21 @@
       [
        20797,
        457170.0
+      ],
+      [
+       20800,
+       456313.0
       ]
      ],
      "f": 20794,
-     "r": 20797,
+     "r": 20800,
      "dist": "san-borja"
     },
     "194712858": {
      "op": "venta",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 459166.0,
+     "usd": 458305.0,
      "area": 180.0,
      "lat": -12.09429,
      "lng": -76.98929,
@@ -175532,10 +175527,14 @@
       [
        20797,
        459166.0
+      ],
+      [
+       20800,
+       458305.0
       ]
      ],
      "f": 20794,
-     "r": 20797,
+     "r": 20800,
      "dist": "san-borja"
     },
     "194712854": {
@@ -175589,14 +175588,14 @@
       ]
      ],
      "f": 20794,
-     "r": 20797,
+     "r": 20800,
      "dist": "san-borja"
     },
     "194712862": {
      "op": "venta",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 459166.0,
+     "usd": 458305.0,
      "area": 180.0,
      "lat": -12.09429,
      "lng": -76.98929,
@@ -175617,17 +175616,21 @@
       [
        20797,
        459166.0
+      ],
+      [
+       20800,
+       458305.0
       ]
      ],
      "f": 20794,
-     "r": 20797,
+     "r": 20800,
      "dist": "san-borja"
     },
     "194712860": {
      "op": "venta",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 489112.0,
+     "usd": 488195.0,
      "area": 177.0,
      "lat": -12.09429,
      "lng": -76.98929,
@@ -175648,17 +175651,21 @@
       [
        20797,
        489112.0
+      ],
+      [
+       20800,
+       488195.0
       ]
      ],
      "f": 20794,
-     "r": 20797,
+     "r": 20800,
      "dist": "san-borja"
     },
     "194712864": {
      "op": "venta",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 494103.0,
+     "usd": 493177.0,
      "area": 180.0,
      "lat": -12.09429,
      "lng": -76.98929,
@@ -175679,10 +175686,14 @@
       [
        20797,
        494103.0
+      ],
+      [
+       20800,
+       493177.0
       ]
      ],
      "f": 20794,
-     "r": 20797,
+     "r": 20800,
      "dist": "san-borja"
     },
     "194712857": {
@@ -175709,7 +175720,7 @@
       ]
      ],
      "f": 20794,
-     "r": 20797,
+     "r": 20800,
      "dist": "san-borja"
     },
     "194712849": {
@@ -175736,7 +175747,7 @@
       ]
      ],
      "f": 20794,
-     "r": 20797,
+     "r": 20800,
      "dist": "san-isidro"
     },
     "194714490": {
@@ -175749,7 +175760,7 @@
      "lng": -76.9835,
      "mon": "PEN",
      "monto": 1500.0,
-     "mant": 17.25,
+     "mant": 17.21,
      "anio": "",
      "dorm": "2",
      "zona": "San Juan De Lurigancho",
@@ -175763,7 +175774,7 @@
       ]
      ],
      "f": 20794,
-     "r": 20797,
+     "r": 20800,
      "dist": "san-juan-de-lurigancho"
     },
     "194714884": {
@@ -177264,7 +177275,7 @@
      "lng": -76.98482,
      "mon": "USD",
      "monto": 310000.0,
-     "mant": 158.21,
+     "mant": 157.92,
      "anio": "",
      "dorm": "3",
      "zona": "San Borja",
@@ -177278,7 +177289,7 @@
       ]
      ],
      "f": 20797,
-     "r": 20797,
+     "r": 20800,
      "dist": "san-borja"
     },
     "194720483": {
@@ -177305,20 +177316,20 @@
       ]
      ],
      "f": 20797,
-     "r": 20797,
+     "r": 20800,
      "dist": "san-isidro"
     },
     "194722600": {
      "op": "alquiler",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 719.0,
+     "usd": 718.0,
      "area": 55.0,
      "lat": -12.09701,
      "lng": -77.05703,
      "mon": "PEN",
      "monto": 2499.0,
-     "mant": 64.74,
+     "mant": 64.64,
      "anio": "",
      "dorm": "Mono",
      "zona": "San Isidro",
@@ -177329,10 +177340,14 @@
       [
        20797,
        719.0
+      ],
+      [
+       20800,
+       718.0
       ]
      ],
      "f": 20797,
-     "r": 20797,
+     "r": 20800,
      "dist": "san-isidro"
     },
     "194723421": {
@@ -177359,14 +177374,14 @@
       ]
      ],
      "f": 20797,
-     "r": 20797,
+     "r": 20800,
      "dist": "san-isidro"
     },
     "194720484": {
      "op": "alquiler",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 2002.0,
+     "usd": 1998.0,
      "area": 148.0,
      "lat": -12.09602,
      "lng": -77.04722,
@@ -177383,10 +177398,14 @@
       [
        20797,
        2002.0
+      ],
+      [
+       20800,
+       1998.0
       ]
      ],
      "f": 20797,
-     "r": 20797,
+     "r": 20800,
      "dist": "san-isidro"
     },
     "194720476": {
@@ -177413,20 +177432,20 @@
       ]
      ],
      "f": 20797,
-     "r": 20797,
+     "r": 20800,
      "dist": "san-isidro"
     },
     "194719022": {
      "op": "venta",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 127634.0,
+     "usd": 126908.0,
      "area": 86.0,
      "lat": -12.16381,
      "lng": -76.96417,
      "mon": "PEN",
      "monto": 442000.0,
-     "mant": 56.31,
+     "mant": 55.99,
      "anio": "",
      "dorm": "3",
      "zona": "San Juan De Miraflores",
@@ -177437,10 +177456,14 @@
       [
        20797,
        127634.0
+      ],
+      [
+       20800,
+       126908.0
       ]
      ],
      "f": 20797,
-     "r": 20797,
+     "r": 20800,
      "dist": "san-juan-de-miraflores"
     },
     "194720477": {
@@ -177467,20 +177490,20 @@
       ]
      ],
      "f": 20797,
-     "r": 20797,
+     "r": 20800,
      "dist": "san-luis"
     },
     "194722207": {
      "op": "venta",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 132832.0,
+     "usd": 132077.0,
      "area": 79.0,
      "lat": -12.07908,
      "lng": -77.09368,
      "mon": "PEN",
      "monto": 460000.0,
-     "mant": 89.52,
+     "mant": 89.01,
      "anio": "",
      "dorm": "3",
      "zona": "San Miguel",
@@ -177493,17 +177516,21 @@
       [
        20797,
        132832.0
+      ],
+      [
+       20800,
+       132077.0
       ]
      ],
      "f": 20797,
-     "r": 20797,
+     "r": 20800,
      "dist": "san-miguel"
     },
     "194725202": {
      "op": "alquiler",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 621.0,
+     "usd": 617.0,
      "area": 44.0,
      "lat": -12.11648,
      "lng": -77.02182,
@@ -177520,10 +177547,14 @@
       [
        20797,
        621.0
+      ],
+      [
+       20800,
+       617.0
       ]
      ],
      "f": 20797,
-     "r": 20797,
+     "r": 20800,
      "dist": "san-miguel"
     },
     "194719514": {
@@ -177550,7 +177581,7 @@
       ]
      ],
      "f": 20797,
-     "r": 20797,
+     "r": 20800,
      "dist": "san-miguel"
     },
     "194720486": {
@@ -177984,14 +178015,122 @@
      "f": 20800,
      "r": 20800,
      "dist": "punta-hermosa"
+    },
+    "194739244": {
+     "op": "alquiler",
+     "tipo": "departamentos",
+     "ciudad": "lima",
+     "usd": 1148.0,
+     "area": 200.0,
+     "lat": -12.09,
+     "lng": -76.99691,
+     "mon": "PEN",
+     "monto": 4000.0,
+     "mant": 86.1,
+     "anio": "",
+     "dorm": "3",
+     "zona": "San Borja",
+     "titulo": "ALQUILER DE AMPLIO DEPARTAMENTO EN SAN BORJA – CALLE RUBENS",
+     "u": "https://www.infocasas.com.pe/alquiler-de-amplio-departamento-en-san-borja-calle-rubens/194739244",
+     "flags": [],
+     "p": [
+      [
+       20800,
+       1148.0
+      ]
+     ],
+     "f": 20800,
+     "r": 20800,
+     "dist": "san-borja"
+    },
+    "194736017": {
+     "op": "venta",
+     "tipo": "casas",
+     "ciudad": "lima",
+     "usd": 2100000.0,
+     "area": 600.0,
+     "lat": -12.11319,
+     "lng": -76.98807,
+     "mon": "USD",
+     "monto": 2100000.0,
+     "mant": 0.0,
+     "anio": "",
+     "dorm": "1",
+     "zona": "San Borja",
+     "titulo": "Oportunidad Para Desarrolladores 1,334.8 M² 3 Frentes - San Borja",
+     "u": "https://www.infocasas.com.pe/oportunidad-para-desarrolladores-13348-m-3-frentes-san-borja/194736017",
+     "flags": [],
+     "p": [
+      [
+       20800,
+       2100000.0
+      ]
+     ],
+     "f": 20800,
+     "r": 20800,
+     "dist": "san-borja"
+    },
+    "194737116": {
+     "op": "alquiler",
+     "tipo": "departamentos",
+     "ciudad": "lima",
+     "usd": 747.0,
+     "area": 42.0,
+     "lat": -12.09545,
+     "lng": -77.03655,
+     "mon": "USD",
+     "monto": 747.0,
+     "mant": 0.0,
+     "anio": "",
+     "dorm": "1",
+     "zona": "San Isidro",
+     "titulo": "Alquiler de Departamento 42m² con cochera cerca de Camino Real en San Isidro",
+     "u": "https://www.infocasas.com.pe/alquiler-de-departamento-42m-con-cochera-cerca-de-camino-real-en-san-isidro/194737116",
+     "flags": [],
+     "p": [
+      [
+       20800,
+       747.0
+      ]
+     ],
+     "f": 20800,
+     "r": 20800,
+     "dist": "san-isidro"
+    },
+    "194737115": {
+     "op": "alquiler",
+     "tipo": "departamentos",
+     "ciudad": "lima",
+     "usd": 747.0,
+     "area": 42.0,
+     "lat": -12.09545,
+     "lng": -77.03655,
+     "mon": "PEN",
+     "monto": 2600.0,
+     "mant": 0.0,
+     "anio": "",
+     "dorm": "1",
+     "zona": "San Isidro",
+     "titulo": "Alquiler de Departamento 42m² con cochera cerca de Camino Real en San Isidro",
+     "u": "https://www.infocasas.com.pe/alquiler-de-departamento-42m-con-cochera-cerca-de-camino-real-en-san-isidro/194737115",
+     "flags": [],
+     "p": [
+      [
+       20800,
+       747.0
+      ]
+     ],
+     "f": 20800,
+     "r": 20800,
+     "dist": "san-isidro"
     }
    },
-   "tc": 3.470031545741325,
-   "turno": 110,
+   "tc": 3.481012658227848,
+   "turno": 150,
    "pagina": 1,
    "rotacion_ciudades": {
     "arequipa": {
-     "turno": 2,
+     "turno": 1,
      "pagina": 1
     },
     "cusco": {
@@ -178014,50 +178153,50 @@
    "ultima_cobertura": {
     "lima": {
      "paginas": 40,
-     "validos": 105,
+     "validos": 63,
      "fuera_ciudad": 0,
-     "momento": 1797137168
+     "momento": 1797199298
     },
     "arequipa": {
      "paginas": 4,
-     "validos": 31,
+     "validos": 32,
      "fuera_ciudad": 0,
-     "momento": 1797137168
+     "momento": 1797199298
     },
     "cusco": {
      "paginas": 4,
      "validos": 0,
      "fuera_ciudad": 0,
-     "momento": 1797137168
+     "momento": 1797199298
     },
     "cajamarca": {
      "paginas": 4,
      "validos": 0,
      "fuera_ciudad": 3,
-     "momento": 1797137168
+     "momento": 1797199298
     },
     "trujillo": {
      "paginas": 4,
      "validos": 0,
      "fuera_ciudad": 0,
-     "momento": 1797137168
+     "momento": 1797199298
     },
     "huaraz": {
      "paginas": 4,
      "validos": 0,
      "fuera_ciudad": 0,
-     "momento": 1797137168
+     "momento": 1797199298
     }
    }
   },
   "cobertura_ciudades": {
    "lima": {
     "ciudad": "Lima",
-    "ventas": 1299,
-    "alquileres": 431,
+    "ventas": 1300,
+    "alquileres": 434,
     "estado": "con datos; comparables por microzona pendientes de cada aviso",
     "proyectos": 820,
-    "momento": 1797137168
+    "momento": 1797199298
    },
    "arequipa": {
     "ciudad": "Arequipa",
@@ -178065,7 +178204,7 @@
     "alquileres": 1,
     "estado": "insuficiente para rentabilidad",
     "proyectos": 7,
-    "momento": 1797137168
+    "momento": 1797199298
    },
    "cusco": {
     "ciudad": "Cusco",
@@ -178073,7 +178212,7 @@
     "alquileres": 0,
     "estado": "insuficiente para rentabilidad",
     "proyectos": 1,
-    "momento": 1797137168
+    "momento": 1797199298
    },
    "cajamarca": {
     "ciudad": "Cajamarca",
@@ -178081,7 +178220,7 @@
     "alquileres": 0,
     "estado": "insuficiente para rentabilidad",
     "proyectos": 0,
-    "momento": 1797137168
+    "momento": 1797199298
    },
    "trujillo": {
     "ciudad": "Trujillo",
@@ -178089,7 +178228,7 @@
     "alquileres": 0,
     "estado": "insuficiente para rentabilidad",
     "proyectos": 0,
-    "momento": 1797137168
+    "momento": 1797199298
    },
    "huaraz": {
     "ciudad": "Huaraz",
@@ -178097,7 +178236,7 @@
     "alquileres": 0,
     "estado": "sin datos",
     "proyectos": 0,
-    "momento": 1797137168
+    "momento": 1797199298
    }
   }
  }
