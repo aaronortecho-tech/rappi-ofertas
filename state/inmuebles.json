@@ -14,7 +14,6 @@
   "1241c17799a97738": 1794176441,
   "160496d94876bc2a": 1797069002,
   "1a22fa524f98ee75": 1793483292,
-  "1b85a40ca9129b2d": 1792252074,
   "1ba5cddc92587eb5": 1793734918,
   "1fa0947161914d50": 1793540618,
   "229f4c66349d3418": 1795897455,
@@ -66,7 +65,6 @@
   "a67b4426a2d8d107": 1793253917,
   "aaed2ffe5ad9ecf1": 1792732055,
   "aca4d62bfa2d47f5": 1793451165,
-  "af18400b1f746baa": 1792252074,
   "b088e8fd34956f7a": 1793514607,
   "b19b3221d07962f6": 1793822302,
   "b6ff1f34c2af4bd5": 1793426473,
@@ -75,7 +73,6 @@
   "bd0f0036bf347660": 1796696603,
   "bd1d3f53016c3ec4": 1792776091,
   "c0c6371b9b025900": 1792904445,
-  "c10c74e5cce74078": 1792270100,
   "c7779c7ad9612f20": 1794468578,
   "c94a5096d29cd5fe": 1794340541,
   "cb2736b0b5b1e0da": 1792671009,
@@ -86,7 +83,6 @@
   "dc132cff2ceb16fc": 1796284524,
   "dc4bd4243e03fbb3": 1792732055,
   "dd0ea4079be866fa": 1792559107,
-  "decca52c8310226c": 1792270100,
   "e192f76a398fef30": 1793822302,
   "e1c83aa9d7ce6842": 1793948712,
   "e31de78435cd7c83": 1793366185,
@@ -103,13 +99,13 @@
   "fed3be03a3964ffa": 1795289628
  },
  "failures": {
-  "Nexo Inmobiliario/proyectos": 71
+  "Nexo Inmobiliario/proyectos": 72
  },
- "last_failure_notice": 1797344114,
+ "last_failure_notice": 1797455931,
  "store_list": {},
  "price_history": {},
  "value_notices": {},
- "saved_at": 1797410794,
+ "saved_at": 1797455931,
  "history": {},
  "cursors": {},
  "flight_alerts": {},
@@ -65652,7 +65648,7 @@
       ]
      },
      "r": 20755,
-     "x": 20799
+     "x": 20803
     },
     "4070": {
      "u": "https://nexoinmobiliario.pe/departamentos/magdalena-del-mar/prada-park-4070",
@@ -114997,6 +114993,552 @@
       ]
      },
      "r": 20795,
+     "x": 20803
+    },
+    "4489": {
+     "u": "https://nexoinmobiliario.pe/departamentos/magdalena-del-mar/livia-4489",
+     "tipo": "departamentos",
+     "ciudad": "lima",
+     "dist": "Magdalena Del Mar",
+     "nombre": "LIVIA",
+     "marca": "Beeyond Grupo Inmobiliario",
+     "lat": -12.09515,
+     "lng": -77.07513,
+     "etapa": "en planos",
+     "modelos": {
+      "Modelo X01B": [
+       67.59,
+       3,
+       "PEN",
+       490603.0
+      ],
+      "Modelo X02B": [
+       48.9,
+       2,
+       "PEN",
+       336467.0
+      ],
+      "Modelo X01": [
+       66.7,
+       3,
+       "PEN",
+       438491.0
+      ],
+      "Modelo X02": [
+       48.04,
+       2,
+       "PEN",
+       332210.0
+      ]
+     },
+     "primero": {
+      "Modelo X01B": [
+       "PEN",
+       490603.0,
+       20803
+      ],
+      "Modelo X02B": [
+       "PEN",
+       336467.0,
+       20803
+      ],
+      "Modelo X01": [
+       "PEN",
+       438491.0,
+       20803
+      ],
+      "Modelo X02": [
+       "PEN",
+       332210.0,
+       20803
+      ]
+     },
+     "r": 20803,
+     "x": 20803
+    },
+    "4491": {
+     "u": "https://nexoinmobiliario.pe/departamentos/pueblo-libre/flat-andalucia-4491",
+     "tipo": "departamentos",
+     "ciudad": "lima",
+     "dist": "Pueblo Libre",
+     "nombre": "FLAT ANDALUCIA",
+     "marca": "FLAT",
+     "lat": -12.07465,
+     "lng": -77.06442,
+     "etapa": "en planos",
+     "modelos": {
+      "Modelo Tipo 1": [
+       65.47,
+       2,
+       "PEN",
+       423000.0
+      ],
+      "Modelo Tipo 202 - Atípico": [
+       85.3,
+       2,
+       "PEN",
+       448000.0
+      ],
+      "Modelo Tipo 203 - Atípico": [
+       76.33,
+       2,
+       "PEN",
+       420000.0
+      ],
+      "Modelo Tipo 4": [
+       68.41,
+       3,
+       "PEN",
+       444000.0
+      ],
+      "Modelo Tipo 5": [
+       40.64,
+       1,
+       "PEN",
+       270000.0
+      ],
+      "Modelo Tipo 6": [
+       65.41,
+       3,
+       "PEN",
+       424000.0
+      ],
+      "Modelo Tipo 7": [
+       51.97,
+       2,
+       "PEN",
+       338000.0
+      ],
+      "Modelo Tipo 8": [
+       52.05,
+       2,
+       "PEN",
+       338000.0
+      ],
+      "Modelo Tipo 9": [
+       66.95,
+       3,
+       "PEN",
+       445000.0
+      ],
+      "Modelo Tipo 10": [
+       65.14,
+       2,
+       "PEN",
+       424000.0
+      ],
+      "Modelo Tipo 11": [
+       49.45,
+       2,
+       "PEN",
+       319000.0
+      ],
+      "Modelo Tipo 2": [
+       54.29,
+       2,
+       "PEN",
+       357000.0
+      ],
+      "Modelo Tipo 3": [
+       55.2,
+       2,
+       "PEN",
+       359000.0
+      ],
+      "Modelo Dúplex 1301 - Atípico": [
+       130.68,
+       3,
+       "PEN",
+       645000.0
+      ],
+      "Modelo Dúplex 1302 - Atípico": [
+       106.94,
+       3,
+       "PEN",
+       550000.0
+      ],
+      "Modelo Dúplex 1303 - Atípico": [
+       110.84,
+       3,
+       "PEN",
+       570000.0
+      ],
+      "Modelo Dúplex 1304 - Atípico": [
+       137.19,
+       3,
+       "PEN",
+       695000.0
+      ],
+      "Modelo Dúplex 1305 - Atípico": [
+       101.47,
+       2,
+       "PEN",
+       495000.0
+      ]
+     },
+     "primero": {
+      "Modelo Tipo 1": [
+       "PEN",
+       423000.0,
+       20803
+      ],
+      "Modelo Tipo 202 - Atípico": [
+       "PEN",
+       448000.0,
+       20803
+      ],
+      "Modelo Tipo 203 - Atípico": [
+       "PEN",
+       420000.0,
+       20803
+      ],
+      "Modelo Tipo 4": [
+       "PEN",
+       444000.0,
+       20803
+      ],
+      "Modelo Tipo 5": [
+       "PEN",
+       270000.0,
+       20803
+      ],
+      "Modelo Tipo 6": [
+       "PEN",
+       424000.0,
+       20803
+      ],
+      "Modelo Tipo 7": [
+       "PEN",
+       338000.0,
+       20803
+      ],
+      "Modelo Tipo 8": [
+       "PEN",
+       338000.0,
+       20803
+      ],
+      "Modelo Tipo 9": [
+       "PEN",
+       445000.0,
+       20803
+      ],
+      "Modelo Tipo 10": [
+       "PEN",
+       424000.0,
+       20803
+      ],
+      "Modelo Tipo 11": [
+       "PEN",
+       319000.0,
+       20803
+      ],
+      "Modelo Tipo 2": [
+       "PEN",
+       357000.0,
+       20803
+      ],
+      "Modelo Tipo 3": [
+       "PEN",
+       359000.0,
+       20803
+      ],
+      "Modelo Dúplex 1301 - Atípico": [
+       "PEN",
+       645000.0,
+       20803
+      ],
+      "Modelo Dúplex 1302 - Atípico": [
+       "PEN",
+       550000.0,
+       20803
+      ],
+      "Modelo Dúplex 1303 - Atípico": [
+       "PEN",
+       570000.0,
+       20803
+      ],
+      "Modelo Dúplex 1304 - Atípico": [
+       "PEN",
+       695000.0,
+       20803
+      ],
+      "Modelo Dúplex 1305 - Atípico": [
+       "PEN",
+       495000.0,
+       20803
+      ]
+     },
+     "r": 20803,
+     "x": 20803
+    },
+    "4508": {
+     "u": "https://nexoinmobiliario.pe/departamentos/jesus-maria/maximo-park-4508",
+     "tipo": "departamentos",
+     "ciudad": "lima",
+     "dist": "Jesus Maria",
+     "nombre": "Máximo Park",
+     "marca": "EVERGRAN GRUPO INMOBILIARIO",
+     "lat": -12.07188,
+     "lng": -77.03971,
+     "etapa": "en planos",
+     "modelos": {
+      "Modelo 19": [
+       51.03,
+       1,
+       "PEN",
+       395755.0
+      ],
+      "Modelo 20": [
+       83.18,
+       3,
+       "PEN",
+       689015.0
+      ],
+      "Modelo 21": [
+       55.11,
+       2,
+       "PEN",
+       396174.0
+      ],
+      "Modelo 22": [
+       56.7,
+       2,
+       "PEN",
+       396112.0
+      ],
+      "Modelo 23": [
+       79.02,
+       3,
+       "PEN",
+       769253.0
+      ],
+      "Modelo 1": [
+       41.58,
+       1,
+       "PEN",
+       355445.0
+      ],
+      "Modelo 15": [
+       69.24,
+       2,
+       "PEN",
+       456560.0
+      ],
+      "Modelo 16": [
+       69.59,
+       2,
+       "PEN",
+       458936.0
+      ],
+      "Modelo 17": [
+       69.17,
+       2,
+       "PEN",
+       595443.0
+      ],
+      "Modelo 5": [
+       68.33,
+       3,
+       "PEN",
+       596755.0
+      ],
+      "Modelo 6": [
+       78.84,
+       3,
+       "PEN",
+       681165.0
+      ],
+      "Modelo 7": [
+       72.06,
+       3,
+       "PEN",
+       606527.0
+      ],
+      "Modelo 8": [
+       57.44,
+       2,
+       "PEN",
+       396107.0
+      ],
+      "Modelo 18": [
+       66.21,
+       2,
+       "PEN",
+       435986.0
+      ],
+      "Modelo 10": [
+       61.06,
+       2,
+       "PEN",
+       396005.0
+      ],
+      "Modelo 11": [
+       55.1,
+       2,
+       "PEN",
+       394802.0
+      ],
+      "Modelo 12": [
+       56.7,
+       2,
+       "PEN",
+       396112.0
+      ],
+      "Modelo 13": [
+       78.31,
+       3,
+       "PEN",
+       658044.0
+      ],
+      "Modelo 14": [
+       45.09,
+       1,
+       "PEN",
+       381699.0
+      ],
+      "Modelo 2": [
+       63.5,
+       2,
+       "PEN",
+       396080.0
+      ],
+      "Modelo 3": [
+       75.82,
+       3,
+       "PEN",
+       654394.0
+      ],
+      "Modelo 4": [
+       90.05,
+       3,
+       "PEN",
+       780539.0
+      ],
+      "Modelo 9": [
+       61.76,
+       2,
+       "PEN",
+       427074.0
+      ]
+     },
+     "primero": {
+      "Modelo 19": [
+       "PEN",
+       395755.0,
+       20803
+      ],
+      "Modelo 20": [
+       "PEN",
+       689015.0,
+       20803
+      ],
+      "Modelo 21": [
+       "PEN",
+       396174.0,
+       20803
+      ],
+      "Modelo 22": [
+       "PEN",
+       396112.0,
+       20803
+      ],
+      "Modelo 23": [
+       "PEN",
+       769253.0,
+       20803
+      ],
+      "Modelo 1": [
+       "PEN",
+       355445.0,
+       20803
+      ],
+      "Modelo 15": [
+       "PEN",
+       456560.0,
+       20803
+      ],
+      "Modelo 16": [
+       "PEN",
+       458936.0,
+       20803
+      ],
+      "Modelo 17": [
+       "PEN",
+       595443.0,
+       20803
+      ],
+      "Modelo 5": [
+       "PEN",
+       596755.0,
+       20803
+      ],
+      "Modelo 6": [
+       "PEN",
+       681165.0,
+       20803
+      ],
+      "Modelo 7": [
+       "PEN",
+       606527.0,
+       20803
+      ],
+      "Modelo 8": [
+       "PEN",
+       396107.0,
+       20803
+      ],
+      "Modelo 18": [
+       "PEN",
+       435986.0,
+       20803
+      ],
+      "Modelo 10": [
+       "PEN",
+       396005.0,
+       20803
+      ],
+      "Modelo 11": [
+       "PEN",
+       394802.0,
+       20803
+      ],
+      "Modelo 12": [
+       "PEN",
+       396112.0,
+       20803
+      ],
+      "Modelo 13": [
+       "PEN",
+       658044.0,
+       20803
+      ],
+      "Modelo 14": [
+       "PEN",
+       381699.0,
+       20803
+      ],
+      "Modelo 2": [
+       "PEN",
+       396080.0,
+       20803
+      ],
+      "Modelo 3": [
+       "PEN",
+       654394.0,
+       20803
+      ],
+      "Modelo 4": [
+       "PEN",
+       780539.0,
+       20803
+      ],
+      "Modelo 9": [
+       "PEN",
+       427074.0,
+       20803
+      ]
+     },
+     "r": 20803,
      "x": 20803
     }
    },
@@ -167729,7 +168271,7 @@
       ]
      ],
      "f": 20775,
-     "r": 20800,
+     "r": 20803,
      "dist": "punta-negra"
     },
     "194623510": {
@@ -167756,7 +168298,7 @@
       ]
      ],
      "f": 20775,
-     "r": 20800,
+     "r": 20803,
      "dist": "rimac"
     },
     "194564403": {
@@ -167769,7 +168311,7 @@
      "lng": -76.99235,
      "mon": "USD",
      "monto": 419500.0,
-     "mant": 241.18,
+     "mant": 241.3,
      "anio": "",
      "dorm": "3",
      "zona": "San Borja",
@@ -167783,7 +168325,7 @@
       ]
      ],
      "f": 20776,
-     "r": 20800,
+     "r": 20803,
      "dist": "san-borja"
     },
     "194572749": {
@@ -167810,7 +168352,7 @@
       ]
      ],
      "f": 20776,
-     "r": 20800,
+     "r": 20803,
      "dist": "san-borja"
     },
     "194572757": {
@@ -167918,7 +168460,7 @@
       ]
      ],
      "f": 20776,
-     "r": 20800,
+     "r": 20803,
      "dist": "san-juan-de-lurigancho"
     },
     "194571450": {
@@ -168516,7 +169058,7 @@
       ]
      ],
      "f": 20778,
-     "r": 20800,
+     "r": 20803,
      "dist": "san-borja"
     },
     "194627887": {
@@ -168543,7 +169085,7 @@
       ]
      ],
      "f": 20778,
-     "r": 20800,
+     "r": 20803,
      "dist": "san-isidro"
     },
     "194627889": {
@@ -168570,7 +169112,7 @@
       ]
      ],
      "f": 20778,
-     "r": 20800,
+     "r": 20803,
      "dist": "san-isidro"
     },
     "194634054": {
@@ -168597,7 +169139,7 @@
       ]
      ],
      "f": 20778,
-     "r": 20800,
+     "r": 20803,
      "dist": "san-isidro"
     },
     "194627890": {
@@ -168624,7 +169166,7 @@
       ]
      ],
      "f": 20778,
-     "r": 20800,
+     "r": 20803,
      "dist": "san-isidro"
     },
     "194627888": {
@@ -168651,7 +169193,7 @@
       ]
      ],
      "f": 20778,
-     "r": 20800,
+     "r": 20803,
      "dist": "san-isidro"
     },
     "194635424": {
@@ -169370,7 +169912,7 @@
       ]
      ],
      "f": 20780,
-     "r": 20800,
+     "r": 20803,
      "dist": "punta-negra"
     },
     "194640158": {
@@ -169397,7 +169939,7 @@
       ]
      ],
      "f": 20781,
-     "r": 20800,
+     "r": 20803,
      "dist": "san-isidro"
     },
     "194642869": {
@@ -169424,20 +169966,20 @@
       ]
      ],
      "f": 20781,
-     "r": 20800,
+     "r": 20803,
      "dist": "san-isidro"
     },
     "194645218": {
      "op": "alquiler",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 459.0,
+     "usd": 460.0,
      "area": 65.0,
      "lat": -12.01692,
      "lng": -76.99722,
      "mon": "PEN",
      "monto": 1600.0,
-     "mant": 40.16,
+     "mant": 40.25,
      "anio": "",
      "dorm": "3",
      "zona": "San Juan De Lurigancho",
@@ -169468,10 +170010,14 @@
       [
        20800,
        459.0
+      ],
+      [
+       20803,
+       460.0
       ]
      ],
      "f": 20781,
-     "r": 20800,
+     "r": 20803,
      "dist": "san-juan-de-lurigancho"
     },
     "194649594": {
@@ -170087,7 +170633,7 @@
       ]
      ],
      "f": 20782,
-     "r": 20800,
+     "r": 20803,
      "dist": "punta-negra"
     },
     "194658255": {
@@ -170114,7 +170660,7 @@
       ]
      ],
      "f": 20782,
-     "r": 20800,
+     "r": 20803,
      "dist": "punta-negra"
     },
     "194658250": {
@@ -170141,7 +170687,7 @@
       ]
      ],
      "f": 20782,
-     "r": 20800,
+     "r": 20803,
      "dist": "punta-negra"
     },
     "194658254": {
@@ -170168,7 +170714,7 @@
       ]
      ],
      "f": 20782,
-     "r": 20800,
+     "r": 20803,
      "dist": "punta-negra"
     },
     "194660795": {
@@ -170226,7 +170772,7 @@
       ]
      ],
      "f": 20782,
-     "r": 20800,
+     "r": 20803,
      "dist": "san-borja"
     },
     "194657547": {
@@ -170253,7 +170799,7 @@
       ]
      ],
      "f": 20782,
-     "r": 20800,
+     "r": 20803,
      "dist": "san-isidro"
     },
     "194653563": {
@@ -170974,7 +171520,7 @@
       ]
      ],
      "f": 20784,
-     "r": 20800,
+     "r": 20803,
      "dist": "punta-hermosa"
     },
     "194670804": {
@@ -171001,7 +171547,7 @@
       ]
      ],
      "f": 20784,
-     "r": 20800,
+     "r": 20803,
      "dist": "san-bartolo"
     },
     "194664273": {
@@ -171032,7 +171578,7 @@
       ]
      ],
      "f": 20785,
-     "r": 20800,
+     "r": 20803,
      "dist": "san-isidro"
     },
     "194663519": {
@@ -171079,7 +171625,7 @@
       ]
      ],
      "f": 20785,
-     "r": 20800,
+     "r": 20803,
      "dist": "san-isidro"
     },
     "194668142": {
@@ -173381,7 +173927,7 @@
       ]
      ],
      "f": 20790,
-     "r": 20800,
+     "r": 20803,
      "dist": "san-borja"
     },
     "194685890": {
@@ -173597,7 +174143,7 @@
       ]
      ],
      "f": 20790,
-     "r": 20800,
+     "r": 20803,
      "dist": "punta-hermosa"
     },
     "194687566": {
@@ -173748,7 +174294,7 @@
       ]
      ],
      "f": 20790,
-     "r": 20800,
+     "r": 20803,
      "dist": "san-isidro"
     },
     "194692037": {
@@ -174022,7 +174568,7 @@
       ]
      ],
      "f": 20791,
-     "r": 20800,
+     "r": 20803,
      "dist": "punta-hermosa"
     },
     "194704941": {
@@ -174049,7 +174595,7 @@
       ]
      ],
      "f": 20791,
-     "r": 20800,
+     "r": 20803,
      "dist": "punta-hermosa"
     },
     "194704949": {
@@ -174076,7 +174622,7 @@
       ]
      ],
      "f": 20791,
-     "r": 20800,
+     "r": 20803,
      "dist": "san-bartolo"
     },
     "194692024": {
@@ -174103,7 +174649,7 @@
       ]
      ],
      "f": 20791,
-     "r": 20800,
+     "r": 20803,
      "dist": "san-borja"
     },
     "194704943": {
@@ -174130,7 +174676,7 @@
       ]
      ],
      "f": 20791,
-     "r": 20800,
+     "r": 20803,
      "dist": "san-isidro"
     },
     "194687885": {
@@ -174157,7 +174703,7 @@
       ]
      ],
      "f": 20791,
-     "r": 20800,
+     "r": 20803,
      "dist": "san-juan-de-lurigancho"
     },
     "194692023": {
@@ -174184,7 +174730,7 @@
       ]
      ],
      "f": 20791,
-     "r": 20800,
+     "r": 20803,
      "dist": "san-juan-de-lurigancho"
     },
     "194697832": {
@@ -175099,7 +175645,7 @@
       ]
      ],
      "f": 20794,
-     "r": 20800,
+     "r": 20803,
      "dist": "san-borja"
     },
     "194712853": {
@@ -175126,7 +175672,7 @@
       ]
      ],
      "f": 20794,
-     "r": 20800,
+     "r": 20803,
      "dist": "san-borja"
     },
     "194712865": {
@@ -175153,7 +175699,7 @@
       ]
      ],
      "f": 20794,
-     "r": 20800,
+     "r": 20803,
      "dist": "san-borja"
     },
     "194712859": {
@@ -175180,14 +175726,14 @@
       ]
      ],
      "f": 20794,
-     "r": 20800,
+     "r": 20803,
      "dist": "san-borja"
     },
     "194712856": {
      "op": "venta",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 461294.0,
+     "usd": 461517.0,
      "area": 158.0,
      "lat": -12.09429,
      "lng": -76.98929,
@@ -175212,10 +175758,14 @@
       [
        20800,
        461294.0
+      ],
+      [
+       20803,
+       461517.0
       ]
      ],
      "f": 20794,
-     "r": 20800,
+     "r": 20803,
      "dist": "san-borja"
     },
     "194712855": {
@@ -175249,7 +175799,7 @@
      "op": "venta",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 456313.0,
+     "usd": 456533.0,
      "area": 156.0,
      "lat": -12.09429,
      "lng": -76.98929,
@@ -175274,17 +175824,21 @@
       [
        20800,
        456313.0
+      ],
+      [
+       20803,
+       456533.0
       ]
      ],
      "f": 20794,
-     "r": 20800,
+     "r": 20803,
      "dist": "san-borja"
     },
     "194712858": {
      "op": "venta",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 458305.0,
+     "usd": 458527.0,
      "area": 180.0,
      "lat": -12.09429,
      "lng": -76.98929,
@@ -175309,10 +175863,14 @@
       [
        20800,
        458305.0
+      ],
+      [
+       20803,
+       458527.0
       ]
      ],
      "f": 20794,
-     "r": 20800,
+     "r": 20803,
      "dist": "san-borja"
     },
     "194712854": {
@@ -175366,14 +175924,14 @@
       ]
      ],
      "f": 20794,
-     "r": 20800,
+     "r": 20803,
      "dist": "san-borja"
     },
     "194712862": {
      "op": "venta",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 458305.0,
+     "usd": 458527.0,
      "area": 180.0,
      "lat": -12.09429,
      "lng": -76.98929,
@@ -175398,17 +175956,21 @@
       [
        20800,
        458305.0
+      ],
+      [
+       20803,
+       458527.0
       ]
      ],
      "f": 20794,
-     "r": 20800,
+     "r": 20803,
      "dist": "san-borja"
     },
     "194712860": {
      "op": "venta",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 488195.0,
+     "usd": 488431.0,
      "area": 177.0,
      "lat": -12.09429,
      "lng": -76.98929,
@@ -175433,17 +175995,21 @@
       [
        20800,
        488195.0
+      ],
+      [
+       20803,
+       488431.0
       ]
      ],
      "f": 20794,
-     "r": 20800,
+     "r": 20803,
      "dist": "san-borja"
     },
     "194712864": {
      "op": "venta",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 493177.0,
+     "usd": 493415.0,
      "area": 180.0,
      "lat": -12.09429,
      "lng": -76.98929,
@@ -175468,10 +176034,14 @@
       [
        20800,
        493177.0
+      ],
+      [
+       20803,
+       493415.0
       ]
      ],
      "f": 20794,
-     "r": 20800,
+     "r": 20803,
      "dist": "san-borja"
     },
     "194712857": {
@@ -175498,19 +176068,19 @@
       ]
      ],
      "f": 20794,
-     "r": 20800,
+     "r": 20803,
      "dist": "san-borja"
     },
     "194712849": {
      "op": "alquiler",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 580.0,
+     "usd": 620.0,
      "area": 45.0,
      "lat": -12.09367,
      "lng": -77.03275,
      "mon": "USD",
-     "monto": 580.0,
+     "monto": 620.0,
      "mant": 0.0,
      "anio": "",
      "dorm": "1",
@@ -175522,10 +176092,14 @@
       [
        20794,
        580.0
+      ],
+      [
+       20803,
+       620.0
       ]
      ],
      "f": 20794,
-     "r": 20800,
+     "r": 20803,
      "dist": "san-isidro"
     },
     "194714490": {
@@ -175538,7 +176112,7 @@
      "lng": -76.9835,
      "mon": "PEN",
      "monto": 1500.0,
-     "mant": 17.21,
+     "mant": 17.25,
      "anio": "",
      "dorm": "2",
      "zona": "San Juan De Lurigancho",
@@ -175552,7 +176126,7 @@
       ]
      ],
      "f": 20794,
-     "r": 20800,
+     "r": 20803,
      "dist": "san-juan-de-lurigancho"
     },
     "194714884": {
@@ -177114,8 +177688,8 @@
      "anio": "",
      "dorm": "4",
      "zona": "Punta Hermosa",
-     "titulo": "Departamento venta playa caballeros vista al mar",
-     "u": "https://www.infocasas.com.pe/departamento-venta-playa-caballeros-vista-al-mar/194723423",
+     "titulo": "Venta de departamento exclusivo con vista al mar, estacionamiento y poca antigüe",
+     "u": "https://www.infocasas.com.pe/venta-de-departamento-exclusivo-con-vista-al-mar-estacionamiento-y-poca-antiguedad-en-playa-central/194723423",
      "flags": [],
      "p": [
       [
@@ -177124,7 +177698,7 @@
       ]
      ],
      "f": 20797,
-     "r": 20800,
+     "r": 20803,
      "dist": "punta-hermosa"
     },
     "194726059": {
@@ -177137,7 +177711,7 @@
      "lng": -76.98482,
      "mon": "USD",
      "monto": 310000.0,
-     "mant": 157.92,
+     "mant": 157.99,
      "anio": "",
      "dorm": "3",
      "zona": "San Borja",
@@ -177151,7 +177725,7 @@
       ]
      ],
      "f": 20797,
-     "r": 20800,
+     "r": 20803,
      "dist": "san-borja"
     },
     "194720483": {
@@ -177178,7 +177752,7 @@
       ]
      ],
      "f": 20797,
-     "r": 20800,
+     "r": 20803,
      "dist": "san-isidro"
     },
     "194722600": {
@@ -177209,7 +177783,7 @@
       ]
      ],
      "f": 20797,
-     "r": 20800,
+     "r": 20803,
      "dist": "san-isidro"
     },
     "194723421": {
@@ -177236,14 +177810,14 @@
       ]
      ],
      "f": 20797,
-     "r": 20800,
+     "r": 20803,
      "dist": "san-isidro"
     },
     "194720484": {
      "op": "alquiler",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 1998.0,
+     "usd": 1999.0,
      "area": 148.0,
      "lat": -12.09602,
      "lng": -77.04722,
@@ -177264,10 +177838,14 @@
       [
        20800,
        1998.0
+      ],
+      [
+       20803,
+       1999.0
       ]
      ],
      "f": 20797,
-     "r": 20800,
+     "r": 20803,
      "dist": "san-isidro"
     },
     "194720476": {
@@ -177294,20 +177872,20 @@
       ]
      ],
      "f": 20797,
-     "r": 20800,
+     "r": 20803,
      "dist": "san-isidro"
     },
     "194719022": {
      "op": "venta",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 126908.0,
+     "usd": 126970.0,
      "area": 86.0,
      "lat": -12.16381,
      "lng": -76.96417,
      "mon": "PEN",
      "monto": 442000.0,
-     "mant": 55.99,
+     "mant": 56.02,
      "anio": "",
      "dorm": "3",
      "zona": "San Juan De Miraflores",
@@ -177322,10 +177900,14 @@
       [
        20800,
        126908.0
+      ],
+      [
+       20803,
+       126970.0
       ]
      ],
      "f": 20797,
-     "r": 20800,
+     "r": 20803,
      "dist": "san-juan-de-miraflores"
     },
     "194720477": {
@@ -177885,7 +178467,7 @@
      "lng": -76.82374,
      "mon": "USD",
      "monto": 2500.0,
-     "mant": 115.27,
+     "mant": 114.91,
      "anio": "",
      "dorm": "3",
      "zona": "Punta Hermosa",
@@ -177899,34 +178481,38 @@
       ]
      ],
      "f": 20800,
-     "r": 20800,
+     "r": 20803,
      "dist": "punta-hermosa"
     },
     "194739244": {
      "op": "alquiler",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 1148.0,
+     "usd": 1149.0,
      "area": 200.0,
      "lat": -12.09,
      "lng": -76.99691,
      "mon": "PEN",
      "monto": 4000.0,
-     "mant": 86.1,
+     "mant": 86.17,
      "anio": "",
      "dorm": "3",
      "zona": "San Borja",
-     "titulo": "ALQUILER DE AMPLIO DEPARTAMENTO EN SAN BORJA – CALLE RUBENS",
+     "titulo": "Alquiler De Amplio Departamento En San Borja – Calle Rubens",
      "u": "https://www.infocasas.com.pe/alquiler-de-amplio-departamento-en-san-borja-calle-rubens/194739244",
      "flags": [],
      "p": [
       [
        20800,
        1148.0
+      ],
+      [
+       20803,
+       1149.0
       ]
      ],
      "f": 20800,
-     "r": 20800,
+     "r": 20803,
      "dist": "san-borja"
     },
     "194736017": {
@@ -177953,7 +178539,7 @@
       ]
      ],
      "f": 20800,
-     "r": 20800,
+     "r": 20803,
      "dist": "san-borja"
     },
     "194737116": {
@@ -177980,7 +178566,7 @@
       ]
      ],
      "f": 20800,
-     "r": 20800,
+     "r": 20803,
      "dist": "san-isidro"
     },
     "194737115": {
@@ -178007,7 +178593,7 @@
       ]
      ],
      "f": 20800,
-     "r": 20800,
+     "r": 20803,
      "dist": "san-isidro"
     },
     "194732455": {
@@ -178414,14 +179000,284 @@
      "f": 20803,
      "r": 20803,
      "dist": "miraflores"
+    },
+    "194739369": {
+     "op": "venta",
+     "tipo": "casas",
+     "ciudad": "lima",
+     "usd": 300000.0,
+     "area": 290.0,
+     "lat": -12.07952,
+     "lng": -77.07374,
+     "mon": "USD",
+     "monto": 300000.0,
+     "mant": 0.0,
+     "anio": "",
+     "dorm": "5",
+     "zona": "Pueblo Libre",
+     "titulo": "Pueblo Libre. 9 Dormitorios, 7 Baños. AO: 290 m2, AT;164 m2. US$ 300,000.-",
+     "u": "https://www.infocasas.com.pe/pueblo-libre-9-dormitorios-7-banos-ao-290-m2-at164-m2-us-300000/194739369",
+     "flags": [],
+     "p": [
+      [
+       20803,
+       300000.0
+      ]
+     ],
+     "f": 20803,
+     "r": 20803,
+     "dist": "pueblo-libre"
+    },
+    "194745075": {
+     "op": "venta",
+     "tipo": "departamentos",
+     "ciudad": "lima",
+     "usd": 175000.0,
+     "area": 82.0,
+     "lat": -11.99324,
+     "lng": -77.11042,
+     "mon": "USD",
+     "monto": 175000.0,
+     "mant": 0.0,
+     "anio": "",
+     "dorm": "2",
+     "zona": "Punta Hermosa",
+     "titulo": "Flat de 2 dorm frente a Playa Caballeros",
+     "u": "https://www.infocasas.com.pe/flat-de-2-dorm-frente-a-playa-caballeros/194745075",
+     "flags": [],
+     "p": [
+      [
+       20803,
+       175000.0
+      ]
+     ],
+     "f": 20803,
+     "r": 20803,
+     "dist": "punta-hermosa"
+    },
+    "194745069": {
+     "op": "venta",
+     "tipo": "departamentos",
+     "ciudad": "lima",
+     "usd": 550000.0,
+     "area": 190.0,
+     "lat": -12.33949,
+     "lng": -76.81815,
+     "mon": "USD",
+     "monto": 550000.0,
+     "mant": 0.0,
+     "anio": "",
+     "dorm": "Mono",
+     "zona": "Punta Hermosa",
+     "titulo": "Venta de departamento 190m2 con vista al mar en Punta hermosa, Playa Central",
+     "u": "https://www.infocasas.com.pe/venta-de-departamento-190m2-con-vista-al-mar-en-punta-hermosa-playa-central/194745069",
+     "flags": [],
+     "p": [
+      [
+       20803,
+       550000.0
+      ]
+     ],
+     "f": 20803,
+     "r": 20803,
+     "dist": "punta-hermosa"
+    },
+    "194749922": {
+     "op": "venta",
+     "tipo": "departamentos",
+     "ciudad": "lima",
+     "usd": 190000.0,
+     "area": 108.0,
+     "lat": -12.09474,
+     "lng": -76.98097,
+     "mon": "USD",
+     "monto": 190000.0,
+     "mant": 0.0,
+     "anio": "",
+     "dorm": "3",
+     "zona": "San Borja",
+     "titulo": "Venta de Lindo Dpto de 3 Hab en San Borja por el Pentagonito Panamericana Sur",
+     "u": "https://www.infocasas.com.pe/venta-de-lindo-dpto-de-3-hab-en-san-borja-por-el-pentagonito-panamericana-sur/194749922",
+     "flags": [],
+     "p": [
+      [
+       20803,
+       190000.0
+      ]
+     ],
+     "f": 20803,
+     "r": 20803,
+     "dist": "san-borja"
+    },
+    "194745065": {
+     "op": "alquiler",
+     "tipo": "departamentos",
+     "ciudad": "lima",
+     "usd": 2400.0,
+     "area": 133.0,
+     "lat": -12.10359,
+     "lng": -76.98105,
+     "mon": "USD",
+     "monto": 2400.0,
+     "mant": 0.0,
+     "anio": "",
+     "dorm": "3",
+     "zona": "San Borja",
+     "titulo": "ALQUILER DE DEPARTAMENTO AMOBLADO DE 133 M² CON COCHERA PARA 2 AUTOS – CHACARILL",
+     "u": "https://www.infocasas.com.pe/alquiler-de-departamento-amoblado-de-133-m-con-cochera-para-2-autos-chacarilla-san-borja/194745065",
+     "flags": [],
+     "p": [
+      [
+       20803,
+       2400.0
+      ]
+     ],
+     "f": 20803,
+     "r": 20803,
+     "dist": "san-borja"
+    },
+    "194745068": {
+     "op": "venta",
+     "tipo": "departamentos",
+     "ciudad": "lima",
+     "usd": 499000.0,
+     "area": 260.0,
+     "lat": -12.09799,
+     "lng": -77.05037,
+     "mon": "USD",
+     "monto": 499000.0,
+     "mant": 0.0,
+     "anio": "",
+     "dorm": "3",
+     "zona": "San Isidro",
+     "titulo": "Venta Dúplex 260 m² con 3 dormitorios con baño, frente a Club, a 1 cuadra del Go",
+     "u": "https://www.infocasas.com.pe/venta-duplex-260-m-con-3-dormitorios-con-bano-frente-a-club-a-1-cuadra-del-golf-san-isidro/194745068",
+     "flags": [],
+     "p": [
+      [
+       20803,
+       499000.0
+      ]
+     ],
+     "f": 20803,
+     "r": 20803,
+     "dist": "san-isidro"
+    },
+    "194745074": {
+     "op": "alquiler",
+     "tipo": "departamentos",
+     "ciudad": "lima",
+     "usd": 485.0,
+     "area": 60.0,
+     "lat": -12.10408,
+     "lng": -77.01405,
+     "mon": "USD",
+     "monto": 485.0,
+     "mant": 0.0,
+     "anio": "",
+     "dorm": "1",
+     "zona": "San Isidro",
+     "titulo": "Se alquila Departamento 1 dormitorio en 2do piso  - CORPAC",
+     "u": "https://www.infocasas.com.pe/se-alquila-departamento-1-dormitorio-en-2do-piso-corpac/194745074",
+     "flags": [],
+     "p": [
+      [
+       20803,
+       485.0
+      ]
+     ],
+     "f": 20803,
+     "r": 20803,
+     "dist": "san-isidro"
+    },
+    "194740576": {
+     "op": "alquiler",
+     "tipo": "departamentos",
+     "ciudad": "lima",
+     "usd": 2000.0,
+     "area": 208.0,
+     "lat": -12.1034,
+     "lng": -77.01643,
+     "mon": "USD",
+     "monto": 2000.0,
+     "mant": 0.0,
+     "anio": "",
+     "dorm": "3",
+     "zona": "San Isidro",
+     "titulo": "Flat 208m2, 3 dormitorios, 2 cocheras, c/b servicio Amoblado US$ 2,000",
+     "u": "https://www.infocasas.com.pe/flat-208m2-3-dormitorios-2-cocheras-cb-servicio-amoblado-us-2000/194740576",
+     "flags": [],
+     "p": [
+      [
+       20803,
+       2000.0
+      ]
+     ],
+     "f": 20803,
+     "r": 20803,
+     "dist": "san-isidro"
+    },
+    "194745072": {
+     "op": "alquiler",
+     "tipo": "departamentos",
+     "ciudad": "lima",
+     "usd": 900.0,
+     "area": 50.0,
+     "lat": -12.09545,
+     "lng": -77.03655,
+     "mon": "USD",
+     "monto": 900.0,
+     "mant": 0.0,
+     "anio": "",
+     "dorm": "1",
+     "zona": "San Isidro",
+     "titulo": "Departamento en alquiler en San Isidro a 1 paso del Olivar 1HAB   ESTUDIO AMOBLA",
+     "u": "https://www.infocasas.com.pe/departamento-en-alquiler-en-san-isidro-a-1-paso-del-olivar-1hab-estudio-amoblado/194745072",
+     "flags": [],
+     "p": [
+      [
+       20803,
+       900.0
+      ]
+     ],
+     "f": 20803,
+     "r": 20803,
+     "dist": "san-isidro"
+    },
+    "194749920": {
+     "op": "venta",
+     "tipo": "departamentos",
+     "ciudad": "lima",
+     "usd": 110000.0,
+     "area": 144.0,
+     "lat": -12.16054,
+     "lng": -76.9751,
+     "mon": "USD",
+     "monto": 110000.0,
+     "mant": 0.0,
+     "anio": "",
+     "dorm": "3",
+     "zona": "San Juan De Miraflores",
+     "titulo": "Venta Departamento San Juan de Miraflores - 3 Dormitorios - 2do Piso - Cerca Mal",
+     "u": "https://www.infocasas.com.pe/venta-departamento-san-juan-de-miraflores-3-dormitorios-2do-piso-cerca-mall-del-sur/194749920",
+     "flags": [],
+     "p": [
+      [
+       20803,
+       110000.0
+      ]
+     ],
+     "f": 20803,
+     "r": 20803,
+     "dist": "san-juan-de-miraflores"
     }
    },
-   "tc": 3.481012658227848,
-   "turno": 94,
+   "tc": 3.481137276522013,
+   "turno": 134,
    "pagina": 1,
    "rotacion_ciudades": {
     "arequipa": {
-     "turno": 3,
+     "turno": 2,
      "pagina": 1
     },
     "cusco": {
@@ -178444,50 +179300,50 @@
    "ultima_cobertura": {
     "lima": {
      "paginas": 40,
-     "validos": 104,
+     "validos": 72,
      "fuera_ciudad": 0,
-     "momento": 1797410794
+     "momento": 1797455931
     },
     "arequipa": {
      "paginas": 4,
-     "validos": 30,
+     "validos": 29,
      "fuera_ciudad": 0,
-     "momento": 1797410794
+     "momento": 1797455931
     },
     "cusco": {
      "paginas": 4,
      "validos": 0,
      "fuera_ciudad": 0,
-     "momento": 1797410794
+     "momento": 1797455931
     },
     "cajamarca": {
      "paginas": 4,
      "validos": 0,
      "fuera_ciudad": 3,
-     "momento": 1797410794
+     "momento": 1797455931
     },
     "trujillo": {
      "paginas": 4,
      "validos": 0,
      "fuera_ciudad": 0,
-     "momento": 1797410794
+     "momento": 1797455931
     },
     "huaraz": {
      "paginas": 4,
      "validos": 0,
      "fuera_ciudad": 0,
-     "momento": 1797410794
+     "momento": 1797455931
     }
    }
   },
   "cobertura_ciudades": {
    "lima": {
     "ciudad": "Lima",
-    "ventas": 1310,
-    "alquileres": 439,
+    "ventas": 1316,
+    "alquileres": 443,
     "estado": "con datos; comparables por microzona pendientes de cada aviso",
-    "proyectos": 815,
-    "momento": 1797410794
+    "proyectos": 818,
+    "momento": 1797455931
    },
    "arequipa": {
     "ciudad": "Arequipa",
@@ -178495,7 +179351,7 @@
     "alquileres": 1,
     "estado": "insuficiente para rentabilidad",
     "proyectos": 7,
-    "momento": 1797410794
+    "momento": 1797455931
    },
    "cusco": {
     "ciudad": "Cusco",
@@ -178503,7 +179359,7 @@
     "alquileres": 0,
     "estado": "insuficiente para rentabilidad",
     "proyectos": 1,
-    "momento": 1797410794
+    "momento": 1797455931
    },
    "cajamarca": {
     "ciudad": "Cajamarca",
@@ -178511,7 +179367,7 @@
     "alquileres": 0,
     "estado": "insuficiente para rentabilidad",
     "proyectos": 0,
-    "momento": 1797410794
+    "momento": 1797455931
    },
    "trujillo": {
     "ciudad": "Trujillo",
@@ -178519,7 +179375,7 @@
     "alquileres": 0,
     "estado": "insuficiente para rentabilidad",
     "proyectos": 0,
-    "momento": 1797410794
+    "momento": 1797455931
    },
    "huaraz": {
     "ciudad": "Huaraz",
@@ -178527,7 +179383,7 @@
     "alquileres": 0,
     "estado": "sin datos",
     "proyectos": 0,
-    "momento": 1797410794
+    "momento": 1797455931
    }
   }
  }
