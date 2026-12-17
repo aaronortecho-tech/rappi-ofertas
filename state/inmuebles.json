@@ -8,7 +8,6 @@
   "032872f8e797ab59": 1792776091,
   "04acb8a79d7d0448": 1795246296,
   "06dff9e32a1f08de": 1793689416,
-  "0758506dce644434": 1792322849,
   "0de20261f29dd8e9": 1793167205,
   "0e676a1c716113d9": 1794468578,
   "1241c17799a97738": 1794176441,
@@ -21,7 +20,6 @@
   "24d2e41413b13c32": 1796543680,
   "250c93b05392a815": 1793483292,
   "251f3d96ccae6a68": 1792671009,
-  "2a52ee08174f5e45": 1792322849,
   "2d9b49faf9ac13c1": 1793399610,
   "329566a144ce3726": 1793078477,
   "33f948595ae7b530": 1792559107,
@@ -100,13 +98,13 @@
   "fed3be03a3964ffa": 1795289628
  },
  "failures": {
-  "Nexo Inmobiliario/proyectos": 73
+  "Nexo Inmobiliario/proyectos": 74
  },
  "last_failure_notice": 1797455931,
  "store_list": {},
  "price_history": {},
  "value_notices": {},
- "saved_at": 1797488041,
+ "saved_at": 1797514434,
  "history": {},
  "cursors": {},
  "flight_alerts": {},
@@ -115541,6 +115539,365 @@
      },
      "r": 20803,
      "x": 20804
+    },
+    "4469": {
+     "u": "https://nexoinmobiliario.pe/departamentos/miraflores/colon-4469",
+     "tipo": "departamentos",
+     "ciudad": "lima",
+     "dist": "Miraflores",
+     "nombre": "COLON",
+     "marca": "VIDARQ",
+     "lat": -12.1249,
+     "lng": -77.03012,
+     "etapa": "en planos",
+     "modelos": {
+      "Modelo X01": [
+       95.6,
+       3,
+       "PEN",
+       854000.0
+      ],
+      "Modelo X02": [
+       95.0,
+       3,
+       "PEN",
+       845000.0
+      ],
+      "Modelo X04": [
+       95.0,
+       3,
+       "PEN",
+       833000.0
+      ],
+      "Modelo X06": [
+       70.8,
+       2,
+       "PEN",
+       634000.0
+      ],
+      "Modelo X05": [
+       70.1,
+       2,
+       "PEN",
+       628000.0
+      ],
+      "Modelo X03": [
+       97.4,
+       2,
+       "PEN",
+       828000.0
+      ],
+      "Modelo X1101": [
+       191.2,
+       3,
+       "PEN",
+       1553000.0
+      ],
+      "Modelo X1102": [
+       190.0,
+       3,
+       "PEN",
+       1545000.0
+      ],
+      "Modelo X1104": [
+       190.0,
+       3,
+       "PEN",
+       1529000.0
+      ],
+      "Modelo X1105": [
+       140.2,
+       2,
+       "PEN",
+       1152000.0
+      ],
+      "Modelo X1106": [
+       141.6,
+       2,
+       "PEN",
+       1162000.0
+      ]
+     },
+     "primero": {
+      "Modelo X01": [
+       "PEN",
+       854000.0,
+       20804
+      ],
+      "Modelo X02": [
+       "PEN",
+       845000.0,
+       20804
+      ],
+      "Modelo X04": [
+       "PEN",
+       833000.0,
+       20804
+      ],
+      "Modelo X06": [
+       "PEN",
+       634000.0,
+       20804
+      ],
+      "Modelo X05": [
+       "PEN",
+       628000.0,
+       20804
+      ],
+      "Modelo X03": [
+       "PEN",
+       828000.0,
+       20804
+      ],
+      "Modelo X1101": [
+       "PEN",
+       1553000.0,
+       20804
+      ],
+      "Modelo X1102": [
+       "PEN",
+       1545000.0,
+       20804
+      ],
+      "Modelo X1104": [
+       "PEN",
+       1529000.0,
+       20804
+      ],
+      "Modelo X1105": [
+       "PEN",
+       1152000.0,
+       20804
+      ],
+      "Modelo X1106": [
+       "PEN",
+       1162000.0,
+       20804
+      ]
+     },
+     "r": 20804,
+     "x": 20804
+    },
+    "4470": {
+     "u": "https://nexoinmobiliario.pe/departamentos/san-isidro/olivar-4470",
+     "tipo": "departamentos",
+     "ciudad": "lima",
+     "dist": "San Isidro",
+     "nombre": "OLIVAR",
+     "marca": "VIDARQ",
+     "lat": -12.09921,
+     "lng": -77.03292,
+     "etapa": "en planos",
+     "modelos": {
+      "Modelo X01": [
+       200.0,
+       3,
+       "PEN",
+       1936000.0
+      ],
+      "Modelo X02": [
+       120.0,
+       2,
+       "PEN",
+       1201000.0
+      ],
+      "Modelo X07": [
+       135.0,
+       3,
+       "PEN",
+       1270000.0
+      ],
+      "Modelo X08": [
+       120.0,
+       2,
+       "PEN",
+       1153000.0
+      ],
+      "Modelo X03": [
+       200.0,
+       3,
+       "PEN",
+       1936000.0
+      ],
+      "Modelo X04": [
+       135.0,
+       3,
+       "PEN",
+       1274000.0
+      ],
+      "Modelo X05": [
+       110.0,
+       2,
+       "PEN",
+       998000.0
+      ],
+      "Modelo X06": [
+       135.0,
+       3,
+       "PEN",
+       1274000.0
+      ],
+      "Modelo X804": [
+       175.0,
+       3,
+       "PEN",
+       1739000.0
+      ],
+      "Modelo X805": [
+       140.0,
+       2,
+       "PEN",
+       1339000.0
+      ],
+      "Modelo X806": [
+       175.0,
+       3,
+       "PEN",
+       1739000.0
+      ],
+      "Modelo X807": [
+       210.0,
+       3,
+       "PEN",
+       2088000.0
+      ],
+      "Modelo X808": [
+       166.0,
+       2,
+       "PEN",
+       1688000.0
+      ]
+     },
+     "primero": {
+      "Modelo X01": [
+       "PEN",
+       1936000.0,
+       20804
+      ],
+      "Modelo X02": [
+       "PEN",
+       1201000.0,
+       20804
+      ],
+      "Modelo X07": [
+       "PEN",
+       1270000.0,
+       20804
+      ],
+      "Modelo X08": [
+       "PEN",
+       1153000.0,
+       20804
+      ],
+      "Modelo X03": [
+       "PEN",
+       1936000.0,
+       20804
+      ],
+      "Modelo X04": [
+       "PEN",
+       1274000.0,
+       20804
+      ],
+      "Modelo X05": [
+       "PEN",
+       998000.0,
+       20804
+      ],
+      "Modelo X06": [
+       "PEN",
+       1274000.0,
+       20804
+      ],
+      "Modelo X804": [
+       "PEN",
+       1739000.0,
+       20804
+      ],
+      "Modelo X805": [
+       "PEN",
+       1339000.0,
+       20804
+      ],
+      "Modelo X806": [
+       "PEN",
+       1739000.0,
+       20804
+      ],
+      "Modelo X807": [
+       "PEN",
+       2088000.0,
+       20804
+      ],
+      "Modelo X808": [
+       "PEN",
+       1688000.0,
+       20804
+      ]
+     },
+     "r": 20804,
+     "x": 20804
+    },
+    "4490": {
+     "u": "https://nexoinmobiliario.pe/departamentos/lince/edificio-van-gogh-4490",
+     "tipo": "departamentos",
+     "ciudad": "lima",
+     "dist": "Lince",
+     "nombre": "EDIFICIO VAN GOGH",
+     "marca": "MUNDO VERDE",
+     "lat": -12.08973,
+     "lng": -77.04587,
+     "etapa": "en planos",
+     "modelos": {
+      "Modelo Primer piso 102": [
+       105.16,
+       2,
+       "PEN",
+       795000.0
+      ],
+      "Modelo tipo x01": [
+       92.67,
+       3,
+       "PEN",
+       831500.0
+      ],
+      "Modelo tipo x02": [
+       102.67,
+       3,
+       "PEN",
+       905000.0
+      ],
+      "Modelo Duplex 502": [
+       199.0,
+       3,
+       "PEN",
+       1395000.0
+      ]
+     },
+     "primero": {
+      "Modelo Primer piso 102": [
+       "PEN",
+       795000.0,
+       20804
+      ],
+      "Modelo tipo x01": [
+       "PEN",
+       831500.0,
+       20804
+      ],
+      "Modelo tipo x02": [
+       "PEN",
+       905000.0,
+       20804
+      ],
+      "Modelo Duplex 502": [
+       "PEN",
+       1395000.0,
+       20804
+      ]
+     },
+     "r": 20804,
+     "x": 20804
     }
    },
    "ultima": 1793993830
@@ -167585,7 +167942,7 @@
       ]
      ],
      "f": 20774,
-     "r": 20801,
+     "r": 20804,
      "dist": "barranco"
     },
     "194562591": {
@@ -167694,7 +168051,7 @@
       ]
      ],
      "f": 20774,
-     "r": 20802,
+     "r": 20804,
      "dist": "cercado-de-lima"
     },
     "194562593": {
@@ -168781,7 +169138,7 @@
      "lng": -77.03998,
      "mon": "PEN",
      "monto": 2500.0,
-     "mant": 80.5,
+     "mant": 80.53,
      "anio": "",
      "dorm": "3",
      "zona": "Jesus Maria",
@@ -168823,8 +169180,8 @@
       ]
      ],
      "f": 20776,
-     "r": 20802,
-     "dist": "jesus-maria"
+     "r": 20804,
+     "dist": "ate"
     },
     "194572017": {
      "op": "alquiler",
@@ -168893,7 +169250,7 @@
       ]
      ],
      "f": 20777,
-     "r": 20802,
+     "r": 20804,
      "dist": "cercado-de-lima"
     },
     "194627885": {
@@ -169411,7 +169768,7 @@
       ]
      ],
      "f": 20779,
-     "r": 20801,
+     "r": 20804,
      "dist": "brena"
     },
     "194634051": {
@@ -170131,14 +170488,14 @@
       ]
      ],
      "f": 20781,
-     "r": 20801,
+     "r": 20804,
      "dist": "barranco"
     },
     "194650026": {
      "op": "alquiler",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 782.0,
+     "usd": 784.0,
      "area": 70.0,
      "lat": -12.13356,
      "lng": -77.01952,
@@ -170179,10 +170536,14 @@
       [
        20801,
        782.0
+      ],
+      [
+       20804,
+       784.0
       ]
      ],
      "f": 20781,
-     "r": 20801,
+     "r": 20804,
      "dist": "barranco"
     },
     "194572751": {
@@ -170948,7 +171309,7 @@
       ]
      ],
      "f": 20783,
-     "r": 20802,
+     "r": 20804,
      "dist": "cercado-de-lima"
     },
     "194658245": {
@@ -172373,7 +172734,7 @@
       ]
      ],
      "f": 20785,
-     "r": 20801,
+     "r": 20804,
      "dist": "barranco"
     },
     "194676804": {
@@ -172400,7 +172761,7 @@
       ]
      ],
      "f": 20785,
-     "r": 20801,
+     "r": 20804,
      "dist": "barranco"
     },
     "194676811": {
@@ -172481,7 +172842,7 @@
       ]
      ],
      "f": 20785,
-     "r": 20801,
+     "r": 20804,
      "dist": "barranco"
     },
     "194676819": {
@@ -172535,7 +172896,7 @@
       ]
      ],
      "f": 20786,
-     "r": 20802,
+     "r": 20804,
      "dist": "chorrillos"
     },
     "194671794": {
@@ -173717,7 +174078,7 @@
       ]
      ],
      "f": 20789,
-     "r": 20802,
+     "r": 20804,
      "dist": "cercado-de-lima"
     },
     "194679087": {
@@ -173744,19 +174105,19 @@
       ]
      ],
      "f": 20789,
-     "r": 20802,
+     "r": 20804,
      "dist": "cercado-de-lima"
     },
     "194676816": {
      "op": "venta",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 162000.0,
+     "usd": 172000.0,
      "area": 126.0,
      "lat": -12.17968,
      "lng": -77.01087,
      "mon": "USD",
-     "monto": 162000.0,
+     "monto": 172000.0,
      "mant": 0.0,
      "anio": "",
      "dorm": "4",
@@ -173768,10 +174129,14 @@
       [
        20789,
        162000.0
+      ],
+      [
+       20804,
+       172000.0
       ]
      ],
      "f": 20789,
-     "r": 20802,
+     "r": 20804,
      "dist": "chorrillos"
     },
     "194690310": {
@@ -174003,7 +174368,7 @@
       ]
      ],
      "f": 20790,
-     "r": 20801,
+     "r": 20804,
      "dist": "barranco"
     },
     "194685881": {
@@ -174030,8 +174395,8 @@
       ]
      ],
      "f": 20790,
-     "r": 20803,
-     "dist": "miraflores"
+     "r": 20804,
+     "dist": "ate"
     },
     "194685888": {
      "op": "venta",
@@ -174057,7 +174422,7 @@
       ]
      ],
      "f": 20790,
-     "r": 20801,
+     "r": 20804,
      "dist": "barranco"
     },
     "194692025": {
@@ -175055,8 +175420,8 @@
       ]
      ],
      "f": 20792,
-     "r": 20803,
-     "dist": "miraflores"
+     "r": 20804,
+     "dist": "ate"
     },
     "194704940": {
      "op": "venta",
@@ -175082,20 +175447,20 @@
       ]
      ],
      "f": 20792,
-     "r": 20802,
+     "r": 20804,
      "dist": "cercado-de-lima"
     },
     "194707027": {
      "op": "alquiler",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 718.0,
+     "usd": 719.0,
      "area": 42.0,
      "lat": -12.14308,
      "lng": -77.02201,
      "mon": "PEN",
      "monto": 2500.0,
-     "mant": 68.87,
+     "mant": 69.05,
      "anio": "",
      "dorm": "1",
      "zona": "Barranco",
@@ -175118,10 +175483,14 @@
       [
        20801,
        718.0
+      ],
+      [
+       20804,
+       719.0
       ]
      ],
      "f": 20792,
-     "r": 20801,
+     "r": 20804,
      "dist": "barranco"
     },
     "194695119": {
@@ -175160,7 +175529,7 @@
       ]
      ],
      "f": 20792,
-     "r": 20802,
+     "r": 20804,
      "dist": "chaclacayo"
     },
     "194703053": {
@@ -175187,7 +175556,7 @@
       ]
      ],
      "f": 20792,
-     "r": 20802,
+     "r": 20804,
      "dist": "chorrillos"
     },
     "194704175": {
@@ -175214,7 +175583,7 @@
       ]
      ],
      "f": 20792,
-     "r": 20802,
+     "r": 20804,
      "dist": "chorrillos"
     },
     "194712832": {
@@ -175241,7 +175610,7 @@
       ]
      ],
      "f": 20792,
-     "r": 20802,
+     "r": 20804,
      "dist": "comas"
     },
     "194712844": {
@@ -177448,7 +177817,7 @@
       ]
      ],
      "f": 20795,
-     "r": 20801,
+     "r": 20804,
      "dist": "barranco"
     },
     "194712840": {
@@ -177475,7 +177844,7 @@
       ]
      ],
      "f": 20795,
-     "r": 20801,
+     "r": 20804,
      "dist": "barranco"
     },
     "194722612": {
@@ -178255,7 +178624,7 @@
       ]
      ],
      "f": 20798,
-     "r": 20801,
+     "r": 20804,
      "dist": "barranco"
     },
     "194723426": {
@@ -178282,7 +178651,7 @@
       ]
      ],
      "f": 20798,
-     "r": 20801,
+     "r": 20804,
      "dist": "barranco"
     },
     "194737031": {
@@ -178900,7 +179269,7 @@
       ]
      ],
      "f": 20802,
-     "r": 20802,
+     "r": 20804,
      "dist": "cercado-de-lima"
     },
     "194739384": {
@@ -179793,15 +180162,150 @@
      "f": 20804,
      "r": 20804,
      "dist": "surquillo"
+    },
+    "194749918": {
+     "op": "alquiler",
+     "tipo": "departamentos",
+     "ciudad": "lima",
+     "usd": 930.0,
+     "area": 65.0,
+     "lat": -12.13941,
+     "lng": -77.02349,
+     "mon": "USD",
+     "monto": 930.0,
+     "mant": 0.0,
+     "anio": "",
+     "dorm": "2",
+     "zona": "Barranco",
+     "titulo": "Se alquila departamento de 2 dormitorios amoblado cerca al malecon de barranco",
+     "u": "https://www.infocasas.com.pe/se-alquila-departamento-de-2-dormitorios-amoblado-cerca-al-malecon-de-barranco/194749918",
+     "flags": [],
+     "p": [
+      [
+       20804,
+       930.0
+      ]
+     ],
+     "f": 20804,
+     "r": 20804,
+     "dist": "barranco"
+    },
+    "194749919": {
+     "op": "alquiler",
+     "tipo": "departamentos",
+     "ciudad": "lima",
+     "usd": 835.0,
+     "area": 82.0,
+     "lat": -12.07393,
+     "lng": -77.09275,
+     "mon": "USD",
+     "monto": 835.0,
+     "mant": 0.0,
+     "anio": "",
+     "dorm": "2",
+     "zona": "Cercado De Lima",
+     "titulo": "Alquiler Departamento de estreno 02 Dormitorios 01 cochera-San Miguel",
+     "u": "https://www.infocasas.com.pe/alquiler-departamento-de-estreno-02-dormitorios-01-cochera-san-miguel/194749919",
+     "flags": [],
+     "p": [
+      [
+       20804,
+       835.0
+      ]
+     ],
+     "f": 20804,
+     "r": 20804,
+     "dist": "cercado-de-lima"
+    },
+    "194755486": {
+     "op": "venta",
+     "tipo": "casas",
+     "ciudad": "lima",
+     "usd": 175000.0,
+     "area": 74.0,
+     "lat": -11.98343,
+     "lng": -76.82851,
+     "mon": "USD",
+     "monto": 175000.0,
+     "mant": 0.0,
+     "anio": "",
+     "dorm": "4",
+     "zona": "Cercado De Lima",
+     "titulo": "VENTA DE CASA EN EL CONJUNTO RESIDENCIAL LAS CONDES PRIMER , SEGUNDO Y TERCER PI",
+     "u": "https://www.infocasas.com.pe/venta-de-casa-en-el-conjunto-residencial-las-condes-primer-segundo-y-tercer-piso/194755486",
+     "flags": [],
+     "p": [
+      [
+       20804,
+       175000.0
+      ]
+     ],
+     "f": 20804,
+     "r": 20804,
+     "dist": "cercado-de-lima"
+    },
+    "194751692": {
+     "op": "venta",
+     "tipo": "departamentos",
+     "ciudad": "lima",
+     "usd": 89900.0,
+     "area": 71.0,
+     "lat": -12.17985,
+     "lng": -76.99956,
+     "mon": "USD",
+     "monto": 89900.0,
+     "mant": 57.52,
+     "anio": "",
+     "dorm": "3",
+     "zona": "Chorrillos",
+     "titulo": "¡VENTA DEPARTAMENTO EN LA CAMPIÑA CHORRILLOS!",
+     "u": "https://www.infocasas.com.pe/venta-departamento-en-la-campina-chorrillos/194751692",
+     "flags": [],
+     "p": [
+      [
+       20804,
+       89900.0
+      ]
+     ],
+     "f": 20804,
+     "r": 20804,
+     "dist": "chorrillos"
+    },
+    "194754493": {
+     "op": "alquiler",
+     "tipo": "departamentos",
+     "ciudad": "lima",
+     "usd": 431.0,
+     "area": 58.0,
+     "lat": -12.17516,
+     "lng": -76.99765,
+     "mon": "PEN",
+     "monto": 1500.0,
+     "mant": 51.72,
+     "anio": "",
+     "dorm": "2",
+     "zona": "Chorrillos",
+     "titulo": "ALQUILER DE DEPARTAMENTO DE 2 HAB EN FAISANES CHORRILLOS",
+     "u": "https://www.infocasas.com.pe/alquiler-de-departamento-de-2-hab-en-faisanes-chorrillos/194754493",
+     "flags": [],
+     "p": [
+      [
+       20804,
+       431.0
+      ]
+     ],
+     "f": 20804,
+     "r": 20804,
+     "dist": "chorrillos"
     }
    },
-   "tc": 3.474962063732929,
-   "turno": 171,
+   "tc": 3.480278422273782,
+   "turno": 39,
    "pagina": 1,
    "rotacion_ciudades": {
     "arequipa": {
-     "turno": 1,
-     "pagina": 1
+     "turno": 0,
+     "pagina": 2
     },
     "cusco": {
      "turno": 0,
@@ -179823,50 +180327,50 @@
    "ultima_cobertura": {
     "lima": {
      "paginas": 40,
-     "validos": 102,
+     "validos": 37,
      "fuera_ciudad": 0,
-     "momento": 1797488041
+     "momento": 1797514434
     },
     "arequipa": {
      "paginas": 4,
-     "validos": 29,
+     "validos": 22,
      "fuera_ciudad": 0,
-     "momento": 1797488041
+     "momento": 1797514434
     },
     "cusco": {
      "paginas": 4,
      "validos": 0,
      "fuera_ciudad": 0,
-     "momento": 1797488041
+     "momento": 1797514434
     },
     "cajamarca": {
      "paginas": 4,
      "validos": 0,
      "fuera_ciudad": 3,
-     "momento": 1797488041
+     "momento": 1797514434
     },
     "trujillo": {
      "paginas": 4,
      "validos": 0,
      "fuera_ciudad": 0,
-     "momento": 1797488041
+     "momento": 1797514434
     },
     "huaraz": {
      "paginas": 4,
      "validos": 0,
      "fuera_ciudad": 0,
-     "momento": 1797488041
+     "momento": 1797514434
     }
    }
   },
   "cobertura_ciudades": {
    "lima": {
     "ciudad": "Lima",
-    "ventas": 1323,
-    "alquileres": 450,
+    "ventas": 1325,
+    "alquileres": 453,
     "estado": "con datos; comparables por microzona pendientes de cada aviso",
-    "proyectos": 818,
-    "momento": 1797488041
+    "proyectos": 821,
+    "momento": 1797514434
    },
    "arequipa": {
     "ciudad": "Arequipa",
@@ -179874,7 +180378,7 @@
     "alquileres": 1,
     "estado": "insuficiente para rentabilidad",
     "proyectos": 7,
-    "momento": 1797488041
+    "momento": 1797514434
    },
    "cusco": {
     "ciudad": "Cusco",
@@ -179882,7 +180386,7 @@
     "alquileres": 0,
     "estado": "insuficiente para rentabilidad",
     "proyectos": 1,
-    "momento": 1797488041
+    "momento": 1797514434
    },
    "cajamarca": {
     "ciudad": "Cajamarca",
@@ -179890,7 +180394,7 @@
     "alquileres": 0,
     "estado": "insuficiente para rentabilidad",
     "proyectos": 0,
-    "momento": 1797488041
+    "momento": 1797514434
    },
    "trujillo": {
     "ciudad": "Trujillo",
@@ -179898,7 +180402,7 @@
     "alquileres": 0,
     "estado": "insuficiente para rentabilidad",
     "proyectos": 0,
-    "momento": 1797488041
+    "momento": 1797514434
    },
    "huaraz": {
     "ciudad": "Huaraz",
@@ -179906,7 +180410,7 @@
     "alquileres": 0,
     "estado": "sin datos",
     "proyectos": 0,
-    "momento": 1797488041
+    "momento": 1797514434
    }
   }
  }
