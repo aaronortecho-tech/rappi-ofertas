@@ -95,13 +95,13 @@
   "fed3be03a3964ffa": 1795289628
  },
  "failures": {
-  "Nexo Inmobiliario/proyectos": 82
+  "Nexo Inmobiliario/proyectos": 83
  },
- "last_failure_notice": 1797658396,
+ "last_failure_notice": 1797770602,
  "store_list": {},
  "price_history": {},
  "value_notices": {},
- "saved_at": 1797744258,
+ "saved_at": 1797770602,
  "history": {},
  "cursors": {},
  "flight_alerts": {},
@@ -46911,13 +46911,7 @@
        106.79,
        3,
        "PEN",
-       747500.0
-      ],
-      "Modelo G": [
-       98.75,
-       3,
-       "PEN",
-       676500.0
+       697500.0
       ]
      },
      "primero": {
@@ -46925,14 +46919,9 @@
        "PEN",
        747500.0,
        20720
-      ],
-      "Modelo G": [
-       "PEN",
-       676500.0,
-       20720
       ]
      },
-     "r": 20754,
+     "r": 20807,
      "x": 20807
     },
     "3859": {
@@ -46970,11 +46959,17 @@
        "PEN",
        426137.0
       ],
+      "Modelo AX01": [
+       54.57,
+       2,
+       "PEN",
+       502287.0
+      ],
       "Modelo AX02": [
        40.3,
        1,
        "PEN",
-       393147.0
+       391358.0
       ],
       "Modelo AX03": [
        76.85,
@@ -46988,23 +46983,29 @@
        "PEN",
        590514.0
       ],
+      "Modelo AX05": [
+       56.5,
+       2,
+       "PEN",
+       489039.0
+      ],
+      "Modelo AX06": [
+       39.43,
+       1,
+       "PEN",
+       352942.0
+      ],
       "Modelo AX07": [
        37.75,
        1,
        "PEN",
-       358406.0
+       355437.0
       ],
       "Modelo AX08": [
        53.93,
        2,
        "PEN",
        488422.0
-      ],
-      "Modelo AX09": [
-       70.63,
-       3,
-       "PEN",
-       637765.0
       ],
       "Modelo B-101": [
        70.95,
@@ -47041,12 +47042,6 @@
        1,
        "PEN",
        333547.0
-      ],
-      "Modelo BX04": [
-       39.5,
-       1,
-       "PEN",
-       328291.0
       ],
       "Modelo BX05": [
        70.28,
@@ -47143,11 +47138,6 @@
        515632.0,
        20720
       ],
-      "Modelo AX09": [
-       "PEN",
-       697537.0,
-       20720
-      ],
       "Modelo B-101": [
        "PEN",
        569130.0,
@@ -47176,11 +47166,6 @@
       "Modelo BX03": [
        "PEN",
        337280.0,
-       20720
-      ],
-      "Modelo BX04": [
-       "PEN",
-       353569.0,
        20720
       ],
       "Modelo BX05": [
@@ -47222,9 +47207,24 @@
        "PEN",
        1119043.0,
        20720
+      ],
+      "Modelo AX01": [
+       "PEN",
+       502287.0,
+       20807
+      ],
+      "Modelo AX05": [
+       "PEN",
+       489039.0,
+       20807
+      ],
+      "Modelo AX06": [
+       "PEN",
+       352942.0,
+       20807
       ]
      },
-     "r": 20754,
+     "r": 20807,
      "x": 20807
     },
     "3860": {
@@ -47244,18 +47244,6 @@
        "PEN",
        640900.0
       ],
-      "Modelo 5": [
-       64.91,
-       2,
-       "PEN",
-       561900.0
-      ],
-      "Modelo 2": [
-       54.49,
-       2,
-       "PEN",
-       407900.0
-      ],
       "Modelo S02": [
        96.77,
        2,
@@ -47269,23 +47257,13 @@
        640900.0,
        20720
       ],
-      "Modelo 2": [
-       "PEN",
-       407900.0,
-       20720
-      ],
       "Modelo S02": [
        "PEN",
        569900.0,
        20720
-      ],
-      "Modelo 5": [
-       "PEN",
-       561900.0,
-       20743
       ]
      },
-     "r": 20754,
+     "r": 20807,
      "x": 20807
     },
     "3864": {
@@ -169553,7 +169531,7 @@
       ]
      ],
      "f": 20779,
-     "r": 20805,
+     "r": 20807,
      "dist": "brena"
     },
     "194634051": {
@@ -170263,8 +170241,8 @@
      "anio": "",
      "dorm": "1",
      "zona": "Barranco",
-     "titulo": "Departamento en barranco",
-     "u": "https://www.infocasas.com.pe/departamento-en-barranco/194650027",
+     "titulo": "Alquiler en Barranco | Dúplex de 1 habitacion",
+     "u": "https://www.infocasas.com.pe/alquiler-en-barranco-duplex-de-1-habitacion/194650027",
      "flags": [],
      "p": [
       [
@@ -170277,14 +170255,14 @@
       ]
      ],
      "f": 20781,
-     "r": 20805,
+     "r": 20807,
      "dist": "barranco"
     },
     "194650026": {
      "op": "alquiler",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 785.0,
+     "usd": 782.0,
      "area": 70.0,
      "lat": -12.13356,
      "lng": -77.01952,
@@ -170294,14 +170272,10 @@
      "anio": "",
      "dorm": "1",
      "zona": "Barranco",
-     "titulo": "Departamento en barranco",
-     "u": "https://www.infocasas.com.pe/departamento-en-barranco/194650026",
+     "titulo": "Alquiler en Barranco | Dúplex de 1 habitacion",
+     "u": "https://www.infocasas.com.pe/alquiler-en-barranco-duplex-de-1-habitacion/194650026",
      "flags": [],
      "p": [
-      [
-       20783,
-       836.0
-      ],
       [
        20789,
        832.0
@@ -170329,10 +170303,14 @@
       [
        20805,
        785.0
+      ],
+      [
+       20807,
+       782.0
       ]
      ],
      "f": 20781,
-     "r": 20805,
+     "r": 20807,
      "dist": "barranco"
     },
     "194572751": {
@@ -171110,7 +171088,7 @@
       ]
      ],
      "f": 20783,
-     "r": 20805,
+     "r": 20807,
      "dist": "cercado-de-lima"
     },
     "194658245": {
@@ -172563,7 +172541,7 @@
       ]
      ],
      "f": 20785,
-     "r": 20805,
+     "r": 20807,
      "dist": "barranco"
     },
     "194676804": {
@@ -172590,7 +172568,7 @@
       ]
      ],
      "f": 20785,
-     "r": 20805,
+     "r": 20807,
      "dist": "barranco"
     },
     "194676811": {
@@ -172725,7 +172703,7 @@
       ]
      ],
      "f": 20786,
-     "r": 20806,
+     "r": 20807,
      "dist": "chorrillos"
     },
     "194671794": {
@@ -173449,7 +173427,7 @@
       ]
      ],
      "f": 20787,
-     "r": 20806,
+     "r": 20807,
      "dist": "arequipa"
     },
     "194682764": {
@@ -173907,7 +173885,7 @@
       ]
      ],
      "f": 20789,
-     "r": 20805,
+     "r": 20807,
      "dist": "cercado-de-lima"
     },
     "194679087": {
@@ -173934,7 +173912,7 @@
       ]
      ],
      "f": 20789,
-     "r": 20805,
+     "r": 20807,
      "dist": "cercado-de-lima"
     },
     "194676816": {
@@ -173965,7 +173943,7 @@
       ]
      ],
      "f": 20789,
-     "r": 20806,
+     "r": 20807,
      "dist": "chorrillos"
     },
     "194690310": {
@@ -174201,7 +174179,7 @@
       ]
      ],
      "f": 20790,
-     "r": 20805,
+     "r": 20807,
      "dist": "barranco"
     },
     "194685881": {
@@ -174255,7 +174233,7 @@
       ]
      ],
      "f": 20790,
-     "r": 20805,
+     "r": 20807,
      "dist": "barranco"
     },
     "194692025": {
@@ -175301,19 +175279,19 @@
      ],
      "f": 20792,
      "r": 20807,
-     "dist": "ate"
+     "dist": "cercado-de-lima"
     },
     "194707027": {
      "op": "alquiler",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 720.0,
+     "usd": 718.0,
      "area": 42.0,
      "lat": -12.14308,
      "lng": -77.02201,
      "mon": "PEN",
      "monto": 2500.0,
-     "mant": 69.14,
+     "mant": 68.87,
      "anio": "",
      "dorm": "1",
      "zona": "Barranco",
@@ -175344,17 +175322,21 @@
       [
        20805,
        720.0
+      ],
+      [
+       20807,
+       718.0
       ]
      ],
      "f": 20792,
-     "r": 20805,
+     "r": 20807,
      "dist": "barranco"
     },
     "194695119": {
      "op": "alquiler",
      "tipo": "casas",
      "ciudad": "lima",
-     "usd": 2879.0,
+     "usd": 2872.0,
      "area": 300.0,
      "lat": -11.99111,
      "lng": -76.8202,
@@ -175387,10 +175369,14 @@
       [
        20806,
        2879.0
+      ],
+      [
+       20807,
+       2872.0
       ]
      ],
      "f": 20792,
-     "r": 20806,
+     "r": 20807,
      "dist": "chaclacayo"
     },
     "194703053": {
@@ -175403,7 +175389,7 @@
      "lng": -76.99891,
      "mon": "USD",
      "monto": 72000.0,
-     "mant": 51.82,
+     "mant": 51.7,
      "anio": "",
      "dorm": "3",
      "zona": "Chorrillos",
@@ -175417,7 +175403,7 @@
       ]
      ],
      "f": 20792,
-     "r": 20806,
+     "r": 20807,
      "dist": "chorrillos"
     },
     "194704175": {
@@ -175444,7 +175430,7 @@
       ]
      ],
      "f": 20792,
-     "r": 20806,
+     "r": 20807,
      "dist": "chorrillos"
     },
     "194712832": {
@@ -175471,7 +175457,7 @@
       ]
      ],
      "f": 20792,
-     "r": 20806,
+     "r": 20807,
      "dist": "comas"
     },
     "194712844": {
@@ -175498,7 +175484,7 @@
       ]
      ],
      "f": 20792,
-     "r": 20806,
+     "r": 20807,
      "dist": "el-agustino"
     },
     "194712851": {
@@ -177902,7 +177888,7 @@
       ]
      ],
      "f": 20795,
-     "r": 20805,
+     "r": 20807,
      "dist": "barranco"
     },
     "194712840": {
@@ -177929,7 +177915,7 @@
       ]
      ],
      "f": 20795,
-     "r": 20805,
+     "r": 20807,
      "dist": "barranco"
     },
     "194722612": {
@@ -178765,7 +178751,7 @@
       ]
      ],
      "f": 20798,
-     "r": 20805,
+     "r": 20807,
      "dist": "barranco"
     },
     "194723426": {
@@ -178792,7 +178778,7 @@
       ]
      ],
      "f": 20798,
-     "r": 20805,
+     "r": 20807,
      "dist": "barranco"
     },
     "194737031": {
@@ -179454,7 +179440,7 @@
       ]
      ],
      "f": 20802,
-     "r": 20805,
+     "r": 20807,
      "dist": "cercado-de-lima"
     },
     "194739384": {
@@ -180452,7 +180438,7 @@
       ]
      ],
      "f": 20804,
-     "r": 20805,
+     "r": 20807,
      "dist": "barranco"
     },
     "194749919": {
@@ -180479,7 +180465,7 @@
       ]
      ],
      "f": 20804,
-     "r": 20805,
+     "r": 20807,
      "dist": "cercado-de-lima"
     },
     "194755486": {
@@ -180506,7 +180492,7 @@
       ]
      ],
      "f": 20804,
-     "r": 20806,
+     "r": 20807,
      "dist": "cercado-de-lima"
     },
     "194751692": {
@@ -180519,7 +180505,7 @@
      "lng": -76.99956,
      "mon": "USD",
      "monto": 89900.0,
-     "mant": 57.58,
+     "mant": 57.44,
      "anio": "",
      "dorm": "3",
      "zona": "Chorrillos",
@@ -180533,20 +180519,20 @@
       ]
      ],
      "f": 20804,
-     "r": 20806,
+     "r": 20807,
      "dist": "chorrillos"
     },
     "194754493": {
      "op": "alquiler",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 432.0,
+     "usd": 431.0,
      "area": 58.0,
      "lat": -12.17516,
      "lng": -76.99765,
      "mon": "PEN",
      "monto": 1500.0,
-     "mant": 51.84,
+     "mant": 51.72,
      "anio": "",
      "dorm": "2",
      "zona": "Chorrillos",
@@ -180561,10 +180547,14 @@
       [
        20806,
        432.0
+      ],
+      [
+       20807,
+       431.0
       ]
      ],
      "f": 20804,
-     "r": 20806,
+     "r": 20807,
      "dist": "chorrillos"
     },
     "194755487": {
@@ -180988,13 +180978,13 @@
      "op": "alquiler",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 720.0,
+     "usd": 718.0,
      "area": 75.0,
      "lat": -12.07803,
      "lng": -77.02757,
      "mon": "PEN",
      "monto": 2500.0,
-     "mant": 86.4,
+     "mant": 86.16,
      "anio": "",
      "dorm": "3",
      "zona": "La Victoria",
@@ -181005,23 +180995,27 @@
       [
        20805,
        720.0
+      ],
+      [
+       20807,
+       718.0
       ]
      ],
      "f": 20805,
-     "r": 20806,
-     "dist": "la-victoria"
+     "r": 20807,
+     "dist": "ate"
     },
     "194759736": {
      "op": "alquiler",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 720.0,
+     "usd": 718.0,
      "area": 65.0,
      "lat": -12.0841,
      "lng": -77.05568,
      "mon": "PEN",
      "monto": 2500.0,
-     "mant": 72.02,
+     "mant": 71.8,
      "anio": "",
      "dorm": "1",
      "zona": "Jesus Maria",
@@ -181032,11 +181026,15 @@
       [
        20805,
        720.0
+      ],
+      [
+       20807,
+       718.0
       ]
      ],
      "f": 20805,
-     "r": 20806,
-     "dist": "jesus-maria"
+     "r": 20807,
+     "dist": "ate"
     },
     "194760424": {
      "op": "venta",
@@ -181062,7 +181060,7 @@
       ]
      ],
      "f": 20806,
-     "r": 20806,
+     "r": 20807,
      "dist": "chorrillos"
     },
     "194760425": {
@@ -181388,14 +181386,68 @@
      "f": 20807,
      "r": 20807,
      "dist": "santiago-de-surco"
+    },
+    "194764885": {
+     "op": "venta",
+     "tipo": "departamentos",
+     "ciudad": "lima",
+     "usd": 138000.0,
+     "area": 42.0,
+     "lat": -12.13734,
+     "lng": -77.02238,
+     "mon": "USD",
+     "monto": 138000.0,
+     "mant": 0.0,
+     "anio": "",
+     "dorm": "1",
+     "zona": "Barranco",
+     "titulo": "Se vende departamento frente al estadio chipoco con cochera",
+     "u": "https://www.infocasas.com.pe/se-vende-departamento-frente-al-estadio-chipoco-con-cochera/194764885",
+     "flags": [],
+     "p": [
+      [
+       20807,
+       138000.0
+      ]
+     ],
+     "f": 20807,
+     "r": 20807,
+     "dist": "barranco"
+    },
+    "194764725": {
+     "op": "alquiler",
+     "tipo": "departamentos",
+     "ciudad": "lima",
+     "usd": 345.0,
+     "area": 40.0,
+     "lat": -12.14144,
+     "lng": -77.01476,
+     "mon": "PEN",
+     "monto": 1200.0,
+     "mant": 0.0,
+     "anio": "",
+     "dorm": "2",
+     "zona": "Barranco",
+     "titulo": "ALQUILER DE DEPARTAMENTO DE 2 HABITACIONES EN BARRANCO",
+     "u": "https://www.infocasas.com.pe/alquiler-de-departamento-de-2-habitaciones-en-barranco/194764725",
+     "flags": [],
+     "p": [
+      [
+       20807,
+       345.0
+      ]
+     ],
+     "f": 20807,
+     "r": 20807,
+     "dist": "barranco"
     }
    },
-   "tc": 3.4722222222222223,
-   "turno": 5,
+   "tc": 3.480278422273782,
+   "turno": 45,
    "pagina": 1,
    "rotacion_ciudades": {
     "arequipa": {
-     "turno": 2,
+     "turno": 1,
      "pagina": 1
     },
     "cusco": {
@@ -181418,50 +181470,50 @@
    "ultima_cobertura": {
     "lima": {
      "paginas": 40,
-     "validos": 101,
+     "validos": 34,
      "fuera_ciudad": 0,
-     "momento": 1797744258
+     "momento": 1797770602
     },
     "arequipa": {
      "paginas": 4,
-     "validos": 28,
+     "validos": 29,
      "fuera_ciudad": 0,
-     "momento": 1797744258
+     "momento": 1797770602
     },
     "cusco": {
      "paginas": 4,
      "validos": 0,
      "fuera_ciudad": 0,
-     "momento": 1797744258
+     "momento": 1797770602
     },
     "cajamarca": {
      "paginas": 4,
      "validos": 0,
      "fuera_ciudad": 1,
-     "momento": 1797744258
+     "momento": 1797770602
     },
     "trujillo": {
      "paginas": 4,
      "validos": 0,
      "fuera_ciudad": 0,
-     "momento": 1797744258
+     "momento": 1797770602
     },
     "huaraz": {
      "paginas": 4,
      "validos": 0,
      "fuera_ciudad": 0,
-     "momento": 1797744258
+     "momento": 1797770602
     }
    }
   },
   "cobertura_ciudades": {
    "lima": {
     "ciudad": "Lima",
-    "ventas": 1338,
-    "alquileres": 470,
+    "ventas": 1339,
+    "alquileres": 471,
     "estado": "con datos; comparables por microzona pendientes de cada aviso",
     "proyectos": 815,
-    "momento": 1797744258
+    "momento": 1797770602
    },
    "arequipa": {
     "ciudad": "Arequipa",
@@ -181469,7 +181521,7 @@
     "alquileres": 1,
     "estado": "insuficiente para rentabilidad",
     "proyectos": 7,
-    "momento": 1797744258
+    "momento": 1797770602
    },
    "cusco": {
     "ciudad": "Cusco",
@@ -181477,7 +181529,7 @@
     "alquileres": 0,
     "estado": "insuficiente para rentabilidad",
     "proyectos": 1,
-    "momento": 1797744258
+    "momento": 1797770602
    },
    "cajamarca": {
     "ciudad": "Cajamarca",
@@ -181485,7 +181537,7 @@
     "alquileres": 0,
     "estado": "insuficiente para rentabilidad",
     "proyectos": 0,
-    "momento": 1797744258
+    "momento": 1797770602
    },
    "trujillo": {
     "ciudad": "Trujillo",
@@ -181493,7 +181545,7 @@
     "alquileres": 0,
     "estado": "insuficiente para rentabilidad",
     "proyectos": 0,
-    "momento": 1797744258
+    "momento": 1797770602
    },
    "huaraz": {
     "ciudad": "Huaraz",
@@ -181501,7 +181553,7 @@
     "alquileres": 0,
     "estado": "sin datos",
     "proyectos": 0,
-    "momento": 1797744258
+    "momento": 1797770602
    }
   }
  }
