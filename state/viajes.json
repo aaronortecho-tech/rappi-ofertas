@@ -3,13 +3,13 @@
  "started_at": null,
  "seen": {},
  "failures": {
-  "JetSMART/tarifas desde Lima": 1
+  "JetSMART/tarifas desde Lima": 2
  },
  "last_failure_notice": 1797560152,
  "store_list": {},
  "price_history": {},
  "value_notices": {},
- "saved_at": 1797957761,
+ "saved_at": 1797975678,
  "history": {
   "02cce4bde5df767c": [
    [
@@ -46986,7 +46986,7 @@
   "travelpayouts": 1797957761,
   "tp_dates_attempt": 1797957761,
   "tp_dates_round": 179,
-  "JetSMART/portada-sin-tarifas": 1
+  "JetSMART/portada-sin-tarifas": 2
  },
  "flight_alerts": {},
  "datos": {
@@ -104896,7 +104896,7 @@
   "incidentes_viajes": {
    "Diners/viajes": {
     "avisado": false,
-    "buenas": 152
+    "buenas": 153
    },
    "JetSMART/tarifas desde Lima": {
     "avisado": true,
@@ -104904,7 +104904,7 @@
    },
    "SKY/tarifas desde Lima": {
     "avisado": false,
-    "buenas": 344
+    "buenas": 345
    },
    "Travelpayouts/fechas desde Lima": {
     "avisado": false,
