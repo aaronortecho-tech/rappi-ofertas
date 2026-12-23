@@ -32,6 +32,7 @@
   "514f0c40d5c8026f": 1793340345,
   "52fd466dd6c7e1b0": 1796181038,
   "5398cc8ca504e1d9": 1793426473,
+  "560b0d40589441eb": 1798068005,
   "595920ae2906e751": 1796590053,
   "59f9fea3a368db63": 1795985189,
   "5d04ea137f9d2b83": 1793227566,
@@ -84,13 +85,13 @@
   "fed3be03a3964ffa": 1795289628
  },
  "failures": {
-  "Nexo Inmobiliario/proyectos": 91
+  "Nexo Inmobiliario/proyectos": 92
  },
  "last_failure_notice": 1797981865,
  "store_list": {},
  "price_history": {},
  "value_notices": {},
- "saved_at": 1798034900,
+ "saved_at": 1798068005,
  "history": {},
  "cursors": {},
  "flight_alerts": {},
@@ -51637,67 +51638,67 @@
      "marca": "TALE INMOBILIARIA",
      "lat": -12.11167,
      "lng": -77.0131,
-     "etapa": "en planos",
+     "etapa": "en construcción",
      "modelos": {
       "Modelo X01": [
        58.76,
        2,
        "PEN",
-       421000.0
+       424000.0
       ],
       "Modelo X02": [
        40.95,
        1,
        "PEN",
-       311000.0
+       305000.0
       ],
       "Modelo X03": [
        66.34,
        3,
        "PEN",
-       451000.0
+       454000.0
       ],
       "Modelo X205": [
        62.57,
        2,
        "PEN",
-       410000.0
+       414000.0
       ],
       "Modelo X06": [
        40.0,
        1,
        "PEN",
-       285000.0
+       289000.0
       ],
       "Modelo X07": [
        41.01,
        1,
        "PEN",
-       282000.0
+       279000.0
       ],
       "Modelo X04": [
        53.38,
        2,
        "PEN",
-       334000.0
+       349000.0
       ],
       "Modelo X05": [
        51.61,
        2,
        "PEN",
-       344000.0
+       348000.0
       ],
       "Modelo X2806": [
        78.59,
        2,
        "PEN",
-       520000.0
+       523000.0
       ],
       "Modelo X2807": [
        81.66,
        2,
        "PEN",
-       546000.0
+       549000.0
       ]
      },
      "primero": {
@@ -51752,7 +51753,7 @@
        20721
       ]
      },
-     "r": 20754,
+     "r": 20810,
      "x": 20810
     },
     "3916": {
@@ -51782,25 +51783,19 @@
        113.42,
        2,
        "PEN",
-       534375.0
+       545718.0
       ],
       "Modelo TD-X06": [
        149.32,
        3,
        "PEN",
-       695495.0
+       589811.0
       ],
       "Modelo TD-X08": [
        74.84,
        3,
        "PEN",
        495520.0
-      ],
-      "Modelo TD-X09": [
-       52.49,
-       2,
-       "PEN",
-       367080.0
       ],
       "Modelo TD-X11": [
        58.35,
@@ -51871,11 +51866,6 @@
        495520.0,
        20721
       ],
-      "Modelo TD-X09": [
-       "PEN",
-       367080.0,
-       20721
-      ],
       "Modelo TD-X11": [
        "PEN",
        378005.0,
@@ -51912,7 +51902,7 @@
        20721
       ]
      },
-     "r": 20754,
+     "r": 20810,
      "x": 20810
     },
     "3917": {
@@ -51930,73 +51920,73 @@
        107.51,
        3,
        "PEN",
-       489400.0
+       494400.0
       ],
       "Modelo X03": [
        82.9,
        3,
        "PEN",
-       375900.0
+       380900.0
       ],
       "Modelo X04": [
        82.9,
        3,
        "PEN",
-       378600.0
+       383600.0
       ],
       "Modelo X05": [
        82.9,
        3,
        "PEN",
-       378600.0
+       383600.0
       ],
       "Modelo X06": [
        82.9,
        3,
        "PEN",
-       375900.0
+       380900.0
       ],
       "Modelo X07": [
        84.21,
        3,
        "PEN",
-       382100.0
+       387100.0
       ],
       "Modelo X09": [
        85.98,
        3,
        "PEN",
-       389700.0
+       394700.0
       ],
       "Modelo X10": [
        85.98,
        3,
        "PEN",
-       389700.0
+       394700.0
       ],
       "Modelo X11": [
        85.98,
        3,
        "PEN",
-       389700.0
+       394700.0
       ],
       "Modelo X12": [
        85.98,
        3,
        "PEN",
-       389700.0
+       394700.0
       ],
       "Modelo X02": [
        84.21,
        3,
        "PEN",
-       382100.0
+       387100.0
       ],
       "Modelo X08": [
        107.51,
        3,
        "PEN",
-       504700.0
+       509700.0
       ]
      },
      "primero": {
@@ -52061,7 +52051,7 @@
        20721
       ]
      },
-     "r": 20754,
+     "r": 20810,
      "x": 20810
     },
     "3918": {
@@ -170213,12 +170203,12 @@
      "op": "alquiler",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 724.0,
+     "usd": 634.0,
      "area": 78.0,
      "lat": -12.08038,
      "lng": -77.09432,
      "mon": "USD",
-     "monto": 724.0,
+     "monto": 634.0,
      "mant": 0.0,
      "anio": "",
      "dorm": "3",
@@ -170230,10 +170220,14 @@
       [
        20783,
        724.0
+      ],
+      [
+       20810,
+       634.0
       ]
      ],
      "f": 20783,
-     "r": 20809,
+     "r": 20810,
      "dist": "cercado-de-lima"
     },
     "194658245": {
@@ -170264,7 +170258,7 @@
       ]
      ],
      "f": 20784,
-     "r": 20809,
+     "r": 20810,
      "dist": "jesus-maria"
     },
     "194658257": {
@@ -171852,7 +171846,7 @@
       ]
      ],
      "f": 20786,
-     "r": 20809,
+     "r": 20810,
      "dist": "chorrillos"
     },
     "194671794": {
@@ -173042,7 +173036,7 @@
       ]
      ],
      "f": 20789,
-     "r": 20809,
+     "r": 20810,
      "dist": "cercado-de-lima"
     },
     "194679087": {
@@ -173069,7 +173063,7 @@
       ]
      ],
      "f": 20789,
-     "r": 20809,
+     "r": 20810,
      "dist": "cercado-de-lima"
     },
     "194676816": {
@@ -173100,14 +173094,14 @@
       ]
      ],
      "f": 20789,
-     "r": 20809,
+     "r": 20810,
      "dist": "chorrillos"
     },
     "194690310": {
      "op": "alquiler",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 606.0,
+     "usd": 605.0,
      "area": 40.0,
      "lat": -12.07561,
      "lng": -77.05111,
@@ -173148,10 +173142,14 @@
       [
        20809,
        606.0
+      ],
+      [
+       20810,
+       605.0
       ]
      ],
      "f": 20790,
-     "r": 20809,
+     "r": 20810,
      "dist": "jesus-maria"
     },
     "194692042": {
@@ -174468,7 +174466,7 @@
      ],
      "f": 20792,
      "r": 20810,
-     "dist": "ate"
+     "dist": "cercado-de-lima"
     },
     "194707027": {
      "op": "alquiler",
@@ -174529,7 +174527,7 @@
      "op": "alquiler",
      "tipo": "casas",
      "ciudad": "lima",
-     "usd": 2872.0,
+     "usd": 2879.0,
      "area": 300.0,
      "lat": -11.99111,
      "lng": -76.8202,
@@ -174566,10 +174564,14 @@
       [
        20807,
        2872.0
+      ],
+      [
+       20810,
+       2879.0
       ]
      ],
      "f": 20792,
-     "r": 20809,
+     "r": 20810,
      "dist": "chaclacayo"
     },
     "194703053": {
@@ -174582,7 +174584,7 @@
      "lng": -76.99891,
      "mon": "USD",
      "monto": 72000.0,
-     "mant": 51.7,
+     "mant": 51.82,
      "anio": "",
      "dorm": "3",
      "zona": "Chorrillos",
@@ -174596,7 +174598,7 @@
       ]
      ],
      "f": 20792,
-     "r": 20809,
+     "r": 20810,
      "dist": "chorrillos"
     },
     "194704175": {
@@ -174650,7 +174652,7 @@
       ]
      ],
      "f": 20792,
-     "r": 20809,
+     "r": 20810,
      "dist": "comas"
     },
     "194712844": {
@@ -174677,14 +174679,14 @@
       ]
      ],
      "f": 20792,
-     "r": 20809,
+     "r": 20810,
      "dist": "el-agustino"
     },
     "194712851": {
      "op": "venta",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 248266.0,
+     "usd": 247917.0,
      "area": 78.0,
      "lat": -12.08694,
      "lng": -77.05718,
@@ -174698,10 +174700,6 @@
      "u": "https://www.infocasas.com.pe/venta-departamento-jesus-maria-dpto-803-609-1085-18/194712851",
      "flags": [],
      "p": [
-      [
-       20792,
-       246662.0
-      ],
       [
        20795,
        247710.0
@@ -174729,17 +174727,21 @@
       [
        20809,
        248266.0
+      ],
+      [
+       20810,
+       247917.0
       ]
      ],
      "f": 20792,
-     "r": 20809,
+     "r": 20810,
      "dist": "jesus-maria"
     },
     "194712850": {
      "op": "venta",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 150733.0,
+     "usd": 150521.0,
      "area": 59.0,
      "lat": -12.08694,
      "lng": -77.05718,
@@ -174753,10 +174755,6 @@
      "u": "https://www.infocasas.com.pe/venta-departamento-jesus-maria-dpto-703-609-1085-14/194712850",
      "flags": [],
      "p": [
-      [
-       20792,
-       149759.0
-      ],
       [
        20795,
        150395.0
@@ -174784,10 +174782,14 @@
       [
        20809,
        150733.0
+      ],
+      [
+       20810,
+       150521.0
       ]
      ],
      "f": 20792,
-     "r": 20809,
+     "r": 20810,
      "dist": "jesus-maria"
     },
     "194712834": {
@@ -174814,20 +174816,20 @@
       ]
      ],
      "f": 20792,
-     "r": 20809,
+     "r": 20810,
      "dist": "jesus-maria"
     },
     "194706800": {
      "op": "alquiler",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 807.0,
+     "usd": 806.0,
      "area": 65.0,
      "lat": -12.07298,
      "lng": -77.05028,
      "mon": "PEN",
      "monto": 2800.0,
-     "mant": 126.94,
+     "mant": 126.72,
      "anio": "",
      "dorm": "3",
      "zona": "Jesus Maria",
@@ -174862,10 +174864,14 @@
       [
        20809,
        807.0
+      ],
+      [
+       20810,
+       806.0
       ]
      ],
      "f": 20792,
-     "r": 20809,
+     "r": 20810,
      "dist": "jesus-maria"
     },
     "194704946": {
@@ -177347,13 +177353,13 @@
      "op": "alquiler",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 721.0,
+     "usd": 720.0,
      "area": 66.0,
      "lat": -12.08315,
      "lng": -77.05225,
      "mon": "PEN",
      "monto": 2499.0,
-     "mant": 82.22,
+     "mant": 82.08,
      "anio": "",
      "dorm": "2",
      "zona": "Jesus Maria",
@@ -177384,10 +177390,14 @@
       [
        20809,
        721.0
+      ],
+      [
+       20810,
+       720.0
       ]
      ],
      "f": 20796,
-     "r": 20809,
+     "r": 20810,
      "dist": "jesus-maria"
     },
     "194722715": {
@@ -178282,13 +178292,13 @@
      "op": "venta",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 86504.0,
+     "usd": 86382.0,
      "area": 40.0,
      "lat": -12.07024,
      "lng": -77.04326,
      "mon": "PEN",
      "monto": 300000.0,
-     "mant": 51.9,
+     "mant": 51.83,
      "anio": "",
      "dorm": "1",
      "zona": "Jesus Maria",
@@ -178319,23 +178329,27 @@
       [
        20809,
        86504.0
+      ],
+      [
+       20810,
+       86382.0
       ]
      ],
      "f": 20799,
-     "r": 20809,
+     "r": 20810,
      "dist": "jesus-maria"
     },
     "194736110": {
      "op": "alquiler",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 663.0,
+     "usd": 662.0,
      "area": 77.0,
      "lat": -12.07528,
      "lng": -77.04731,
      "mon": "PEN",
      "monto": 2300.0,
-     "mant": 86.55,
+     "mant": 86.4,
      "anio": "",
      "dorm": "3",
      "zona": "Jesus Maria",
@@ -178362,10 +178376,14 @@
       [
        20809,
        663.0
+      ],
+      [
+       20810,
+       662.0
       ]
      ],
      "f": 20799,
-     "r": 20809,
+     "r": 20810,
      "dist": "jesus-maria"
     },
     "194722709": {
@@ -178993,7 +179011,7 @@
       ]
      ],
      "f": 20802,
-     "r": 20809,
+     "r": 20810,
      "dist": "cercado-de-lima"
     },
     "194739384": {
@@ -180070,7 +180088,7 @@
       ]
      ],
      "f": 20804,
-     "r": 20809,
+     "r": 20810,
      "dist": "cercado-de-lima"
     },
     "194755486": {
@@ -180097,7 +180115,7 @@
       ]
      ],
      "f": 20804,
-     "r": 20809,
+     "r": 20810,
      "dist": "cercado-de-lima"
     },
     "194751692": {
@@ -180110,7 +180128,7 @@
      "lng": -76.99956,
      "mon": "USD",
      "monto": 89900.0,
-     "mant": 57.44,
+     "mant": 57.58,
      "anio": "",
      "dorm": "3",
      "zona": "Chorrillos",
@@ -180124,20 +180142,20 @@
       ]
      ],
      "f": 20804,
-     "r": 20809,
+     "r": 20810,
      "dist": "chorrillos"
     },
     "194754493": {
      "op": "alquiler",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 433.0,
+     "usd": 432.0,
      "area": 58.0,
      "lat": -12.17516,
      "lng": -76.99765,
      "mon": "PEN",
      "monto": 1500.0,
-     "mant": 51.96,
+     "mant": 51.84,
      "anio": "",
      "dorm": "2",
      "zona": "Chorrillos",
@@ -180160,10 +180178,14 @@
       [
        20809,
        433.0
+      ],
+      [
+       20810,
+       432.0
       ]
      ],
      "f": 20804,
-     "r": 20809,
+     "r": 20810,
      "dist": "chorrillos"
     },
     "194755487": {
@@ -180190,7 +180212,7 @@
       ]
      ],
      "f": 20804,
-     "r": 20809,
+     "r": 20810,
      "dist": "jesus-maria"
     },
     "194753929": {
@@ -180703,7 +180725,7 @@
      ],
      "f": 20805,
      "r": 20810,
-     "dist": "ate"
+     "dist": "jesus-maria"
     },
     "194760424": {
      "op": "venta",
@@ -180729,7 +180751,7 @@
       ]
      ],
      "f": 20806,
-     "r": 20809,
+     "r": 20810,
      "dist": "chorrillos"
     },
     "194760425": {
@@ -180756,14 +180778,14 @@
       ]
      ],
      "f": 20806,
-     "r": 20809,
+     "r": 20810,
      "dist": "jesus-maria"
     },
     "194760860": {
      "op": "alquiler",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 577.0,
+     "usd": 576.0,
      "area": 45.0,
      "lat": -12.0706,
      "lng": -77.04705,
@@ -180788,10 +180810,14 @@
       [
        20809,
        577.0
+      ],
+      [
+       20810,
+       576.0
       ]
      ],
      "f": 20806,
-     "r": 20809,
+     "r": 20810,
      "dist": "jesus-maria"
     },
     "194749739": {
@@ -181166,20 +181192,20 @@
       ]
      ],
      "f": 20807,
-     "r": 20809,
+     "r": 20810,
      "dist": "jesus-maria"
     },
     "194764729": {
      "op": "alquiler",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 894.0,
+     "usd": 893.0,
      "area": 86.0,
      "lat": -12.08441,
      "lng": -77.04996,
      "mon": "PEN",
      "monto": 3100.0,
-     "mant": 100.97,
+     "mant": 100.8,
      "anio": "",
      "dorm": "3",
      "zona": "Jesus Maria",
@@ -181194,10 +181220,14 @@
       [
        20809,
        894.0
+      ],
+      [
+       20810,
+       893.0
       ]
      ],
      "f": 20807,
-     "r": 20809,
+     "r": 20810,
      "dist": "jesus-maria"
     },
     "194766743": {
@@ -181666,14 +181696,122 @@
      "f": 20810,
      "r": 20810,
      "dist": "barranco"
+    },
+    "194776794": {
+     "op": "alquiler",
+     "tipo": "departamentos",
+     "ciudad": "lima",
+     "usd": 662.0,
+     "area": 61.0,
+     "lat": -12.06042,
+     "lng": -77.05265,
+     "mon": "PEN",
+     "monto": 2300.0,
+     "mant": 0.0,
+     "anio": "",
+     "dorm": "3",
+     "zona": "Breña",
+     "titulo": "¡Estrena en Breña! 3 Dorm. + Estudio cerca de La Rambla",
+     "u": "https://www.infocasas.com.pe/estrena-en-brena-3-dorm-estudio-cerca-de-la-rambla/194776794",
+     "flags": [],
+     "p": [
+      [
+       20810,
+       662.0
+      ]
+     ],
+     "f": 20810,
+     "r": 20810,
+     "dist": "brena"
+    },
+    "194778107": {
+     "op": "venta",
+     "tipo": "departamentos",
+     "ciudad": "lima",
+     "usd": 179769.0,
+     "area": 87.0,
+     "lat": -12.07864,
+     "lng": -77.03492,
+     "mon": "USD",
+     "monto": 179769.0,
+     "mant": 0.0,
+     "anio": "",
+     "dorm": "2",
+     "zona": "Cercado De Lima",
+     "titulo": "Flat de 2 dormitorios a pocas cuadras del Parque de las aguas - Santa Beatriz",
+     "u": "https://www.infocasas.com.pe/flat-de-2-dormitorios-a-pocas-cuadras-del-parque-de-las-aguas-santa-beatriz/194778107",
+     "flags": [],
+     "p": [
+      [
+       20810,
+       179769.0
+      ]
+     ],
+     "f": 20810,
+     "r": 20810,
+     "dist": "cercado-de-lima"
+    },
+    "194778105": {
+     "op": "venta",
+     "tipo": "departamentos",
+     "ciudad": "lima",
+     "usd": 88078.0,
+     "area": 42.0,
+     "lat": -12.07864,
+     "lng": -77.03492,
+     "mon": "USD",
+     "monto": 88078.0,
+     "mant": 0.0,
+     "anio": "",
+     "dorm": "1",
+     "zona": "Cercado De Lima",
+     "titulo": "Flat de 1 dormitorio a pocas cuadras del Parque de las aguas - Santa Beatriz",
+     "u": "https://www.infocasas.com.pe/flat-de-1-dormitorio-a-pocas-cuadras-del-parque-de-las-aguas-santa-beatriz/194778105",
+     "flags": [],
+     "p": [
+      [
+       20810,
+       88078.0
+      ]
+     ],
+     "f": 20810,
+     "r": 20810,
+     "dist": "cercado-de-lima"
+    },
+    "194778106": {
+     "op": "venta",
+     "tipo": "departamentos",
+     "ciudad": "lima",
+     "usd": 115697.0,
+     "area": 56.0,
+     "lat": -12.07864,
+     "lng": -77.03492,
+     "mon": "USD",
+     "monto": 115697.0,
+     "mant": 0.0,
+     "anio": "",
+     "dorm": "2",
+     "zona": "Cercado De Lima",
+     "titulo": "Flat de 2 dormitorios a pocas cuadras del Parque de las aguas - Santa Beatriz",
+     "u": "https://www.infocasas.com.pe/flat-de-2-dormitorios-a-pocas-cuadras-del-parque-de-las-aguas-santa-beatriz/194778106",
+     "flags": [],
+     "p": [
+      [
+       20810,
+       115697.0
+      ]
+     ],
+     "f": 20810,
+     "r": 20810,
+     "dist": "cercado-de-lima"
     }
    },
-   "tc": 3.4713375796178343,
-   "turno": 11,
+   "tc": 3.4722222222222223,
+   "turno": 51,
    "pagina": 1,
    "rotacion_ciudades": {
     "arequipa": {
-     "turno": 3,
+     "turno": 2,
      "pagina": 1
     },
     "cusco": {
@@ -181696,50 +181834,50 @@
    "ultima_cobertura": {
     "lima": {
      "paginas": 40,
-     "validos": 111,
+     "validos": 35,
      "fuera_ciudad": 0,
-     "momento": 1798034900
+     "momento": 1798068005
     },
     "arequipa": {
      "paginas": 4,
-     "validos": 29,
+     "validos": 28,
      "fuera_ciudad": 0,
-     "momento": 1798034900
+     "momento": 1798068005
     },
     "cusco": {
      "paginas": 4,
      "validos": 0,
      "fuera_ciudad": 0,
-     "momento": 1798034900
+     "momento": 1798068005
     },
     "cajamarca": {
      "paginas": 4,
      "validos": 0,
      "fuera_ciudad": 1,
-     "momento": 1798034900
+     "momento": 1798068005
     },
     "trujillo": {
      "paginas": 4,
      "validos": 0,
      "fuera_ciudad": 0,
-     "momento": 1798034900
+     "momento": 1798068005
     },
     "huaraz": {
      "paginas": 4,
      "validos": 0,
      "fuera_ciudad": 0,
-     "momento": 1798034900
+     "momento": 1798068005
     }
    }
   },
   "cobertura_ciudades": {
    "lima": {
     "ciudad": "Lima",
-    "ventas": 1352,
-    "alquileres": 477,
+    "ventas": 1355,
+    "alquileres": 478,
     "estado": "con datos; comparables por microzona pendientes de cada aviso",
     "proyectos": 813,
-    "momento": 1798034900
+    "momento": 1798068005
    },
    "arequipa": {
     "ciudad": "Arequipa",
@@ -181747,7 +181885,7 @@
     "alquileres": 1,
     "estado": "insuficiente para rentabilidad",
     "proyectos": 7,
-    "momento": 1798034900
+    "momento": 1798068005
    },
    "cusco": {
     "ciudad": "Cusco",
@@ -181755,7 +181893,7 @@
     "alquileres": 0,
     "estado": "insuficiente para rentabilidad",
     "proyectos": 1,
-    "momento": 1798034900
+    "momento": 1798068005
    },
    "cajamarca": {
     "ciudad": "Cajamarca",
@@ -181763,7 +181901,7 @@
     "alquileres": 0,
     "estado": "insuficiente para rentabilidad",
     "proyectos": 0,
-    "momento": 1798034900
+    "momento": 1798068005
    },
    "trujillo": {
     "ciudad": "Trujillo",
@@ -181771,7 +181909,7 @@
     "alquileres": 0,
     "estado": "insuficiente para rentabilidad",
     "proyectos": 0,
-    "momento": 1798034900
+    "momento": 1798068005
    },
    "huaraz": {
     "ciudad": "Huaraz",
@@ -181779,7 +181917,7 @@
     "alquileres": 0,
     "estado": "sin datos",
     "proyectos": 0,
-    "momento": 1798034900
+    "momento": 1798068005
    }
   }
  }
