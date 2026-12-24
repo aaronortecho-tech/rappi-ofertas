@@ -3,13 +3,13 @@
  "started_at": null,
  "seen": {},
  "failures": {
-  "JetSMART/tarifas desde Lima": 9
+  "JetSMART/tarifas desde Lima": 10
  },
  "last_failure_notice": 1797560152,
  "store_list": {},
  "price_history": {},
  "value_notices": {},
- "saved_at": 1798126840,
+ "saved_at": 1798145513,
  "history": {
   "020f21f1ec02ec2e": [
    [
@@ -31297,12 +31297,6 @@
     145.6
    ]
   ],
-  "c8ca4eb9c84945b6": [
-   [
-    20804,
-    43.28
-   ]
-  ],
   "cdd09b17d7f7b12f": [
    [
     20804,
@@ -31891,6 +31885,12 @@
     214.0
    ]
   ],
+  "33a86cbd6b454409": [
+   [
+    20811,
+    46.82
+   ]
+  ],
   "34a41cc8e3358f89": [
    [
     20811,
@@ -31901,6 +31901,12 @@
    [
     20811,
     128.0
+   ]
+  ],
+  "403878dde14560e9": [
+   [
+    20811,
+    28.0
    ]
   ],
   "43270de1bfc0907e": [
@@ -31993,6 +31999,12 @@
     108.0
    ]
   ],
+  "9667fa8af77fdf8c": [
+   [
+    20811,
+    43.28
+   ]
+  ],
   "96be0b1ca119d9f8": [
    [
     20811,
@@ -32033,6 +32045,18 @@
    [
     20811,
     1649.0
+   ]
+  ],
+  "b222472e6b575a6e": [
+   [
+    20811,
+    215.86
+   ]
+  ],
+  "b60c604a8d7715b1": [
+   [
+    20811,
+    48.0
    ]
   ],
   "b641a47cc40dba39": [
@@ -32107,6 +32131,12 @@
     60.0
    ]
   ],
+  "e6fcde79ad7fb0af": [
+   [
+    20811,
+    189.54
+   ]
+  ],
   "e7f2a3e8b9f49357": [
    [
     20811,
@@ -32147,6 +32177,12 @@
    [
     20811,
     107.0
+   ]
+  ],
+  "fcacf1265ccae8ba": [
+   [
+    20811,
+    260.34
    ]
   ],
   "049cb79017b3a68d": [
@@ -32597,16 +32633,6 @@
    [
     20808,
     58.0
-   ]
-  ],
-  "a5d32281e48414ed": [
-   [
-    20807,
-    183.64
-   ],
-   [
-    20808,
-    183.64
    ]
   ],
   "c18109c476fbd2b1": [
@@ -33357,6 +33383,16 @@
    [
     20811,
     91.0
+   ]
+  ],
+  "c8ca4eb9c84945b6": [
+   [
+    20804,
+    43.28
+   ],
+   [
+    20811,
+    62.16
    ]
   ],
   "cc0d19c8899aece9": [
@@ -35217,6 +35253,20 @@
    [
     20811,
     278.0
+   ]
+  ],
+  "a5d32281e48414ed": [
+   [
+    20807,
+    183.64
+   ],
+   [
+    20808,
+    183.64
+   ],
+   [
+    20811,
+    154.14
    ]
   ],
   "a72a397eb3724e3a": [
@@ -46740,7 +46790,7 @@
   "travelpayouts": 1798126840,
   "tp_dates_attempt": 1798126840,
   "tp_dates_round": 185,
-  "JetSMART/portada-sin-tarifas": 9
+  "JetSMART/portada-sin-tarifas": 10
  },
  "flight_alerts": {},
  "datos": {
@@ -104378,7 +104428,7 @@
   "incidentes_viajes": {
    "Diners/viajes": {
     "avisado": false,
-    "buenas": 160
+    "buenas": 161
    },
    "JetSMART/tarifas desde Lima": {
     "avisado": true,
@@ -104386,7 +104436,7 @@
    },
    "SKY/tarifas desde Lima": {
     "avisado": false,
-    "buenas": 352
+    "buenas": 353
    },
    "Travelpayouts/fechas desde Lima": {
     "avisado": false,
