@@ -83,13 +83,13 @@
   "fed3be03a3964ffa": 1795289628
  },
  "failures": {
-  "Nexo Inmobiliario/proyectos": 104
+  "Nexo Inmobiliario/proyectos": 105
  },
- "last_failure_notice": 1798379048,
+ "last_failure_notice": 1798498122,
  "store_list": {},
  "price_history": {},
  "value_notices": {},
- "saved_at": 1798441428,
+ "saved_at": 1798498122,
  "history": {},
  "cursors": {},
  "flight_alerts": {},
@@ -56763,12 +56763,6 @@
        "PEN",
        434431.0
       ],
-      "Modelo TIPO 1 D": [
-       83.51,
-       2,
-       "PEN",
-       589817.0
-      ],
       "Modelo TIPO 3 D": [
        140.52,
        3,
@@ -56817,18 +56811,13 @@
        434431.0,
        20722
       ],
-      "Modelo TIPO 1 D": [
-       "PEN",
-       589817.0,
-       20722
-      ],
       "Modelo TIPO 3 D": [
        "PEN",
        966906.0,
        20722
       ]
      },
-     "r": 20755,
+     "r": 20815,
      "x": 20815
     },
     "3981": {
@@ -56846,49 +56835,43 @@
        86.0,
        3,
        "PEN",
-       847000.0
+       857000.0
       ],
       "Modelo X03": [
        89.0,
        3,
        "PEN",
-       870000.0
-      ],
-      "Modelo X04": [
-       61.0,
-       2,
-       "PEN",
-       661000.0
+       879000.0
       ],
       "Modelo X01": [
        98.0,
        3,
        "PEN",
-       982000.0
+       993000.0
       ],
       "Modelo X05": [
        61.0,
        2,
        "PEN",
-       641000.0
+       635000.0
       ],
       "Modelo X06": [
        61.0,
        2,
        "PEN",
-       595000.0
+       635000.0
       ],
       "Modelo X07": [
        60.0,
        2,
        "PEN",
-       617000.0
+       629000.0
       ],
       "Modelo X08": [
        86.0,
        3,
        "PEN",
-       795000.0
+       804000.0
       ]
      },
      "primero": {
@@ -56900,11 +56883,6 @@
       "Modelo X03": [
        "PEN",
        830000.0,
-       20722
-      ],
-      "Modelo X04": [
-       "PEN",
-       600000.0,
        20722
       ],
       "Modelo X01": [
@@ -56933,7 +56911,7 @@
        20722
       ]
      },
-     "r": 20755,
+     "r": 20815,
      "x": 20815
     },
     "3985": {
@@ -56947,49 +56925,43 @@
      "lng": -77.09129,
      "etapa": "en planos",
      "modelos": {
-      "Modelo Flat 206": [
-       67.9,
-       2,
-       "PEN",
-       400000.0
-      ],
-      "Modelo Flat Típico 01": [
+      "Modelo Flat Típico 1": [
        54.41,
        2,
        "PEN",
        352000.0
       ],
-      "Modelo Flat Típico 02": [
+      "Modelo Flat Típico 2": [
        40.48,
        1,
        "PEN",
        280000.0
       ],
-      "Modelo Flat Típico 03": [
+      "Modelo Flat Típico 3": [
        59.14,
        2,
        "PEN",
        379000.0
       ],
-      "Modelo Flat Típico 04": [
+      "Modelo Flat Típico 4": [
        59.58,
        2,
        "PEN",
        358000.0
       ],
-      "Modelo Flat Típico 05": [
+      "Modelo Flat Típico 5": [
        42.6,
        1,
        "PEN",
        275000.0
       ],
-      "Modelo Flat Típico 06": [
+      "Modelo Flat Típico 6": [
        53.47,
        2,
        "PEN",
        374000.0
       ],
-      "Modelo Flat Típico 07": [
+      "Modelo Flat Típico 7": [
        68.19,
        3,
        "PEN",
@@ -56997,48 +56969,43 @@
       ]
      },
      "primero": {
-      "Modelo Flat 206": [
+      "Modelo Flat Típico 1": [
        "PEN",
-       370500.0,
-       20722
+       352000.0,
+       20815
       ],
-      "Modelo Flat Típico 01": [
+      "Modelo Flat Típico 2": [
        "PEN",
-       329650.0,
-       20722
+       280000.0,
+       20815
       ],
-      "Modelo Flat Típico 02": [
+      "Modelo Flat Típico 3": [
        "PEN",
-       259350.0,
-       20722
+       379000.0,
+       20815
       ],
-      "Modelo Flat Típico 03": [
+      "Modelo Flat Típico 4": [
        "PEN",
-       358150.0,
-       20722
+       358000.0,
+       20815
       ],
-      "Modelo Flat Típico 04": [
+      "Modelo Flat Típico 5": [
        "PEN",
-       340100.0,
-       20722
+       275000.0,
+       20815
       ],
-      "Modelo Flat Típico 05": [
+      "Modelo Flat Típico 6": [
        "PEN",
-       250800.0,
-       20722
+       374000.0,
+       20815
       ],
-      "Modelo Flat Típico 06": [
+      "Modelo Flat Típico 7": [
        "PEN",
-       343019.0,
-       20722
-      ],
-      "Modelo Flat Típico 07": [
-       "PEN",
-       395200.0,
-       20722
+       434000.0,
+       20815
       ]
      },
-     "r": 20755,
+     "r": 20815,
      "x": 20815
     },
     "3986": {
@@ -171135,7 +171102,7 @@
       ]
      ],
      "f": 20785,
-     "r": 20813,
+     "r": 20815,
      "dist": "barranco"
     },
     "194676804": {
@@ -171162,7 +171129,7 @@
       ]
      ],
      "f": 20785,
-     "r": 20813,
+     "r": 20815,
      "dist": "barranco"
     },
     "194676811": {
@@ -171297,7 +171264,7 @@
       ]
      ],
      "f": 20786,
-     "r": 20814,
+     "r": 20815,
      "dist": "chorrillos"
     },
     "194671794": {
@@ -171660,7 +171627,7 @@
       ]
      ],
      "f": 20787,
-     "r": 20814,
+     "r": 20815,
      "dist": "arequipa"
     },
     "194680167": {
@@ -171801,7 +171768,7 @@
       ]
      ],
      "f": 20787,
-     "r": 20814,
+     "r": 20815,
      "dist": "arequipa"
     },
     "194680446": {
@@ -171971,7 +171938,7 @@
       ]
      ],
      "f": 20787,
-     "r": 20814,
+     "r": 20815,
      "dist": "arequipa"
     },
     "194680225": {
@@ -172000,7 +171967,7 @@
       ]
      ],
      "f": 20787,
-     "r": 20814,
+     "r": 20815,
      "dist": "arequipa"
     },
     "194680216": {
@@ -172371,7 +172338,7 @@
       ]
      ],
      "f": 20788,
-     "r": 20814,
+     "r": 20815,
      "dist": "arequipa"
     },
     "194682647": {
@@ -172400,7 +172367,7 @@
       ]
      ],
      "f": 20788,
-     "r": 20814,
+     "r": 20815,
      "dist": "arequipa"
     },
     "194682658": {
@@ -172429,7 +172396,7 @@
       ]
      ],
      "f": 20788,
-     "r": 20814,
+     "r": 20815,
      "dist": "arequipa"
     },
     "194684526": {
@@ -172487,7 +172454,7 @@
       ]
      ],
      "f": 20789,
-     "r": 20814,
+     "r": 20815,
      "dist": "cercado-de-lima"
     },
     "194679087": {
@@ -172514,7 +172481,7 @@
       ]
      ],
      "f": 20789,
-     "r": 20814,
+     "r": 20815,
      "dist": "cercado-de-lima"
     },
     "194676816": {
@@ -172545,7 +172512,7 @@
       ]
      ],
      "f": 20789,
-     "r": 20814,
+     "r": 20815,
      "dist": "chorrillos"
     },
     "194690310": {
@@ -172793,7 +172760,7 @@
       ]
      ],
      "f": 20790,
-     "r": 20813,
+     "r": 20815,
      "dist": "barranco"
     },
     "194685881": {
@@ -172820,8 +172787,8 @@
       ]
      ],
      "f": 20790,
-     "r": 20814,
-     "dist": "miraflores"
+     "r": 20815,
+     "dist": "ate"
     },
     "194685888": {
      "op": "venta",
@@ -172847,7 +172814,7 @@
       ]
      ],
      "f": 20790,
-     "r": 20813,
+     "r": 20815,
      "dist": "barranco"
     },
     "194692025": {
@@ -173920,7 +173887,7 @@
       ]
      ],
      "f": 20792,
-     "r": 20814,
+     "r": 20815,
      "dist": "cercado-de-lima"
     },
     "194707027": {
@@ -173933,7 +173900,7 @@
      "lng": -77.02201,
      "mon": "PEN",
      "monto": 2500.0,
-     "mant": 68.74,
+     "mant": 68.8,
      "anio": "",
      "dorm": "1",
      "zona": "Barranco",
@@ -173975,7 +173942,7 @@
       ]
      ],
      "f": 20792,
-     "r": 20813,
+     "r": 20815,
      "dist": "barranco"
     },
     "194695119": {
@@ -174030,7 +173997,7 @@
       ]
      ],
      "f": 20792,
-     "r": 20814,
+     "r": 20815,
      "dist": "chaclacayo"
     },
     "194703053": {
@@ -174057,7 +174024,7 @@
       ]
      ],
      "f": 20792,
-     "r": 20814,
+     "r": 20815,
      "dist": "chorrillos"
     },
     "194704175": {
@@ -174111,7 +174078,7 @@
       ]
      ],
      "f": 20792,
-     "r": 20814,
+     "r": 20815,
      "dist": "comas"
     },
     "194712844": {
@@ -176786,7 +176753,7 @@
       ]
      ],
      "f": 20795,
-     "r": 20813,
+     "r": 20815,
      "dist": "barranco"
     },
     "194712840": {
@@ -176813,7 +176780,7 @@
       ]
      ],
      "f": 20795,
-     "r": 20813,
+     "r": 20815,
      "dist": "barranco"
     },
     "194722612": {
@@ -177773,7 +177740,7 @@
       ]
      ],
      "f": 20798,
-     "r": 20813,
+     "r": 20815,
      "dist": "barranco"
     },
     "194723426": {
@@ -177800,7 +177767,7 @@
       ]
      ],
      "f": 20798,
-     "r": 20813,
+     "r": 20815,
      "dist": "barranco"
     },
     "194737031": {
@@ -178570,7 +178537,7 @@
       ]
      ],
      "f": 20802,
-     "r": 20814,
+     "r": 20815,
      "dist": "cercado-de-lima"
     },
     "194739384": {
@@ -178729,8 +178696,8 @@
       ]
      ],
      "f": 20803,
-     "r": 20814,
-     "dist": "miraflores"
+     "r": 20815,
+     "dist": "ate"
     },
     "194749923": {
      "op": "venta",
@@ -179712,7 +179679,7 @@
       ]
      ],
      "f": 20804,
-     "r": 20813,
+     "r": 20815,
      "dist": "barranco"
     },
     "194749919": {
@@ -179739,7 +179706,7 @@
       ]
      ],
      "f": 20804,
-     "r": 20814,
+     "r": 20815,
      "dist": "cercado-de-lima"
     },
     "194755486": {
@@ -179766,7 +179733,7 @@
       ]
      ],
      "f": 20804,
-     "r": 20814,
+     "r": 20815,
      "dist": "cercado-de-lima"
     },
     "194751692": {
@@ -179793,7 +179760,7 @@
       ]
      ],
      "f": 20804,
-     "r": 20814,
+     "r": 20815,
      "dist": "chorrillos"
     },
     "194754493": {
@@ -179840,7 +179807,7 @@
       ]
      ],
      "f": 20804,
-     "r": 20814,
+     "r": 20815,
      "dist": "chorrillos"
     },
     "194755487": {
@@ -180362,7 +180329,7 @@
      "lng": -77.02757,
      "mon": "PEN",
      "monto": 2500.0,
-     "mant": 85.85,
+     "mant": 85.92,
      "anio": "",
      "dorm": "3",
      "zona": "La Victoria",
@@ -180396,8 +180363,8 @@
       ]
      ],
      "f": 20805,
-     "r": 20814,
-     "dist": "la-victoria"
+     "r": 20815,
+     "dist": "ate"
     },
     "194759736": {
      "op": "alquiler",
@@ -180409,7 +180376,7 @@
      "lng": -77.05568,
      "mon": "PEN",
      "monto": 2500.0,
-     "mant": 71.62,
+     "mant": 71.6,
      "anio": "",
      "dorm": "1",
      "zona": "Jesus Maria",
@@ -180439,8 +180406,8 @@
       ]
      ],
      "f": 20805,
-     "r": 20814,
-     "dist": "jesus-maria"
+     "r": 20815,
+     "dist": "ate"
     },
     "194760424": {
      "op": "venta",
@@ -180466,7 +180433,7 @@
       ]
      ],
      "f": 20806,
-     "r": 20814,
+     "r": 20815,
      "dist": "chorrillos"
     },
     "194760425": {
@@ -180869,7 +180836,7 @@
       ]
      ],
      "f": 20807,
-     "r": 20813,
+     "r": 20815,
      "dist": "barranco"
     },
     "194764725": {
@@ -180904,7 +180871,7 @@
       ]
      ],
      "f": 20807,
-     "r": 20813,
+     "r": 20815,
      "dist": "barranco"
     },
     "194764888": {
@@ -181458,7 +181425,7 @@
       ]
      ],
      "f": 20810,
-     "r": 20813,
+     "r": 20815,
      "dist": "barranco"
     },
     "194778102": {
@@ -181485,7 +181452,7 @@
       ]
      ],
      "f": 20810,
-     "r": 20813,
+     "r": 20815,
      "dist": "barranco"
     },
     "194776794": {
@@ -181520,7 +181487,7 @@
       ]
      ],
      "f": 20810,
-     "r": 20813,
+     "r": 20815,
      "dist": "brena"
     },
     "194778107": {
@@ -181547,7 +181514,7 @@
       ]
      ],
      "f": 20810,
-     "r": 20814,
+     "r": 20815,
      "dist": "cercado-de-lima"
     },
     "194778105": {
@@ -181574,7 +181541,7 @@
       ]
      ],
      "f": 20810,
-     "r": 20814,
+     "r": 20815,
      "dist": "cercado-de-lima"
     },
     "194778106": {
@@ -181601,7 +181568,7 @@
       ]
      ],
      "f": 20810,
-     "r": 20814,
+     "r": 20815,
      "dist": "cercado-de-lima"
     },
     "194780882": {
@@ -182030,7 +181997,7 @@
       ]
      ],
      "f": 20812,
-     "r": 20813,
+     "r": 20815,
      "dist": "barranco"
     },
     "194782174": {
@@ -182057,34 +182024,38 @@
       ]
      ],
      "f": 20812,
-     "r": 20814,
+     "r": 20815,
      "dist": "cercado-de-lima"
     },
     "194781144": {
      "op": "alquiler",
      "tipo": "departamentos",
      "ciudad": "lima",
-     "usd": 387.0,
+     "usd": 386.0,
      "area": 50.0,
      "lat": -12.05623,
      "lng": -77.06896,
      "mon": "PEN",
      "monto": 1350.0,
-     "mant": 22.93,
+     "mant": 22.87,
      "anio": "",
      "dorm": "1",
      "zona": "Cercado De Lima",
-     "titulo": "SE ALQUILA ACOGEDOR MINIDEPARTAMENTO EN URB. ELIO",
+     "titulo": "Se Alquila Acogedor Minidepartamento En Urb. Elio",
      "u": "https://www.infocasas.com.pe/se-alquila-acogedor-minidepartamento-en-urb-elio/194781144",
      "flags": [],
      "p": [
       [
        20812,
        387.0
+      ],
+      [
+       20815,
+       386.0
       ]
      ],
      "f": 20812,
-     "r": 20814,
+     "r": 20815,
      "dist": "cercado-de-lima"
     },
     "194782187": {
@@ -182574,13 +182545,13 @@
      "dist": "san-miguel"
     }
    },
-   "tc": 3.4916201117318435,
-   "turno": 2,
+   "tc": 3.488372093023256,
+   "turno": 42,
    "pagina": 1,
    "rotacion_ciudades": {
     "arequipa": {
      "turno": 0,
-     "pagina": 2
+     "pagina": 1
     },
     "cusco": {
      "turno": 0,
@@ -182602,39 +182573,39 @@
    "ultima_cobertura": {
     "lima": {
      "paginas": 40,
-     "validos": 95,
+     "validos": 40,
      "fuera_ciudad": 0,
-     "momento": 1798441428
+     "momento": 1798498122
     },
     "arequipa": {
      "paginas": 4,
-     "validos": 22,
+     "validos": 8,
      "fuera_ciudad": 0,
-     "momento": 1798441428
+     "momento": 1798498122
     },
     "cusco": {
      "paginas": 4,
      "validos": 0,
      "fuera_ciudad": 0,
-     "momento": 1798441428
+     "momento": 1798498122
     },
     "cajamarca": {
      "paginas": 4,
      "validos": 0,
      "fuera_ciudad": 0,
-     "momento": 1798441428
+     "momento": 1798498122
     },
     "trujillo": {
      "paginas": 4,
      "validos": 0,
      "fuera_ciudad": 0,
-     "momento": 1798441428
+     "momento": 1798498122
     },
     "huaraz": {
      "paginas": 4,
      "validos": 0,
      "fuera_ciudad": 0,
-     "momento": 1798441428
+     "momento": 1798498122
     }
    }
   },
@@ -182645,7 +182616,7 @@
     "alquileres": 485,
     "estado": "con datos; comparables por microzona pendientes de cada aviso",
     "proyectos": 808,
-    "momento": 1798441428
+    "momento": 1798498122
    },
    "arequipa": {
     "ciudad": "Arequipa",
@@ -182653,7 +182624,7 @@
     "alquileres": 1,
     "estado": "insuficiente para rentabilidad",
     "proyectos": 7,
-    "momento": 1798441428
+    "momento": 1798498122
    },
    "cusco": {
     "ciudad": "Cusco",
@@ -182661,7 +182632,7 @@
     "alquileres": 0,
     "estado": "insuficiente para rentabilidad",
     "proyectos": 1,
-    "momento": 1798441428
+    "momento": 1798498122
    },
    "cajamarca": {
     "ciudad": "Cajamarca",
@@ -182669,7 +182640,7 @@
     "alquileres": 0,
     "estado": "insuficiente para rentabilidad",
     "proyectos": 0,
-    "momento": 1798441428
+    "momento": 1798498122
    },
    "trujillo": {
     "ciudad": "Trujillo",
@@ -182677,7 +182648,7 @@
     "alquileres": 0,
     "estado": "insuficiente para rentabilidad",
     "proyectos": 0,
-    "momento": 1798441428
+    "momento": 1798498122
    },
    "huaraz": {
     "ciudad": "Huaraz",
@@ -182685,7 +182656,7 @@
     "alquileres": 0,
     "estado": "sin datos",
     "proyectos": 0,
-    "momento": 1798441428
+    "momento": 1798498122
    }
   }
  }
