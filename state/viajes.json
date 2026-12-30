@@ -3,13 +3,13 @@
  "started_at": null,
  "seen": {},
  "failures": {
-  "JetSMART/tarifas desde Lima": 33
+  "JetSMART/tarifas desde Lima": 34
  },
  "last_failure_notice": 1797560152,
  "store_list": {},
  "price_history": {},
  "value_notices": {},
- "saved_at": 1798648297,
+ "saved_at": 1798669784,
  "history": {
   "004f010c95e7080f": [
    [
@@ -29211,12 +29211,6 @@
     236.74
    ]
   ],
-  "3e2edc053ed285b2": [
-   [
-    20814,
-    280.76
-   ]
-  ],
   "5827e4993718fd1e": [
    [
     20814,
@@ -29721,6 +29715,12 @@
     224.0
    ]
   ],
+  "43b1821d7c938fd8": [
+   [
+    20817,
+    255.0
+   ]
+  ],
   "44b9cd1f4e631ac8": [
    [
     20817,
@@ -29743,6 +29743,12 @@
    [
     20817,
     272.0
+   ]
+  ],
+  "49adaae7cb4797a1": [
+   [
+    20817,
+    277.23
    ]
   ],
   "567f076c60b73b02": [
@@ -29779,6 +29785,12 @@
    [
     20817,
     245.0
+   ]
+  ],
+  "5f36ff6d59573c9d": [
+   [
+    20817,
+    325.24
    ]
   ],
   "5f64b0baf5386540": [
@@ -29823,6 +29835,12 @@
     318.0
    ]
   ],
+  "6fee201961ecf1fd": [
+   [
+    20817,
+    77.5
+   ]
+  ],
   "723bbec1789ba79e": [
    [
     20817,
@@ -29851,6 +29869,12 @@
    [
     20817,
     57.0
+   ]
+  ],
+  "7bea066a8880480c": [
+   [
+    20817,
+    174.69
    ]
   ],
   "83d18a57f5449a81": [
@@ -29887,6 +29911,12 @@
    [
     20817,
     115.0
+   ]
+  ],
+  "a89c26b537f7eed6": [
+   [
+    20817,
+    81.04
    ]
   ],
   "ad79dc045121ed23": [
@@ -30007,6 +30037,12 @@
    [
     20817,
     63.0
+   ]
+  ],
+  "f2772cdae062c51c": [
+   [
+    20817,
+    72.78
    ]
   ],
   "f3727c93a226d482": [
@@ -31123,6 +31159,16 @@
    [
     20817,
     1360.0
+   ]
+  ],
+  "3e2edc053ed285b2": [
+   [
+    20814,
+    280.76
+   ],
+   [
+    20817,
+    304.36
    ]
   ],
   "4a7e55188ac777b1": [
@@ -43776,7 +43822,7 @@
   "travelpayouts": 1798648297,
   "tp_dates_attempt": 1798648297,
   "tp_dates_round": 201,
-  "JetSMART/portada-sin-tarifas": 33
+  "JetSMART/portada-sin-tarifas": 34
  },
  "flight_alerts": {},
  "datos": {
@@ -98584,7 +98630,7 @@
   "incidentes_viajes": {
    "Diners/viajes": {
     "avisado": false,
-    "buenas": 184
+    "buenas": 185
    },
    "JetSMART/tarifas desde Lima": {
     "avisado": true,
@@ -98592,7 +98638,7 @@
    },
    "SKY/tarifas desde Lima": {
     "avisado": false,
-    "buenas": 376
+    "buenas": 377
    },
    "Travelpayouts/fechas desde Lima": {
     "avisado": false,
